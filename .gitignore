@@ -2,6 +2,16 @@
 __pycache__/
 *.pyc
 data/raw/
+data/results/
 .DS_Store
 .vscode/
 .idea/
+scripts/
+docs/
+config/
+analyzer/
+frontend/assets/audio/
+implementation_plan*.md
+.env copy.example
+架构与资源分配.txt
+PRD.txt
