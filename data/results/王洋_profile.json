@@ -1,0 +1,36 @@
+{
+  "poet_id": "王洋",
+  "name": "王洋",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 60,
+      "N_S": 52,
+      "F_T": 80,
+      "P_J": 72
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为ENFP。生平显示他仕途起伏，最终选择“寓信信”并自号“王南池”，开辟“半僧寮”，体现了随性感知（P）和寻求精神寄托的直觉（N）。NLP数据中F值高达0.705，情感倾向强烈，符合ENFP热情、理想化的特质；E值0.549和P值0.619，支持其外向、适应性强的一面。他既有进士出身的入世（E），又有归隐池畔的出世（NFP），是典型的“探索者”人格。"
+  },
+  "persona": {
+    "title": "南宋佛系乐子人、半僧寮主",
+    "description": "人生信条：上班如上坟，下班就修仙，主打一个随遇而安",
+    "signature_poem": "自號王南池，闢室曰半僧寮",
+    "modern_translation": "给自己起个网名叫“南池哥”，书房就叫“半个和尚屋”"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.5495,
+    "N_vs_S": 0.4982,
+    "F_vs_T": 0.7047,
+    "P_vs_J": 0.619,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

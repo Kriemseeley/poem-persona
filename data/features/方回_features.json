@@ -1,0 +1,148 @@
+{
+  "poet_id": "方回",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.4902,
+    "sentiment_distribution": {
+      "positive": 0.44,
+      "neutral": 0.09,
+      "negative": 0.47
+    },
+    "emotional_volatility": 0.4122,
+    "darkest_poems": [
+      "仲夏書事十首  其三",
+      "次韻謝平心胡祕監見惠生日五首  其二",
+      "三十年重到紫陽觀"
+    ],
+    "brightest_poems": [
+      "次韻康慶之秋雨喜凉書懷五首  其二",
+      "次韻康慶之秋雨喜凉書懷五首  其四",
+      "次韻張耕道喜雨見懷兼呈趙賓暘"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 96,
+      "solitary": 59,
+      "abstract": 67,
+      "nature_concrete": 199,
+      "emotion": 46,
+      "rational": 35,
+      "action_driven": 27,
+      "wandering": 46,
+      "dark": 70,
+      "bright": 95
+    },
+    "imagery_ratios": {
+      "social": 0.1297,
+      "solitary": 0.0797,
+      "abstract": 0.0905,
+      "nature_concrete": 0.2689,
+      "emotion": 0.0622,
+      "rational": 0.0473,
+      "action_driven": 0.0365,
+      "wandering": 0.0622,
+      "dark": 0.0946,
+      "bright": 0.1284
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 32
+      },
+      {
+        "word": "山",
+        "count": 26
+      },
+      {
+        "word": "雨",
+        "count": 22
+      },
+      {
+        "word": "酒",
+        "count": 19
+      },
+      {
+        "word": "事",
+        "count": 19
+      },
+      {
+        "word": "日",
+        "count": 18
+      },
+      {
+        "word": "空",
+        "count": 16
+      },
+      {
+        "word": "石",
+        "count": 15
+      },
+      {
+        "word": "笑",
+        "count": 14
+      },
+      {
+        "word": "水",
+        "count": 14
+      },
+      {
+        "word": "野",
+        "count": 14
+      },
+      {
+        "word": "香",
+        "count": 14
+      },
+      {
+        "word": "月",
+        "count": 13
+      },
+      {
+        "word": "冷",
+        "count": 12
+      },
+      {
+        "word": "思",
+        "count": 12
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6194,
+      "N_score": 0.2519,
+      "F_score": 0.5679,
+      "P_score": 0.6301
+    },
+    "dark_bright_ratio": 0.5758
+  },
+  "style": {
+    "total_chars": 5889,
+    "heroic_score": 0.2769,
+    "style_label": "婉约",
+    "allusion_density": 0.4245,
+    "realistic_score": 0.7073,
+    "romantic_score": 0.2927,
+    "raw_counts": {
+      "heroic": 18,
+      "gentle": 47,
+      "allusions": 25,
+      "realistic": 58,
+      "romantic": 24
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4481,
+    "N_vs_S": 0.2723,
+    "F_vs_T": 0.6962,
+    "P_vs_J": 0.6301,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

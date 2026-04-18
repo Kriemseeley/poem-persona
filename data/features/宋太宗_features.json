@@ -1,0 +1,148 @@
+{
+  "poet_id": "宋太宗",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6101,
+    "sentiment_distribution": {
+      "positive": 0.58,
+      "neutral": 0.06,
+      "negative": 0.36
+    },
+    "emotional_volatility": 0.3871,
+    "darkest_poems": [
+      "逍遥詠  其二",
+      "逍遥詠  其二○",
+      "逍遥詠  其四"
+    ],
+    "brightest_poems": [
+      "逍遥詠  其一二",
+      "逍遥詠  其七",
+      "逍遥詠  其一四"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 21,
+      "solitary": 60,
+      "abstract": 383,
+      "nature_concrete": 69,
+      "emotion": 69,
+      "rational": 94,
+      "action_driven": 45,
+      "wandering": 49,
+      "dark": 34,
+      "bright": 94
+    },
+    "imagery_ratios": {
+      "social": 0.0229,
+      "solitary": 0.0654,
+      "abstract": 0.4172,
+      "nature_concrete": 0.0752,
+      "emotion": 0.0752,
+      "rational": 0.1024,
+      "action_driven": 0.049,
+      "wandering": 0.0534,
+      "dark": 0.037,
+      "bright": 0.1024
+    },
+    "top_imagery_words": [
+      {
+        "word": "道",
+        "count": 53
+      },
+      {
+        "word": "心",
+        "count": 52
+      },
+      {
+        "word": "真",
+        "count": 45
+      },
+      {
+        "word": "理",
+        "count": 44
+      },
+      {
+        "word": "法",
+        "count": 40
+      },
+      {
+        "word": "玄",
+        "count": 38
+      },
+      {
+        "word": "清",
+        "count": 30
+      },
+      {
+        "word": "生",
+        "count": 30
+      },
+      {
+        "word": "功",
+        "count": 28
+      },
+      {
+        "word": "空",
+        "count": 22
+      },
+      {
+        "word": "明",
+        "count": 22
+      },
+      {
+        "word": "情",
+        "count": 19
+      },
+      {
+        "word": "化",
+        "count": 18
+      },
+      {
+        "word": "日",
+        "count": 18
+      },
+      {
+        "word": "境",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.2593,
+      "N_score": 0.8473,
+      "F_score": 0.4233,
+      "P_score": 0.5213
+    },
+    "dark_bright_ratio": 0.7344
+  },
+  "style": {
+    "total_chars": 5301,
+    "heroic_score": 0.25,
+    "style_label": "婉约",
+    "allusion_density": 0.1509,
+    "realistic_score": 0.087,
+    "romantic_score": 0.913,
+    "raw_counts": {
+      "heroic": 12,
+      "gentle": 36,
+      "allusions": 8,
+      "realistic": 6,
+      "romantic": 63
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2546,
+    "N_vs_S": 0.8801,
+    "F_vs_T": 0.5988,
+    "P_vs_J": 0.5213,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

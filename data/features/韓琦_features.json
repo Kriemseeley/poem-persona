@@ -1,0 +1,148 @@
+{
+  "poet_id": "韓琦",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5264,
+    "sentiment_distribution": {
+      "positive": 0.52,
+      "neutral": 0.02,
+      "negative": 0.46
+    },
+    "emotional_volatility": 0.4309,
+    "darkest_poems": [
+      "答袁陟節推遊禪智寺",
+      "和袁陟節推龍興寺芍藥",
+      "歲旱晚雨"
+    ],
+    "brightest_poems": [
+      "安正堂",
+      "孫賁書記以齊安舊文爲示感而成詠",
+      "馬尋比部兩浙提點刑獄"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 175,
+      "solitary": 92,
+      "abstract": 233,
+      "nature_concrete": 295,
+      "emotion": 114,
+      "rational": 132,
+      "action_driven": 130,
+      "wandering": 116,
+      "dark": 126,
+      "bright": 247
+    },
+    "imagery_ratios": {
+      "social": 0.1054,
+      "solitary": 0.0554,
+      "abstract": 0.1404,
+      "nature_concrete": 0.1777,
+      "emotion": 0.0687,
+      "rational": 0.0795,
+      "action_driven": 0.0783,
+      "wandering": 0.0699,
+      "dark": 0.0759,
+      "bright": 0.1488
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 62
+      },
+      {
+        "word": "日",
+        "count": 50
+      },
+      {
+        "word": "春",
+        "count": 48
+      },
+      {
+        "word": "花",
+        "count": 45
+      },
+      {
+        "word": "成",
+        "count": 36
+      },
+      {
+        "word": "空",
+        "count": 34
+      },
+      {
+        "word": "客",
+        "count": 30
+      },
+      {
+        "word": "新",
+        "count": 30
+      },
+      {
+        "word": "游",
+        "count": 28
+      },
+      {
+        "word": "事",
+        "count": 27
+      },
+      {
+        "word": "行",
+        "count": 27
+      },
+      {
+        "word": "道",
+        "count": 25
+      },
+      {
+        "word": "山",
+        "count": 24
+      },
+      {
+        "word": "守",
+        "count": 24
+      },
+      {
+        "word": "生",
+        "count": 24
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6554,
+      "N_score": 0.4413,
+      "F_score": 0.4634,
+      "P_score": 0.4715
+    },
+    "dark_bright_ratio": 0.6622
+  },
+  "style": {
+    "total_chars": 15806,
+    "heroic_score": 0.4198,
+    "style_label": "兼融",
+    "allusion_density": 0.2025,
+    "realistic_score": 0.5879,
+    "romantic_score": 0.4121,
+    "raw_counts": {
+      "heroic": 68,
+      "gentle": 94,
+      "allusions": 32,
+      "realistic": 107,
+      "romantic": 75
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5376,
+    "N_vs_S": 0.4267,
+    "F_vs_T": 0.6626,
+    "P_vs_J": 0.4715,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ESFJ"
+    }
+  }
+}

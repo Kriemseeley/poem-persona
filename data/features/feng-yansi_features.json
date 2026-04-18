@@ -1,0 +1,148 @@
+{
+  "poet_id": "feng-yansi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9918,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0155,
+    "darkest_poems": [
+      "谒金门·风乍起",
+      "清平乐·雨晴烟晚",
+      "南乡子·细雨湿流光"
+    ],
+    "brightest_poems": [
+      "长命女·春日宴",
+      "鹊踏枝·梅落繁枝千万片",
+      "醉花间·晴雪小园春未到"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 22,
+      "solitary": 9,
+      "abstract": 8,
+      "nature_concrete": 43,
+      "emotion": 22,
+      "rational": 2,
+      "action_driven": 3,
+      "wandering": 17,
+      "dark": 16,
+      "bright": 30
+    },
+    "imagery_ratios": {
+      "social": 0.1279,
+      "solitary": 0.0523,
+      "abstract": 0.0465,
+      "nature_concrete": 0.25,
+      "emotion": 0.1279,
+      "rational": 0.0116,
+      "action_driven": 0.0174,
+      "wandering": 0.0988,
+      "dark": 0.093,
+      "bright": 0.1744
+    },
+    "top_imagery_words": [
+      {
+        "word": "春",
+        "count": 11
+      },
+      {
+        "word": "泪",
+        "count": 8
+      },
+      {
+        "word": "独",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "日",
+        "count": 5
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "满",
+        "count": 5
+      },
+      {
+        "word": "欢",
+        "count": 4
+      },
+      {
+        "word": "燕",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      },
+      {
+        "word": "寒",
+        "count": 4
+      },
+      {
+        "word": "新",
+        "count": 4
+      },
+      {
+        "word": "酒",
+        "count": 3
+      },
+      {
+        "word": "歌",
+        "count": 3
+      },
+      {
+        "word": "相逢",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7097,
+      "N_score": 0.1569,
+      "F_score": 0.9167,
+      "P_score": 0.85
+    },
+    "dark_bright_ratio": 0.6522
+  },
+  "style": {
+    "total_chars": 658,
+    "heroic_score": 0.1176,
+    "style_label": "婉约",
+    "allusion_density": 0.4559,
+    "realistic_score": 0.5385,
+    "romantic_score": 0.4615,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 30,
+      "allusions": 3,
+      "realistic": 7,
+      "romantic": 6
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4137,
+    "N_vs_S": 0.3092,
+    "F_vs_T": 0.4738,
+    "P_vs_J": 0.85,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

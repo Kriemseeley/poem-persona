@@ -1,0 +1,148 @@
+{
+  "poet_id": "liubingzhong",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8764,
+    "sentiment_distribution": {
+      "positive": 0.88,
+      "neutral": 0.01,
+      "negative": 0.11
+    },
+    "emotional_volatility": 0.2855,
+    "darkest_poems": [
+      "沁园春·寄稼轩承旨",
+      "赋羊腰肾羹",
+      "咏余商卿栀子花"
+    ],
+    "brightest_poems": [
+      "湖学别苏召叟",
+      "登升元阁故基",
+      "又借韵小行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 264,
+      "solitary": 99,
+      "abstract": 213,
+      "nature_concrete": 531,
+      "emotion": 185,
+      "rational": 88,
+      "action_driven": 94,
+      "wandering": 238,
+      "dark": 187,
+      "bright": 237
+    },
+    "imagery_ratios": {
+      "social": 0.1236,
+      "solitary": 0.0463,
+      "abstract": 0.0997,
+      "nature_concrete": 0.2486,
+      "emotion": 0.0866,
+      "rational": 0.0412,
+      "action_driven": 0.044,
+      "wandering": 0.1114,
+      "dark": 0.0875,
+      "bright": 0.111
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 66
+      },
+      {
+        "word": "山",
+        "count": 57
+      },
+      {
+        "word": "花",
+        "count": 54
+      },
+      {
+        "word": "无",
+        "count": 52
+      },
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "生",
+        "count": 47
+      },
+      {
+        "word": "客",
+        "count": 44
+      },
+      {
+        "word": "来",
+        "count": 43
+      },
+      {
+        "word": "游",
+        "count": 42
+      },
+      {
+        "word": "日",
+        "count": 42
+      },
+      {
+        "word": "酒",
+        "count": 41
+      },
+      {
+        "word": "去",
+        "count": 41
+      },
+      {
+        "word": "春",
+        "count": 41
+      },
+      {
+        "word": "笑",
+        "count": 34
+      },
+      {
+        "word": "云",
+        "count": 33
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7273,
+      "N_score": 0.2863,
+      "F_score": 0.6777,
+      "P_score": 0.7169
+    },
+    "dark_bright_ratio": 0.559
+  },
+  "style": {
+    "total_chars": 11364,
+    "heroic_score": 0.3323,
+    "style_label": "婉约",
+    "allusion_density": 0.5192,
+    "realistic_score": 0.3835,
+    "romantic_score": 0.6165,
+    "raw_counts": {
+      "heroic": 107,
+      "gentle": 215,
+      "allusions": 59,
+      "realistic": 79,
+      "romantic": 127
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5298,
+    "N_vs_S": 0.4514,
+    "F_vs_T": 0.6243,
+    "P_vs_J": 0.7169,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

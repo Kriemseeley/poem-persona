@@ -1,0 +1,148 @@
+{
+  "poet_id": "ji-kang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8318,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.328,
+    "darkest_poems": [
+      "赠秀才从军·其九",
+      "四言赠兄秀才入军诗 其十五",
+      "四言赠兄秀才入军诗十八首·其十四"
+    ],
+    "brightest_poems": [
+      "赠秀才入军",
+      "幽愤诗",
+      "养生论"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 209,
+      "solitary": 95,
+      "abstract": 421,
+      "nature_concrete": 182,
+      "emotion": 270,
+      "rational": 149,
+      "action_driven": 128,
+      "wandering": 132,
+      "dark": 168,
+      "bright": 295
+    },
+    "imagery_ratios": {
+      "social": 0.102,
+      "solitary": 0.0464,
+      "abstract": 0.2055,
+      "nature_concrete": 0.0888,
+      "emotion": 0.1318,
+      "rational": 0.0727,
+      "action_driven": 0.0625,
+      "wandering": 0.0644,
+      "dark": 0.082,
+      "bright": 0.144
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 170
+      },
+      {
+        "word": "乐",
+        "count": 89
+      },
+      {
+        "word": "无",
+        "count": 80
+      },
+      {
+        "word": "哀",
+        "count": 78
+      },
+      {
+        "word": "情",
+        "count": 64
+      },
+      {
+        "word": "欢",
+        "count": 52
+      },
+      {
+        "word": "志",
+        "count": 46
+      },
+      {
+        "word": "风",
+        "count": 44
+      },
+      {
+        "word": "游",
+        "count": 40
+      },
+      {
+        "word": "理",
+        "count": 40
+      },
+      {
+        "word": "同",
+        "count": 38
+      },
+      {
+        "word": "云",
+        "count": 35
+      },
+      {
+        "word": "变",
+        "count": 32
+      },
+      {
+        "word": "神",
+        "count": 31
+      },
+      {
+        "word": "生",
+        "count": 29
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6875,
+      "N_score": 0.6982,
+      "F_score": 0.6444,
+      "P_score": 0.5077
+    },
+    "dark_bright_ratio": 0.6371
+  },
+  "style": {
+    "total_chars": 13836,
+    "heroic_score": 0.1879,
+    "style_label": "婉约",
+    "allusion_density": 0.5132,
+    "realistic_score": 0.3789,
+    "romantic_score": 0.6211,
+    "raw_counts": {
+      "heroic": 31,
+      "gentle": 134,
+      "allusions": 71,
+      "realistic": 36,
+      "romantic": 59
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4377,
+    "N_vs_S": 0.6597,
+    "F_vs_T": 0.6502,
+    "P_vs_J": 0.5077,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

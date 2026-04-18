@@ -1,0 +1,148 @@
+{
+  "poet_id": "hanyu",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8749,
+    "sentiment_distribution": {
+      "positive": 0.86,
+      "neutral": 0.05,
+      "negative": 0.09
+    },
+    "emotional_volatility": 0.2781,
+    "darkest_poems": [
+      "原毁",
+      "与陈给事书",
+      "山石"
+    ],
+    "brightest_poems": [
+      "城南联句",
+      "荐士（荐孟郊于郑馀庆也）",
+      "卢郎中云夫寄示送盘谷子诗两章歌以和之"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 295,
+      "solitary": 135,
+      "abstract": 781,
+      "nature_concrete": 704,
+      "emotion": 238,
+      "rational": 516,
+      "action_driven": 472,
+      "wandering": 437,
+      "dark": 356,
+      "bright": 501
+    },
+    "imagery_ratios": {
+      "social": 0.0665,
+      "solitary": 0.0304,
+      "abstract": 0.1761,
+      "nature_concrete": 0.1587,
+      "emotion": 0.0537,
+      "rational": 0.1163,
+      "action_driven": 0.1064,
+      "wandering": 0.0985,
+      "dark": 0.0803,
+      "bright": 0.113
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 208
+      },
+      {
+        "word": "生",
+        "count": 125
+      },
+      {
+        "word": "心",
+        "count": 110
+      },
+      {
+        "word": "道",
+        "count": 105
+      },
+      {
+        "word": "事",
+        "count": 95
+      },
+      {
+        "word": "行",
+        "count": 90
+      },
+      {
+        "word": "日",
+        "count": 89
+      },
+      {
+        "word": "去",
+        "count": 69
+      },
+      {
+        "word": "死",
+        "count": 69
+      },
+      {
+        "word": "云",
+        "count": 67
+      },
+      {
+        "word": "来",
+        "count": 67
+      },
+      {
+        "word": "明",
+        "count": 66
+      },
+      {
+        "word": "功",
+        "count": 62
+      },
+      {
+        "word": "义",
+        "count": 60
+      },
+      {
+        "word": "志",
+        "count": 56
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.686,
+      "N_score": 0.5259,
+      "F_score": 0.3156,
+      "P_score": 0.4807
+    },
+    "dark_bright_ratio": 0.5846
+  },
+  "style": {
+    "total_chars": 38626,
+    "heroic_score": 0.4746,
+    "style_label": "兼融",
+    "allusion_density": 0.8026,
+    "realistic_score": 0.5521,
+    "romantic_score": 0.4479,
+    "raw_counts": {
+      "heroic": 168,
+      "gentle": 186,
+      "allusions": 310,
+      "realistic": 212,
+      "romantic": 172
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5803,
+    "N_vs_S": 0.4869,
+    "F_vs_T": 0.4359,
+    "P_vs_J": 0.4807,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ESTJ"
+    }
+  }
+}

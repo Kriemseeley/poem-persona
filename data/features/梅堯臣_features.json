@@ -1,0 +1,148 @@
+{
+  "poet_id": "梅堯臣",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.549,
+    "sentiment_distribution": {
+      "positive": 0.51,
+      "neutral": 0.07,
+      "negative": 0.42
+    },
+    "emotional_volatility": 0.3995,
+    "darkest_poems": [
+      "傷白雞",
+      "送河清賈主簿歸任",
+      "上巳日午橋石瀨中得雙鱖魚"
+    ],
+    "brightest_poems": [
+      "黄河",
+      "依韻和希深立春後祀風伯雨師畢過午橋莊",
+      "希深惠書言與師魯永叔子聰幾道遊嵩因誦而韻之"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 82,
+      "solitary": 90,
+      "abstract": 70,
+      "nature_concrete": 246,
+      "emotion": 57,
+      "rational": 30,
+      "action_driven": 23,
+      "wandering": 61,
+      "dark": 100,
+      "bright": 100
+    },
+    "imagery_ratios": {
+      "social": 0.0955,
+      "solitary": 0.1048,
+      "abstract": 0.0815,
+      "nature_concrete": 0.2864,
+      "emotion": 0.0664,
+      "rational": 0.0349,
+      "action_driven": 0.0268,
+      "wandering": 0.071,
+      "dark": 0.1164,
+      "bright": 0.1164
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 30
+      },
+      {
+        "word": "山",
+        "count": 30
+      },
+      {
+        "word": "客",
+        "count": 28
+      },
+      {
+        "word": "清",
+        "count": 28
+      },
+      {
+        "word": "空",
+        "count": 28
+      },
+      {
+        "word": "水",
+        "count": 25
+      },
+      {
+        "word": "日",
+        "count": 25
+      },
+      {
+        "word": "寒",
+        "count": 24
+      },
+      {
+        "word": "春",
+        "count": 21
+      },
+      {
+        "word": "苦",
+        "count": 20
+      },
+      {
+        "word": "雨",
+        "count": 19
+      },
+      {
+        "word": "草",
+        "count": 19
+      },
+      {
+        "word": "石",
+        "count": 18
+      },
+      {
+        "word": "行",
+        "count": 18
+      },
+      {
+        "word": "花",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4767,
+      "N_score": 0.2215,
+      "F_score": 0.6552,
+      "P_score": 0.7262
+    },
+    "dark_bright_ratio": 0.5
+  },
+  "style": {
+    "total_chars": 7126,
+    "heroic_score": 0.1765,
+    "style_label": "婉约",
+    "allusion_density": 0.4631,
+    "realistic_score": 0.5217,
+    "romantic_score": 0.4783,
+    "raw_counts": {
+      "heroic": 12,
+      "gentle": 56,
+      "allusions": 33,
+      "realistic": 48,
+      "romantic": 44
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3266,
+    "N_vs_S": 0.3499,
+    "F_vs_T": 0.7271,
+    "P_vs_J": 0.7262,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

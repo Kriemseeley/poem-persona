@@ -1,0 +1,148 @@
+{
+  "poet_id": "wangshuai",
+  "poem_count": 20,
+  "sentiment": {
+    "poem_count_analyzed": 20,
+    "avg_sentiment": 0.8534,
+    "sentiment_distribution": {
+      "positive": 0.85,
+      "neutral": 0.05,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2807,
+    "darkest_poems": [
+      "观蛮童为伎之作",
+      "相和歌辞。子夜春歌",
+      "山居幽趣断前诗句成"
+    ],
+    "brightest_poems": [
+      "飞燕篇",
+      "和靳天章彭城怀古",
+      "赋得明星玉女坛送廉察尉华阴"
+    ]
+  },
+  "imagery": {
+    "total_poems": 20,
+    "total_imagery_counts": {
+      "social": 44,
+      "solitary": 23,
+      "abstract": 42,
+      "nature_concrete": 109,
+      "emotion": 32,
+      "rational": 18,
+      "action_driven": 24,
+      "wandering": 47,
+      "dark": 39,
+      "bright": 59
+    },
+    "imagery_ratios": {
+      "social": 0.1007,
+      "solitary": 0.0526,
+      "abstract": 0.0961,
+      "nature_concrete": 0.2494,
+      "emotion": 0.0732,
+      "rational": 0.0412,
+      "action_driven": 0.0549,
+      "wandering": 0.1076,
+      "dark": 0.0892,
+      "bright": 0.135
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "云",
+        "count": 13
+      },
+      {
+        "word": "笑",
+        "count": 12
+      },
+      {
+        "word": "来",
+        "count": 12
+      },
+      {
+        "word": "山",
+        "count": 11
+      },
+      {
+        "word": "夜",
+        "count": 11
+      },
+      {
+        "word": "日",
+        "count": 10
+      },
+      {
+        "word": "花",
+        "count": 10
+      },
+      {
+        "word": "无",
+        "count": 9
+      },
+      {
+        "word": "风",
+        "count": 9
+      },
+      {
+        "word": "春",
+        "count": 9
+      },
+      {
+        "word": "明",
+        "count": 9
+      },
+      {
+        "word": "客",
+        "count": 8
+      },
+      {
+        "word": "行",
+        "count": 8
+      },
+      {
+        "word": "落",
+        "count": 7
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6567,
+      "N_score": 0.2781,
+      "F_score": 0.64,
+      "P_score": 0.662
+    },
+    "dark_bright_ratio": 0.602
+  },
+  "style": {
+    "total_chars": 2126,
+    "heroic_score": 0.3137,
+    "style_label": "婉约",
+    "allusion_density": 0.7056,
+    "realistic_score": 0.2326,
+    "romantic_score": 0.7674,
+    "raw_counts": {
+      "heroic": 16,
+      "gentle": 35,
+      "allusions": 15,
+      "realistic": 10,
+      "romantic": 33
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4852,
+    "N_vs_S": 0.5228,
+    "F_vs_T": 0.6007,
+    "P_vs_J": 0.662,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

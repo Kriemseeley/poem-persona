@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhangxue",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.6777,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.0,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.3836,
+    "darkest_poems": [
+      "春游值雨",
+      "柳",
+      "桃花溪"
+    ],
+    "brightest_poems": [
+      "山行留客",
+      "流河驿",
+      "点绛唇"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 19,
+      "solitary": 9,
+      "abstract": 8,
+      "nature_concrete": 40,
+      "emotion": 9,
+      "rational": 2,
+      "action_driven": 3,
+      "wandering": 17,
+      "dark": 4,
+      "bright": 16
+    },
+    "imagery_ratios": {
+      "social": 0.1496,
+      "solitary": 0.0709,
+      "abstract": 0.063,
+      "nature_concrete": 0.315,
+      "emotion": 0.0709,
+      "rational": 0.0157,
+      "action_driven": 0.0236,
+      "wandering": 0.1339,
+      "dark": 0.0315,
+      "bright": 0.126
+    },
+    "top_imagery_words": [
+      {
+        "word": "云",
+        "count": 7
+      },
+      {
+        "word": "清",
+        "count": 5
+      },
+      {
+        "word": "流",
+        "count": 5
+      },
+      {
+        "word": "春",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "雨",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "饮",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "花",
+        "count": 3
+      },
+      {
+        "word": "宴",
+        "count": 2
+      },
+      {
+        "word": "酒",
+        "count": 2
+      },
+      {
+        "word": "欢",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6786,
+      "N_score": 0.1667,
+      "F_score": 0.8182,
+      "P_score": 0.85
+    },
+    "dark_bright_ratio": 0.8
+  },
+  "style": {
+    "total_chars": 535,
+    "heroic_score": 0.25,
+    "style_label": "婉约",
+    "allusion_density": 0.1869,
+    "realistic_score": 0.2308,
+    "romantic_score": 0.7692,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 12,
+      "allusions": 1,
+      "realistic": 3,
+      "romantic": 10
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4643,
+    "N_vs_S": 0.4679,
+    "F_vs_T": 0.7927,
+    "P_vs_J": 0.85,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

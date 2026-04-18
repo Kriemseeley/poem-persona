@@ -1,0 +1,148 @@
+{
+  "poet_id": "mengjiayo",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8441,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.2,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.2066,
+    "darkest_poems": [
+      "怨诗",
+      "古别离",
+      "劝学"
+    ],
+    "brightest_poems": [
+      "洛桥晚望",
+      "古怨别",
+      "登科后"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 3,
+      "solitary": 3,
+      "abstract": 16,
+      "nature_concrete": 27,
+      "emotion": 24,
+      "rational": 2,
+      "action_driven": 7,
+      "wandering": 12,
+      "dark": 5,
+      "bright": 9
+    },
+    "imagery_ratios": {
+      "social": 0.0278,
+      "solitary": 0.0278,
+      "abstract": 0.1481,
+      "nature_concrete": 0.25,
+      "emotion": 0.2222,
+      "rational": 0.0185,
+      "action_driven": 0.0648,
+      "wandering": 0.1111,
+      "dark": 0.0463,
+      "bright": 0.0833
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 18
+      },
+      {
+        "word": "志",
+        "count": 4
+      },
+      {
+        "word": "水",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "别",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "归",
+        "count": 3
+      },
+      {
+        "word": "行",
+        "count": 3
+      },
+      {
+        "word": "春",
+        "count": 3
+      },
+      {
+        "word": "明",
+        "count": 3
+      },
+      {
+        "word": "生",
+        "count": 3
+      },
+      {
+        "word": "游",
+        "count": 2
+      },
+      {
+        "word": "无",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5,
+      "N_score": 0.3721,
+      "F_score": 0.9231,
+      "P_score": 0.6316
+    },
+    "dark_bright_ratio": 0.6429
+  },
+  "style": {
+    "total_chars": 443,
+    "heroic_score": 0.125,
+    "style_label": "婉约",
+    "allusion_density": 1.1287,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 7,
+      "allusions": 5,
+      "realistic": 0,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3125,
+    "N_vs_S": 0.436,
+    "F_vs_T": 0.6682,
+    "P_vs_J": 0.6316,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

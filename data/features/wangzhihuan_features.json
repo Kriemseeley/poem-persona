@@ -1,0 +1,148 @@
+{
+  "poet_id": "wangzhihuan",
+  "poem_count": 6,
+  "sentiment": {
+    "poem_count_analyzed": 6,
+    "avg_sentiment": 0.6546,
+    "sentiment_distribution": {
+      "positive": 0.6667,
+      "neutral": 0.0,
+      "negative": 0.3333
+    },
+    "emotional_volatility": 0.3841,
+    "darkest_poems": [
+      "宴词",
+      "九日送别",
+      "登鹳雀楼"
+    ],
+    "brightest_poems": [
+      "凉州词二首",
+      "凉州词二首·其一",
+      "送别"
+    ]
+  },
+  "imagery": {
+    "total_poems": 6,
+    "total_imagery_counts": {
+      "social": 4,
+      "solitary": 4,
+      "abstract": 2,
+      "nature_concrete": 27,
+      "emotion": 5,
+      "rational": 0,
+      "action_driven": 1,
+      "wandering": 8,
+      "dark": 2,
+      "bright": 4
+    },
+    "imagery_ratios": {
+      "social": 0.0702,
+      "solitary": 0.0702,
+      "abstract": 0.0351,
+      "nature_concrete": 0.4737,
+      "emotion": 0.0877,
+      "rational": 0.0,
+      "action_driven": 0.0175,
+      "wandering": 0.1404,
+      "dark": 0.0351,
+      "bright": 0.0702
+    },
+    "top_imagery_words": [
+      {
+        "word": "河",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "云",
+        "count": 3
+      },
+      {
+        "word": "柳",
+        "count": 3
+      },
+      {
+        "word": "春",
+        "count": 3
+      },
+      {
+        "word": "城",
+        "count": 2
+      },
+      {
+        "word": "孤",
+        "count": 2
+      },
+      {
+        "word": "关",
+        "count": 2
+      },
+      {
+        "word": "日",
+        "count": 2
+      },
+      {
+        "word": "怨",
+        "count": 2
+      },
+      {
+        "word": "苦",
+        "count": 2
+      },
+      {
+        "word": "流",
+        "count": 2
+      },
+      {
+        "word": "归",
+        "count": 2
+      },
+      {
+        "word": "去",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5,
+      "N_score": 0.069,
+      "F_score": 1.0,
+      "P_score": 0.8889
+    },
+    "dark_bright_ratio": 0.6667
+  },
+  "style": {
+    "total_chars": 231,
+    "heroic_score": 0.1667,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.0,
+    "romantic_score": 1.0,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 5,
+      "allusions": 0,
+      "realistic": 0,
+      "romantic": 3
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3333,
+    "N_vs_S": 0.5345,
+    "F_vs_T": 0.8841,
+    "P_vs_J": 0.8889,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

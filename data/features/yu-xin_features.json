@@ -1,0 +1,148 @@
+{
+  "poet_id": "yu-xin",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9957,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0115,
+    "darkest_poems": [
+      "重别周尚书二首·其一",
+      "怨歌行",
+      "拟咏怀·十一"
+    ],
+    "brightest_poems": [
+      "小园赋",
+      "拟咏怀诗十八",
+      "春赋"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 86,
+      "solitary": 46,
+      "abstract": 112,
+      "nature_concrete": 304,
+      "emotion": 84,
+      "rational": 74,
+      "action_driven": 68,
+      "wandering": 68,
+      "dark": 115,
+      "bright": 67
+    },
+    "imagery_ratios": {
+      "social": 0.084,
+      "solitary": 0.0449,
+      "abstract": 0.1094,
+      "nature_concrete": 0.2969,
+      "emotion": 0.082,
+      "rational": 0.0723,
+      "action_driven": 0.0664,
+      "wandering": 0.0664,
+      "dark": 0.1123,
+      "bright": 0.0654
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 34
+      },
+      {
+        "word": "山",
+        "count": 33
+      },
+      {
+        "word": "风",
+        "count": 27
+      },
+      {
+        "word": "河",
+        "count": 25
+      },
+      {
+        "word": "水",
+        "count": 22
+      },
+      {
+        "word": "落",
+        "count": 20
+      },
+      {
+        "word": "心",
+        "count": 18
+      },
+      {
+        "word": "马",
+        "count": 18
+      },
+      {
+        "word": "泪",
+        "count": 16
+      },
+      {
+        "word": "花",
+        "count": 15
+      },
+      {
+        "word": "柳",
+        "count": 14
+      },
+      {
+        "word": "城",
+        "count": 13
+      },
+      {
+        "word": "关",
+        "count": 13
+      },
+      {
+        "word": "树",
+        "count": 13
+      },
+      {
+        "word": "游",
+        "count": 12
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6515,
+      "N_score": 0.2692,
+      "F_score": 0.5316,
+      "P_score": 0.5
+    },
+    "dark_bright_ratio": 0.3681
+  },
+  "style": {
+    "total_chars": 6254,
+    "heroic_score": 0.4144,
+    "style_label": "兼融",
+    "allusion_density": 0.4157,
+    "realistic_score": 0.3488,
+    "romantic_score": 0.6512,
+    "raw_counts": {
+      "heroic": 46,
+      "gentle": 65,
+      "allusions": 26,
+      "realistic": 30,
+      "romantic": 56
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.533,
+    "N_vs_S": 0.4602,
+    "F_vs_T": 0.2773,
+    "P_vs_J": 0.5,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ESTJ"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "王禹偁",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6233,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.07,
+      "negative": 0.33
+    },
+    "emotional_volatility": 0.4232,
+    "darkest_poems": [
+      "合崖湫",
+      "不見陽城驛",
+      "五哀詩 故太子中允知洛陽縣潁公"
+    ],
+    "brightest_poems": [
+      "老態",
+      "揚州池亭即事",
+      "月波樓詠懷"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 209,
+      "solitary": 160,
+      "abstract": 232,
+      "nature_concrete": 398,
+      "emotion": 114,
+      "rational": 199,
+      "action_driven": 106,
+      "wandering": 157,
+      "dark": 188,
+      "bright": 205
+    },
+    "imagery_ratios": {
+      "social": 0.1062,
+      "solitary": 0.0813,
+      "abstract": 0.1179,
+      "nature_concrete": 0.2022,
+      "emotion": 0.0579,
+      "rational": 0.1011,
+      "action_driven": 0.0539,
+      "wandering": 0.0798,
+      "dark": 0.0955,
+      "bright": 0.1042
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 78
+      },
+      {
+        "word": "道",
+        "count": 55
+      },
+      {
+        "word": "心",
+        "count": 52
+      },
+      {
+        "word": "事",
+        "count": 52
+      },
+      {
+        "word": "名",
+        "count": 52
+      },
+      {
+        "word": "生",
+        "count": 52
+      },
+      {
+        "word": "空",
+        "count": 48
+      },
+      {
+        "word": "客",
+        "count": 42
+      },
+      {
+        "word": "日",
+        "count": 39
+      },
+      {
+        "word": "行",
+        "count": 35
+      },
+      {
+        "word": "同",
+        "count": 32
+      },
+      {
+        "word": "月",
+        "count": 32
+      },
+      {
+        "word": "清",
+        "count": 30
+      },
+      {
+        "word": "水",
+        "count": 30
+      },
+      {
+        "word": "功",
+        "count": 28
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5664,
+      "N_score": 0.3683,
+      "F_score": 0.3642,
+      "P_score": 0.597
+    },
+    "dark_bright_ratio": 0.5216
+  },
+  "style": {
+    "total_chars": 18850,
+    "heroic_score": 0.3514,
+    "style_label": "婉约",
+    "allusion_density": 0.3448,
+    "realistic_score": 0.6335,
+    "romantic_score": 0.3665,
+    "raw_counts": {
+      "heroic": 52,
+      "gentle": 96,
+      "allusions": 65,
+      "realistic": 140,
+      "romantic": 81
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4589,
+    "N_vs_S": 0.3674,
+    "F_vs_T": 0.6053,
+    "P_vs_J": 0.597,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

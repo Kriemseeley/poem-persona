@@ -1,0 +1,148 @@
+{
+  "poet_id": "lidu",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8179,
+    "sentiment_distribution": {
+      "positive": 0.81,
+      "neutral": 0.04,
+      "negative": 0.15
+    },
+    "emotional_volatility": 0.3174,
+    "darkest_poems": [
+      "始为奉礼忆昌谷山居",
+      "苏小小墓",
+      "马诗二十三首·其二"
+    ],
+    "brightest_poems": [
+      "公莫舞歌",
+      "送沈亚之歌·并序",
+      "感讽五首·其五"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 128,
+      "solitary": 100,
+      "abstract": 158,
+      "nature_concrete": 587,
+      "emotion": 110,
+      "rational": 29,
+      "action_driven": 56,
+      "wandering": 112,
+      "dark": 227,
+      "bright": 218
+    },
+    "imagery_ratios": {
+      "social": 0.0742,
+      "solitary": 0.058,
+      "abstract": 0.0916,
+      "nature_concrete": 0.3403,
+      "emotion": 0.0638,
+      "rational": 0.0168,
+      "action_driven": 0.0325,
+      "wandering": 0.0649,
+      "dark": 0.1316,
+      "bright": 0.1264
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 61
+      },
+      {
+        "word": "花",
+        "count": 52
+      },
+      {
+        "word": "空",
+        "count": 46
+      },
+      {
+        "word": "水",
+        "count": 46
+      },
+      {
+        "word": "山",
+        "count": 44
+      },
+      {
+        "word": "云",
+        "count": 44
+      },
+      {
+        "word": "马",
+        "count": 41
+      },
+      {
+        "word": "日",
+        "count": 38
+      },
+      {
+        "word": "月",
+        "count": 38
+      },
+      {
+        "word": "无",
+        "count": 37
+      },
+      {
+        "word": "香",
+        "count": 36
+      },
+      {
+        "word": "客",
+        "count": 34
+      },
+      {
+        "word": "春",
+        "count": 32
+      },
+      {
+        "word": "光",
+        "count": 32
+      },
+      {
+        "word": "生",
+        "count": 32
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5614,
+      "N_score": 0.2121,
+      "F_score": 0.7914,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.4899
+  },
+  "style": {
+    "total_chars": 8700,
+    "heroic_score": 0.3444,
+    "style_label": "婉约",
+    "allusion_density": 0.3448,
+    "realistic_score": 0.3297,
+    "romantic_score": 0.6703,
+    "raw_counts": {
+      "heroic": 83,
+      "gentle": 158,
+      "allusions": 30,
+      "realistic": 91,
+      "romantic": 185
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4529,
+    "N_vs_S": 0.4412,
+    "F_vs_T": 0.7131,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

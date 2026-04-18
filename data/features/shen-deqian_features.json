@@ -1,0 +1,148 @@
+{
+  "poet_id": "shen-deqian",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8402,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.294,
+    "darkest_poems": [
+      "过许州",
+      "吴山怀古（四首选一）",
+      "雨泊话旧"
+    ],
+    "brightest_poems": [
+      "江村",
+      "鹦鹉洲吊祢处士",
+      "雨馀泛舟三潭同厉樊榭孝廉作"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 14,
+      "solitary": 15,
+      "abstract": 30,
+      "nature_concrete": 71,
+      "emotion": 14,
+      "rational": 7,
+      "action_driven": 15,
+      "wandering": 29,
+      "dark": 30,
+      "bright": 13
+    },
+    "imagery_ratios": {
+      "social": 0.0588,
+      "solitary": 0.063,
+      "abstract": 0.1261,
+      "nature_concrete": 0.2983,
+      "emotion": 0.0588,
+      "rational": 0.0294,
+      "action_driven": 0.063,
+      "wandering": 0.1218,
+      "dark": 0.1261,
+      "bright": 0.0546
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 15
+      },
+      {
+        "word": "游",
+        "count": 10
+      },
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "空",
+        "count": 8
+      },
+      {
+        "word": "雨",
+        "count": 8
+      },
+      {
+        "word": "云",
+        "count": 6
+      },
+      {
+        "word": "石",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "破",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "水",
+        "count": 4
+      },
+      {
+        "word": "海",
+        "count": 4
+      },
+      {
+        "word": "去",
+        "count": 4
+      },
+      {
+        "word": "行",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4828,
+      "N_score": 0.297,
+      "F_score": 0.6667,
+      "P_score": 0.6591
+    },
+    "dark_bright_ratio": 0.3023
+  },
+  "style": {
+    "total_chars": 1231,
+    "heroic_score": 0.4848,
+    "style_label": "兼融",
+    "allusion_density": 0.6499,
+    "realistic_score": 0.35,
+    "romantic_score": 0.65,
+    "raw_counts": {
+      "heroic": 16,
+      "gentle": 17,
+      "allusions": 8,
+      "realistic": 7,
+      "romantic": 13
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4838,
+    "N_vs_S": 0.4735,
+    "F_vs_T": 0.6273,
+    "P_vs_J": 0.6591,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

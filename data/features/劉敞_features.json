@@ -1,0 +1,148 @@
+{
+  "poet_id": "劉敞",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.625,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.11,
+      "negative": 0.29
+    },
+    "emotional_volatility": 0.3742,
+    "darkest_poems": [
+      "雜詩二十二首  其八",
+      "雜詩二十二首  其二一",
+      "閔雨詩  其八"
+    ],
+    "brightest_poems": [
+      "逐伯强文",
+      "偶作二首  其二",
+      "得汝州舍弟新詩"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 46,
+      "solitary": 11,
+      "abstract": 88,
+      "nature_concrete": 97,
+      "emotion": 35,
+      "rational": 51,
+      "action_driven": 25,
+      "wandering": 45,
+      "dark": 37,
+      "bright": 69
+    },
+    "imagery_ratios": {
+      "social": 0.0913,
+      "solitary": 0.0218,
+      "abstract": 0.1746,
+      "nature_concrete": 0.1925,
+      "emotion": 0.0694,
+      "rational": 0.1012,
+      "action_driven": 0.0496,
+      "wandering": 0.0893,
+      "dark": 0.0734,
+      "bright": 0.1369
+    },
+    "top_imagery_words": [
+      {
+        "word": "游",
+        "count": 24
+      },
+      {
+        "word": "山",
+        "count": 18
+      },
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "生",
+        "count": 16
+      },
+      {
+        "word": "道",
+        "count": 14
+      },
+      {
+        "word": "水",
+        "count": 14
+      },
+      {
+        "word": "事",
+        "count": 12
+      },
+      {
+        "word": "神",
+        "count": 11
+      },
+      {
+        "word": "化",
+        "count": 11
+      },
+      {
+        "word": "日",
+        "count": 11
+      },
+      {
+        "word": "悲",
+        "count": 11
+      },
+      {
+        "word": "空",
+        "count": 10
+      },
+      {
+        "word": "名",
+        "count": 10
+      },
+      {
+        "word": "流",
+        "count": 10
+      },
+      {
+        "word": "盛",
+        "count": 10
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.807,
+      "N_score": 0.4757,
+      "F_score": 0.407,
+      "P_score": 0.6429
+    },
+    "dark_bright_ratio": 0.6509
+  },
+  "style": {
+    "total_chars": 5775,
+    "heroic_score": 0.5208,
+    "style_label": "兼融",
+    "allusion_density": 0.4329,
+    "realistic_score": 0.5147,
+    "romantic_score": 0.4853,
+    "raw_counts": {
+      "heroic": 25,
+      "gentle": 23,
+      "allusions": 25,
+      "realistic": 35,
+      "romantic": 33
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6639,
+    "N_vs_S": 0.4805,
+    "F_vs_T": 0.5777,
+    "P_vs_J": 0.6429,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

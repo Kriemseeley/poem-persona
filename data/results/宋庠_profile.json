@@ -1,0 +1,36 @@
+{
+  "poet_id": "宋庠",
+  "name": "宋庠",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 44,
+      "N_S": 52,
+      "F_T": 72,
+      "P_J": 57
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为ENFP。生平显示其为官严谨（J倾向），但NLP数据揭示其文字内核：N指标（0.517）显示其意象兼具抽象与具象，偏向浪漫与联想；F指标（0.720）极高，情感词汇密度大，波动性强，符合F型情感充沛、内省敏感的特质；P指标（0.571）表明其作品中有随性、流动的意象，与官场生涯的规划性（J）形成“表J里P”的反差。E/I指标（0.444）偏I，结合其宦海浮沉与作品内倾气质，更符合ENFP中“外向直觉”但情感内化的特征。"
+  },
+  "persona": {
+    "title": "官场理想家、情感内耗王",
+    "description": "人生信条：在体制内卷，在诗里emo",
+    "signature_poem": "绿杨烟外晓寒轻，红杏枝头春意闹",
+    "modern_translation": "表面岁月静好，内心戏已拉满"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4435,
+    "N_vs_S": 0.5166,
+    "F_vs_T": 0.7195,
+    "P_vs_J": 0.5714,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

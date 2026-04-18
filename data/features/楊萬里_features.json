@@ -1,0 +1,148 @@
+{
+  "poet_id": "楊萬里",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5057,
+    "sentiment_distribution": {
+      "positive": 0.43,
+      "neutral": 0.11,
+      "negative": 0.46
+    },
+    "emotional_volatility": 0.4134,
+    "darkest_poems": [
+      "除夕前一日歸舟夜泊曲渦市宿治平寺",
+      "又和見喜病間",
+      "迓新守值雨"
+    ],
+    "brightest_poems": [
+      "題湘中館二首  其二",
+      "題照上人迎翠軒二首  其一",
+      "負丞零陵更盡而代者未至家君携老幼先歸追送出城正值泥雨萬感驟集"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 73,
+      "solitary": 59,
+      "abstract": 54,
+      "nature_concrete": 192,
+      "emotion": 70,
+      "rational": 31,
+      "action_driven": 28,
+      "wandering": 70,
+      "dark": 81,
+      "bright": 148
+    },
+    "imagery_ratios": {
+      "social": 0.0906,
+      "solitary": 0.0732,
+      "abstract": 0.067,
+      "nature_concrete": 0.2382,
+      "emotion": 0.0868,
+      "rational": 0.0385,
+      "action_driven": 0.0347,
+      "wandering": 0.0868,
+      "dark": 0.1005,
+      "bright": 0.1836
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 35
+      },
+      {
+        "word": "客",
+        "count": 34
+      },
+      {
+        "word": "花",
+        "count": 33
+      },
+      {
+        "word": "雨",
+        "count": 32
+      },
+      {
+        "word": "寒",
+        "count": 30
+      },
+      {
+        "word": "春",
+        "count": 28
+      },
+      {
+        "word": "笑",
+        "count": 24
+      },
+      {
+        "word": "行",
+        "count": 23
+      },
+      {
+        "word": "苦",
+        "count": 22
+      },
+      {
+        "word": "生",
+        "count": 22
+      },
+      {
+        "word": "日",
+        "count": 21
+      },
+      {
+        "word": "晴",
+        "count": 19
+      },
+      {
+        "word": "心",
+        "count": 18
+      },
+      {
+        "word": "愁",
+        "count": 17
+      },
+      {
+        "word": "竹",
+        "count": 16
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.553,
+      "N_score": 0.2195,
+      "F_score": 0.6931,
+      "P_score": 0.7143
+    },
+    "dark_bright_ratio": 0.6463
+  },
+  "style": {
+    "total_chars": 5505,
+    "heroic_score": 0.2698,
+    "style_label": "婉约",
+    "allusion_density": 0.0908,
+    "realistic_score": 0.8023,
+    "romantic_score": 0.1977,
+    "raw_counts": {
+      "heroic": 17,
+      "gentle": 46,
+      "allusions": 5,
+      "realistic": 69,
+      "romantic": 17
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4114,
+    "N_vs_S": 0.2086,
+    "F_vs_T": 0.76,
+    "P_vs_J": 0.7143,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

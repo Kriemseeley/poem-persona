@@ -1,0 +1,148 @@
+{
+  "poet_id": "li-yi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8695,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2869,
+    "darkest_poems": [
+      "竹窗闻风寄苗发司空曙",
+      "江南曲",
+      "从军北征"
+    ],
+    "brightest_poems": [
+      "汴河曲",
+      "春夜闻笛",
+      "写情"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 3,
+      "solitary": 4,
+      "abstract": 5,
+      "nature_concrete": 24,
+      "emotion": 9,
+      "rational": 3,
+      "action_driven": 5,
+      "wandering": 10,
+      "dark": 11,
+      "bright": 12
+    },
+    "imagery_ratios": {
+      "social": 0.0349,
+      "solitary": 0.0465,
+      "abstract": 0.0581,
+      "nature_concrete": 0.2791,
+      "emotion": 0.1047,
+      "rational": 0.0349,
+      "action_driven": 0.0581,
+      "wandering": 0.1163,
+      "dark": 0.1279,
+      "bright": 0.1395
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "海",
+        "count": 3
+      },
+      {
+        "word": "月",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "落",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      },
+      {
+        "word": "春",
+        "count": 3
+      },
+      {
+        "word": "乐",
+        "count": 3
+      },
+      {
+        "word": "明",
+        "count": 3
+      },
+      {
+        "word": "客",
+        "count": 2
+      },
+      {
+        "word": "心",
+        "count": 2
+      },
+      {
+        "word": "水",
+        "count": 2
+      },
+      {
+        "word": "雪",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4286,
+      "N_score": 0.1724,
+      "F_score": 0.75,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.5217
+  },
+  "style": {
+    "total_chars": 417,
+    "heroic_score": 0.4286,
+    "style_label": "兼融",
+    "allusion_density": 0.4796,
+    "realistic_score": 0.6667,
+    "romantic_score": 0.3333,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 8,
+      "allusions": 2,
+      "realistic": 2,
+      "romantic": 1
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4286,
+    "N_vs_S": 0.2529,
+    "F_vs_T": 0.6619,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

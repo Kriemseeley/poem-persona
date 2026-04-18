@@ -1,0 +1,148 @@
+{
+  "poet_id": "華鎮",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5314,
+    "sentiment_distribution": {
+      "positive": 0.53,
+      "neutral": 0.03,
+      "negative": 0.44
+    },
+    "emotional_volatility": 0.4373,
+    "darkest_poems": [
+      "詠古十六首  其一",
+      "詠古十六首  其八",
+      "春日雜興十五首  其一五"
+    ],
+    "brightest_poems": [
+      "春日雜興十五首  其一",
+      "春日雜興十五首  其五",
+      "湖南運使柯少卿用廣西提刑曹司勳遊嶽麓寺韵送廣西行俾令同賦"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 122,
+      "solitary": 126,
+      "abstract": 171,
+      "nature_concrete": 291,
+      "emotion": 80,
+      "rational": 77,
+      "action_driven": 72,
+      "wandering": 91,
+      "dark": 113,
+      "bright": 200
+    },
+    "imagery_ratios": {
+      "social": 0.0908,
+      "solitary": 0.0938,
+      "abstract": 0.1273,
+      "nature_concrete": 0.2167,
+      "emotion": 0.0596,
+      "rational": 0.0573,
+      "action_driven": 0.0536,
+      "wandering": 0.0678,
+      "dark": 0.0841,
+      "bright": 0.1489
+    },
+    "top_imagery_words": [
+      {
+        "word": "日",
+        "count": 58
+      },
+      {
+        "word": "清",
+        "count": 43
+      },
+      {
+        "word": "山",
+        "count": 42
+      },
+      {
+        "word": "心",
+        "count": 38
+      },
+      {
+        "word": "明",
+        "count": 36
+      },
+      {
+        "word": "光",
+        "count": 27
+      },
+      {
+        "word": "生",
+        "count": 27
+      },
+      {
+        "word": "流",
+        "count": 26
+      },
+      {
+        "word": "神",
+        "count": 25
+      },
+      {
+        "word": "客",
+        "count": 24
+      },
+      {
+        "word": "落",
+        "count": 23
+      },
+      {
+        "word": "春",
+        "count": 23
+      },
+      {
+        "word": "真",
+        "count": 22
+      },
+      {
+        "word": "水",
+        "count": 22
+      },
+      {
+        "word": "功",
+        "count": 22
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4919,
+      "N_score": 0.3701,
+      "F_score": 0.5096,
+      "P_score": 0.5583
+    },
+    "dark_bright_ratio": 0.639
+  },
+  "style": {
+    "total_chars": 13516,
+    "heroic_score": 0.3819,
+    "style_label": "婉约",
+    "allusion_density": 0.3773,
+    "realistic_score": 0.3095,
+    "romantic_score": 0.6905,
+    "raw_counts": {
+      "heroic": 55,
+      "gentle": 89,
+      "allusions": 51,
+      "realistic": 52,
+      "romantic": 116
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4369,
+    "N_vs_S": 0.5303,
+    "F_vs_T": 0.6921,
+    "P_vs_J": 0.5583,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

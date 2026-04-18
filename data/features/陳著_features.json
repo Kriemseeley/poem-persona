@@ -1,0 +1,148 @@
+{
+  "poet_id": "陳著",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5901,
+    "sentiment_distribution": {
+      "positive": 0.56,
+      "neutral": 0.07,
+      "negative": 0.37
+    },
+    "emotional_volatility": 0.3936,
+    "darkest_poems": [
+      "次韻前人新晴三首  其二",
+      "次韻孫古巖立春",
+      "題扇畫東坡"
+    ],
+    "brightest_poems": [
+      "次前韻酬王景雲見和三首  其二",
+      "次兒瀹以詩四首道各意因兩用其韻  其二",
+      "次兒瀹以詩四首道各意因兩用其韻  其六"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 54,
+      "solitary": 46,
+      "abstract": 26,
+      "nature_concrete": 128,
+      "emotion": 24,
+      "rational": 20,
+      "action_driven": 13,
+      "wandering": 26,
+      "dark": 37,
+      "bright": 85
+    },
+    "imagery_ratios": {
+      "social": 0.1176,
+      "solitary": 0.1002,
+      "abstract": 0.0566,
+      "nature_concrete": 0.2789,
+      "emotion": 0.0523,
+      "rational": 0.0436,
+      "action_driven": 0.0283,
+      "wandering": 0.0566,
+      "dark": 0.0806,
+      "bright": 0.1852
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 26
+      },
+      {
+        "word": "春",
+        "count": 22
+      },
+      {
+        "word": "山",
+        "count": 21
+      },
+      {
+        "word": "日",
+        "count": 18
+      },
+      {
+        "word": "生",
+        "count": 15
+      },
+      {
+        "word": "心",
+        "count": 14
+      },
+      {
+        "word": "清",
+        "count": 11
+      },
+      {
+        "word": "酒",
+        "count": 10
+      },
+      {
+        "word": "水",
+        "count": 10
+      },
+      {
+        "word": "事",
+        "count": 10
+      },
+      {
+        "word": "好",
+        "count": 10
+      },
+      {
+        "word": "梅",
+        "count": 9
+      },
+      {
+        "word": "夜",
+        "count": 9
+      },
+      {
+        "word": "客",
+        "count": 8
+      },
+      {
+        "word": "樽",
+        "count": 8
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.54,
+      "N_score": 0.1688,
+      "F_score": 0.5455,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.6967
+  },
+  "style": {
+    "total_chars": 2999,
+    "heroic_score": 0.15,
+    "style_label": "婉约",
+    "allusion_density": 0.1,
+    "realistic_score": 0.6,
+    "romantic_score": 0.4,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 34,
+      "allusions": 3,
+      "realistic": 18,
+      "romantic": 12
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.345,
+    "N_vs_S": 0.2844,
+    "F_vs_T": 0.6663,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

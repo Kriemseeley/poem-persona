@@ -1,0 +1,36 @@
+{
+  "poet_id": "秦觀",
+  "name": "秦觀",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 32,
+      "N_S": 38,
+      "F_T": 88,
+      "P_J": 84
+    },
+    "confidence": "high",
+    "explanation": "秦观是典型的INFP（调停者）。NLP数据显示其I（内向，0.464）、S（实感，0.460）、F（情感，0.639）、P（感知，0.672）倾向明确。其生平屡遭贬谪漂泊，与P型（随遇而安/缺乏规划）高度契合。作品以婉约词著称，情感细腻深邃（强F），多描绘个人内心世界与离愁别绪（强I），意象虽具体（偏S），但情感投射与理想化色彩浓厚（N的隐性表达），共同构建了一个敏感、理想化、追求精神共鸣的INFP诗人形象。"
+  },
+  "persona": {
+    "title": "北宋纯爱战神、内耗美学大师",
+    "description": "人生信条：我的emo，是宇宙级的浪漫。",
+    "signature_poem": "两情若是久长时，又岂在朝朝暮暮",
+    "modern_translation": "真爱不怕异地恋，精神共鸣才高级"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4635,
+    "N_vs_S": 0.4602,
+    "F_vs_T": 0.6395,
+    "P_vs_J": 0.6722,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

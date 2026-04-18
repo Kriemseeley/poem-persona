@@ -1,0 +1,36 @@
+{
+  "poet_id": "周紫芝",
+  "name": "周紫芝",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 40,
+      "N_S": 42,
+      "F_T": 85,
+      "P_J": 73
+    },
+    "confidence": "medium",
+    "explanation": "NLP数据显示其F（情感）与P（感知）倾向显著，符合INFP核心特征。生平上，他早年从名士游学，晚年却谀附权臣，显示出理想主义（早年学晏几道纯情词风）与现实妥协（晚年行为）的内在矛盾与摇摆（高P）。其词作情感细腻浓烈（高F），意象多聚焦于具体离别场景（略偏S），整体呈现出内倾、敏感、随环境而变的INFP特质，但晚年行为降低了类型纯粹性。"
+  },
+  "persona": {
+    "title": "南宋内耗文青、晚节不保的纯爱词人",
+    "description": "内心戏超多，现实里却是个摇摆人",
+    "signature_poem": "一点残红欲尽时。乍凉秋气满屏帏。梧桐叶上三更雨，叶叶声声是别离。",
+    "modern_translation": "emo到凌晨三点，听雨声都是心碎的声音"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4965,
+    "N_vs_S": 0.4419,
+    "F_vs_T": 0.7005,
+    "P_vs_J": 0.631,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

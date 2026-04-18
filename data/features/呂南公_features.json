@@ -1,0 +1,148 @@
+{
+  "poet_id": "呂南公",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.4564,
+    "sentiment_distribution": {
+      "positive": 0.43,
+      "neutral": 0.04,
+      "negative": 0.53
+    },
+    "emotional_volatility": 0.4317,
+    "darkest_poems": [
+      "遊子篇",
+      "濟道過飲偶成長句",
+      "宿凌雲山中留寄元禮"
+    ],
+    "brightest_poems": [
+      "窮鬼",
+      "答濟道",
+      "擬古  其三"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 187,
+      "solitary": 130,
+      "abstract": 184,
+      "nature_concrete": 299,
+      "emotion": 145,
+      "rational": 121,
+      "action_driven": 107,
+      "wandering": 142,
+      "dark": 168,
+      "bright": 201
+    },
+    "imagery_ratios": {
+      "social": 0.111,
+      "solitary": 0.0772,
+      "abstract": 0.1093,
+      "nature_concrete": 0.1776,
+      "emotion": 0.0861,
+      "rational": 0.0719,
+      "action_driven": 0.0635,
+      "wandering": 0.0843,
+      "dark": 0.0998,
+      "bright": 0.1194
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 58
+      },
+      {
+        "word": "山",
+        "count": 48
+      },
+      {
+        "word": "空",
+        "count": 44
+      },
+      {
+        "word": "生",
+        "count": 42
+      },
+      {
+        "word": "日",
+        "count": 34
+      },
+      {
+        "word": "游",
+        "count": 32
+      },
+      {
+        "word": "苦",
+        "count": 32
+      },
+      {
+        "word": "名",
+        "count": 31
+      },
+      {
+        "word": "笑",
+        "count": 30
+      },
+      {
+        "word": "成",
+        "count": 29
+      },
+      {
+        "word": "事",
+        "count": 28
+      },
+      {
+        "word": "行",
+        "count": 28
+      },
+      {
+        "word": "月",
+        "count": 27
+      },
+      {
+        "word": "客",
+        "count": 26
+      },
+      {
+        "word": "清",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5899,
+      "N_score": 0.381,
+      "F_score": 0.5451,
+      "P_score": 0.5703
+    },
+    "dark_bright_ratio": 0.5447
+  },
+  "style": {
+    "total_chars": 17633,
+    "heroic_score": 0.4381,
+    "style_label": "兼融",
+    "allusion_density": 0.3289,
+    "realistic_score": 0.6687,
+    "romantic_score": 0.3313,
+    "raw_counts": {
+      "heroic": 92,
+      "gentle": 118,
+      "allusions": 58,
+      "realistic": 107,
+      "romantic": 53
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.514,
+    "N_vs_S": 0.3561,
+    "F_vs_T": 0.7043,
+    "P_vs_J": 0.5703,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

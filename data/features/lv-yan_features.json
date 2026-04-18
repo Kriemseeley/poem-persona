@@ -1,0 +1,148 @@
+{
+  "poet_id": "lv-yan",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8015,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2951,
+    "darkest_poems": [
+      "牧童",
+      "梧桐影·落日斜",
+      "仙乐侑席"
+    ],
+    "brightest_poems": [
+      "七言",
+      "敲爻歌",
+      "七言"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 193,
+      "solitary": 103,
+      "abstract": 545,
+      "nature_concrete": 405,
+      "emotion": 87,
+      "rational": 126,
+      "action_driven": 156,
+      "wandering": 225,
+      "dark": 146,
+      "bright": 178
+    },
+    "imagery_ratios": {
+      "social": 0.0892,
+      "solitary": 0.0476,
+      "abstract": 0.2518,
+      "nature_concrete": 0.1872,
+      "emotion": 0.0402,
+      "rational": 0.0582,
+      "action_driven": 0.0721,
+      "wandering": 0.104,
+      "dark": 0.0675,
+      "bright": 0.0823
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 71
+      },
+      {
+        "word": "功",
+        "count": 64
+      },
+      {
+        "word": "日",
+        "count": 61
+      },
+      {
+        "word": "道",
+        "count": 60
+      },
+      {
+        "word": "生",
+        "count": 57
+      },
+      {
+        "word": "月",
+        "count": 54
+      },
+      {
+        "word": "心",
+        "count": 52
+      },
+      {
+        "word": "神",
+        "count": 48
+      },
+      {
+        "word": "真",
+        "count": 45
+      },
+      {
+        "word": "仙",
+        "count": 45
+      },
+      {
+        "word": "来",
+        "count": 43
+      },
+      {
+        "word": "成",
+        "count": 39
+      },
+      {
+        "word": "行",
+        "count": 39
+      },
+      {
+        "word": "水",
+        "count": 37
+      },
+      {
+        "word": "云",
+        "count": 37
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.652,
+      "N_score": 0.5737,
+      "F_score": 0.4085,
+      "P_score": 0.5906
+    },
+    "dark_bright_ratio": 0.5494
+  },
+  "style": {
+    "total_chars": 10916,
+    "heroic_score": 0.6091,
+    "style_label": "豪放",
+    "allusion_density": 0.1557,
+    "realistic_score": 0.1914,
+    "romantic_score": 0.8086,
+    "raw_counts": {
+      "heroic": 67,
+      "gentle": 43,
+      "allusions": 17,
+      "realistic": 71,
+      "romantic": 300
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6305,
+    "N_vs_S": 0.6911,
+    "F_vs_T": 0.4993,
+    "P_vs_J": 0.5906,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ENTP"
+    }
+  }
+}

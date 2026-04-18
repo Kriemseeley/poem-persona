@@ -1,0 +1,148 @@
+{
+  "poet_id": "yuefei",
+  "poem_count": 20,
+  "sentiment": {
+    "poem_count_analyzed": 20,
+    "avg_sentiment": 0.844,
+    "sentiment_distribution": {
+      "positive": 0.85,
+      "neutral": 0.0,
+      "negative": 0.15
+    },
+    "emotional_volatility": 0.2775,
+    "darkest_poems": [
+      "论马",
+      "题青泥市萧寺壁",
+      "池州翠微亭"
+    ],
+    "brightest_poems": [
+      "满江红·登黄鹤楼有感",
+      "五岳祠盟记",
+      "从驾游内苑应制"
+    ]
+  },
+  "imagery": {
+    "total_poems": 20,
+    "total_imagery_counts": {
+      "social": 26,
+      "solitary": 31,
+      "abstract": 36,
+      "nature_concrete": 92,
+      "emotion": 15,
+      "rational": 28,
+      "action_driven": 56,
+      "wandering": 27,
+      "dark": 25,
+      "bright": 18
+    },
+    "imagery_ratios": {
+      "social": 0.0734,
+      "solitary": 0.0876,
+      "abstract": 0.1017,
+      "nature_concrete": 0.2599,
+      "emotion": 0.0424,
+      "rational": 0.0791,
+      "action_driven": 0.1582,
+      "wandering": 0.0763,
+      "dark": 0.0706,
+      "bright": 0.0508
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 18
+      },
+      {
+        "word": "空",
+        "count": 14
+      },
+      {
+        "word": "功",
+        "count": 14
+      },
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "马",
+        "count": 10
+      },
+      {
+        "word": "战",
+        "count": 10
+      },
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "河",
+        "count": 8
+      },
+      {
+        "word": "云",
+        "count": 8
+      },
+      {
+        "word": "日",
+        "count": 8
+      },
+      {
+        "word": "归",
+        "count": 8
+      },
+      {
+        "word": "复",
+        "count": 7
+      },
+      {
+        "word": "游",
+        "count": 6
+      },
+      {
+        "word": "志",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 6
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4561,
+      "N_score": 0.2812,
+      "F_score": 0.3488,
+      "P_score": 0.3253
+    },
+    "dark_bright_ratio": 0.4186
+  },
+  "style": {
+    "total_chars": 1717,
+    "heroic_score": 0.6744,
+    "style_label": "豪放",
+    "allusion_density": 0.2912,
+    "realistic_score": 0.375,
+    "romantic_score": 0.625,
+    "raw_counts": {
+      "heroic": 29,
+      "gentle": 14,
+      "allusions": 5,
+      "realistic": 9,
+      "romantic": 15
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5653,
+    "N_vs_S": 0.4531,
+    "F_vs_T": 0.4519,
+    "P_vs_J": 0.3253,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ESTJ"
+    }
+  }
+}

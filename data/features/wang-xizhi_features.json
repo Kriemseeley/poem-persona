@@ -1,0 +1,148 @@
+{
+  "poet_id": "wang-xizhi",
+  "poem_count": 9,
+  "sentiment": {
+    "poem_count_analyzed": 9,
+    "avg_sentiment": 0.807,
+    "sentiment_distribution": {
+      "positive": 0.7778,
+      "neutral": 0.0,
+      "negative": 0.2222
+    },
+    "emotional_volatility": 0.2896,
+    "darkest_poems": [
+      "答许询诗·其一",
+      "答许询诗·其二",
+      "兰亭诗二首 其一"
+    ],
+    "brightest_poems": [
+      "丧乱帖",
+      "用笔赋",
+      "与谢万书"
+    ]
+  },
+  "imagery": {
+    "total_poems": 9,
+    "total_imagery_counts": {
+      "social": 39,
+      "solitary": 24,
+      "abstract": 103,
+      "nature_concrete": 65,
+      "emotion": 29,
+      "rational": 52,
+      "action_driven": 70,
+      "wandering": 59,
+      "dark": 33,
+      "bright": 52
+    },
+    "imagery_ratios": {
+      "social": 0.0741,
+      "solitary": 0.0456,
+      "abstract": 0.1958,
+      "nature_concrete": 0.1236,
+      "emotion": 0.0551,
+      "rational": 0.0989,
+      "action_driven": 0.1331,
+      "wandering": 0.1122,
+      "dark": 0.0627,
+      "bright": 0.0989
+    },
+    "top_imagery_words": [
+      {
+        "word": "法",
+        "count": 32
+      },
+      {
+        "word": "心",
+        "count": 18
+      },
+      {
+        "word": "无",
+        "count": 17
+      },
+      {
+        "word": "成",
+        "count": 13
+      },
+      {
+        "word": "行",
+        "count": 11
+      },
+      {
+        "word": "游",
+        "count": 10
+      },
+      {
+        "word": "论",
+        "count": 10
+      },
+      {
+        "word": "同",
+        "count": 9
+      },
+      {
+        "word": "复",
+        "count": 9
+      },
+      {
+        "word": "水",
+        "count": 8
+      },
+      {
+        "word": "云",
+        "count": 8
+      },
+      {
+        "word": "取",
+        "count": 8
+      },
+      {
+        "word": "落",
+        "count": 8
+      },
+      {
+        "word": "理",
+        "count": 7
+      },
+      {
+        "word": "本",
+        "count": 7
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.619,
+      "N_score": 0.6131,
+      "F_score": 0.358,
+      "P_score": 0.4574
+    },
+    "dark_bright_ratio": 0.6118
+  },
+  "style": {
+    "total_chars": 4277,
+    "heroic_score": 0.5,
+    "style_label": "兼融",
+    "allusion_density": 0.3273,
+    "realistic_score": 0.3077,
+    "romantic_score": 0.6923,
+    "raw_counts": {
+      "heroic": 26,
+      "gentle": 26,
+      "allusions": 14,
+      "realistic": 12,
+      "romantic": 27
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5595,
+    "N_vs_S": 0.6527,
+    "F_vs_T": 0.4686,
+    "P_vs_J": 0.4574,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ENTJ"
+    }
+  }
+}

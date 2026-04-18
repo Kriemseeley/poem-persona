@@ -1,0 +1,148 @@
+{
+  "poet_id": "liu-cang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8374,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.3216,
+    "darkest_poems": [
+      "深愁喜友人至",
+      "秋日望西阳",
+      "赠道者"
+    ],
+    "brightest_poems": [
+      "经曲阜城",
+      "晚归山居",
+      "秋日过昭陵"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 12,
+      "abstract": 13,
+      "nature_concrete": 52,
+      "emotion": 12,
+      "rational": 6,
+      "action_driven": 9,
+      "wandering": 19,
+      "dark": 26,
+      "bright": 18
+    },
+    "imagery_ratios": {
+      "social": 0.0511,
+      "solitary": 0.0682,
+      "abstract": 0.0739,
+      "nature_concrete": 0.2955,
+      "emotion": 0.0682,
+      "rational": 0.0341,
+      "action_driven": 0.0511,
+      "wandering": 0.108,
+      "dark": 0.1477,
+      "bright": 0.1023
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 12
+      },
+      {
+        "word": "山",
+        "count": 8
+      },
+      {
+        "word": "行",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "云",
+        "count": 5
+      },
+      {
+        "word": "寒",
+        "count": 5
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "草",
+        "count": 4
+      },
+      {
+        "word": "泪",
+        "count": 4
+      },
+      {
+        "word": "光",
+        "count": 4
+      },
+      {
+        "word": "花",
+        "count": 3
+      },
+      {
+        "word": "树",
+        "count": 3
+      },
+      {
+        "word": "柳",
+        "count": 3
+      },
+      {
+        "word": "流",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4286,
+      "N_score": 0.2,
+      "F_score": 0.6667,
+      "P_score": 0.6786
+    },
+    "dark_bright_ratio": 0.4091
+  },
+  "style": {
+    "total_chars": 677,
+    "heroic_score": 0.2273,
+    "style_label": "婉约",
+    "allusion_density": 0.8863,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 17,
+      "allusions": 6,
+      "realistic": 7,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3279,
+    "N_vs_S": 0.35,
+    "F_vs_T": 0.6549,
+    "P_vs_J": 0.6786,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

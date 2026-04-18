@@ -1,0 +1,148 @@
+{
+  "poet_id": "俞德鄰",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5955,
+    "sentiment_distribution": {
+      "positive": 0.58,
+      "neutral": 0.03,
+      "negative": 0.39
+    },
+    "emotional_volatility": 0.4363,
+    "darkest_poems": [
+      "鵓鴣詞",
+      "聶道錄和王寅甫外郎雪詩因次韻仍依白戰體",
+      "山陽客中雜言四首  其一"
+    ],
+    "brightest_poems": [
+      "仙人巖即事",
+      "秋夜雜興三首  其三",
+      "陳登父和再用韻奉答共說江南杜禪"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 133,
+      "solitary": 80,
+      "abstract": 168,
+      "nature_concrete": 266,
+      "emotion": 107,
+      "rational": 71,
+      "action_driven": 53,
+      "wandering": 114,
+      "dark": 151,
+      "bright": 155
+    },
+    "imagery_ratios": {
+      "social": 0.1025,
+      "solitary": 0.0616,
+      "abstract": 0.1294,
+      "nature_concrete": 0.2049,
+      "emotion": 0.0824,
+      "rational": 0.0547,
+      "action_driven": 0.0408,
+      "wandering": 0.0878,
+      "dark": 0.1163,
+      "bright": 0.1194
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 60
+      },
+      {
+        "word": "生",
+        "count": 47
+      },
+      {
+        "word": "山",
+        "count": 42
+      },
+      {
+        "word": "空",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 34
+      },
+      {
+        "word": "去",
+        "count": 34
+      },
+      {
+        "word": "客",
+        "count": 32
+      },
+      {
+        "word": "苦",
+        "count": 32
+      },
+      {
+        "word": "月",
+        "count": 31
+      },
+      {
+        "word": "事",
+        "count": 30
+      },
+      {
+        "word": "明",
+        "count": 30
+      },
+      {
+        "word": "行",
+        "count": 29
+      },
+      {
+        "word": "酒",
+        "count": 27
+      },
+      {
+        "word": "清",
+        "count": 26
+      },
+      {
+        "word": "雨",
+        "count": 26
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6244,
+      "N_score": 0.3871,
+      "F_score": 0.6011,
+      "P_score": 0.6826
+    },
+    "dark_bright_ratio": 0.5065
+  },
+  "style": {
+    "total_chars": 11606,
+    "heroic_score": 0.3516,
+    "style_label": "婉约",
+    "allusion_density": 0.405,
+    "realistic_score": 0.5478,
+    "romantic_score": 0.4522,
+    "raw_counts": {
+      "heroic": 32,
+      "gentle": 59,
+      "allusions": 47,
+      "realistic": 63,
+      "romantic": 52
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.488,
+    "N_vs_S": 0.4196,
+    "F_vs_T": 0.7369,
+    "P_vs_J": 0.6826,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

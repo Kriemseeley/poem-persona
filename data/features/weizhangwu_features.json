@@ -1,0 +1,148 @@
+{
+  "poet_id": "weizhangwu",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.7911,
+    "sentiment_distribution": {
+      "positive": 0.75,
+      "neutral": 0.12,
+      "negative": 0.13
+    },
+    "emotional_volatility": 0.3025,
+    "darkest_poems": [
+      "与村老对饮",
+      "喜园中茶生",
+      "长安遇冯著"
+    ],
+    "brightest_poems": [
+      "秋夜二首",
+      "鼋头山神女歌",
+      "骊山行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 130,
+      "solitary": 160,
+      "abstract": 184,
+      "nature_concrete": 424,
+      "emotion": 149,
+      "rational": 46,
+      "action_driven": 63,
+      "wandering": 173,
+      "dark": 188,
+      "bright": 175
+    },
+    "imagery_ratios": {
+      "social": 0.0768,
+      "solitary": 0.0946,
+      "abstract": 0.1087,
+      "nature_concrete": 0.2506,
+      "emotion": 0.0881,
+      "rational": 0.0272,
+      "action_driven": 0.0372,
+      "wandering": 0.1022,
+      "dark": 0.1111,
+      "bright": 0.1034
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 60
+      },
+      {
+        "word": "山",
+        "count": 50
+      },
+      {
+        "word": "无",
+        "count": 43
+      },
+      {
+        "word": "日",
+        "count": 43
+      },
+      {
+        "word": "来",
+        "count": 39
+      },
+      {
+        "word": "雨",
+        "count": 37
+      },
+      {
+        "word": "心",
+        "count": 36
+      },
+      {
+        "word": "风",
+        "count": 35
+      },
+      {
+        "word": "游",
+        "count": 34
+      },
+      {
+        "word": "寒",
+        "count": 33
+      },
+      {
+        "word": "独",
+        "count": 31
+      },
+      {
+        "word": "生",
+        "count": 29
+      },
+      {
+        "word": "客",
+        "count": 28
+      },
+      {
+        "word": "云",
+        "count": 27
+      },
+      {
+        "word": "夜",
+        "count": 26
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4483,
+      "N_score": 0.3026,
+      "F_score": 0.7641,
+      "P_score": 0.7331
+    },
+    "dark_bright_ratio": 0.4821
+  },
+  "style": {
+    "total_chars": 7723,
+    "heroic_score": 0.2516,
+    "style_label": "婉约",
+    "allusion_density": 0.4273,
+    "realistic_score": 0.4776,
+    "romantic_score": 0.5224,
+    "raw_counts": {
+      "heroic": 40,
+      "gentle": 119,
+      "allusions": 33,
+      "realistic": 64,
+      "romantic": 70
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3499,
+    "N_vs_S": 0.4125,
+    "F_vs_T": 0.6845,
+    "P_vs_J": 0.7331,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

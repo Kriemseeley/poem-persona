@@ -1,0 +1,148 @@
+{
+  "poet_id": "ji-yun",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.6512,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.1,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.3763,
+    "darkest_poems": [
+      "曹司农竹虚言",
+      "狼子野心",
+      "河中石兽"
+    ],
+    "brightest_poems": [
+      "乌鲁木齐杂诗之物产 其一",
+      "刘羽冲死读书",
+      "和蒙泉秋感"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 12,
+      "solitary": 15,
+      "abstract": 23,
+      "nature_concrete": 57,
+      "emotion": 8,
+      "rational": 17,
+      "action_driven": 8,
+      "wandering": 28,
+      "dark": 19,
+      "bright": 17
+    },
+    "imagery_ratios": {
+      "social": 0.0588,
+      "solitary": 0.0735,
+      "abstract": 0.1127,
+      "nature_concrete": 0.2794,
+      "emotion": 0.0392,
+      "rational": 0.0833,
+      "action_driven": 0.0392,
+      "wandering": 0.1373,
+      "dark": 0.0931,
+      "bright": 0.0833
+    },
+    "top_imagery_words": [
+      {
+        "word": "石",
+        "count": 10
+      },
+      {
+        "word": "笑",
+        "count": 8
+      },
+      {
+        "word": "水",
+        "count": 7
+      },
+      {
+        "word": "河",
+        "count": 7
+      },
+      {
+        "word": "事",
+        "count": 7
+      },
+      {
+        "word": "流",
+        "count": 7
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "牛",
+        "count": 6
+      },
+      {
+        "word": "性",
+        "count": 5
+      },
+      {
+        "word": "死",
+        "count": 5
+      },
+      {
+        "word": "夜",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "野",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4444,
+      "N_score": 0.2875,
+      "F_score": 0.32,
+      "P_score": 0.7778
+    },
+    "dark_bright_ratio": 0.4722
+  },
+  "style": {
+    "total_chars": 1507,
+    "heroic_score": 0.6,
+    "style_label": "兼融",
+    "allusion_density": 0.7299,
+    "realistic_score": 0.8889,
+    "romantic_score": 0.1111,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 4,
+      "allusions": 11,
+      "realistic": 16,
+      "romantic": 2
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5222,
+    "N_vs_S": 0.1993,
+    "F_vs_T": 0.5363,
+    "P_vs_J": 0.7778,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

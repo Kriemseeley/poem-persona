@@ -1,0 +1,148 @@
+{
+  "poet_id": "李曾伯",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6106,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.03,
+      "negative": 0.37
+    },
+    "emotional_volatility": 0.3983,
+    "darkest_poems": [
+      "諸友遲留待雪再用韻",
+      "和清湘蔣省幹酒色財氣韻  其三",
+      "春日領僚屬遊龍隠巖"
+    ],
+    "brightest_poems": [
+      "壽襄閫",
+      "跋曾玉堂訓子十詩",
+      "和士友傅勉之喜雨韵"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 112,
+      "solitary": 52,
+      "abstract": 128,
+      "nature_concrete": 261,
+      "emotion": 64,
+      "rational": 83,
+      "action_driven": 50,
+      "wandering": 73,
+      "dark": 72,
+      "bright": 126
+    },
+    "imagery_ratios": {
+      "social": 0.1097,
+      "solitary": 0.0509,
+      "abstract": 0.1254,
+      "nature_concrete": 0.2556,
+      "emotion": 0.0627,
+      "rational": 0.0813,
+      "action_driven": 0.049,
+      "wandering": 0.0715,
+      "dark": 0.0705,
+      "bright": 0.1234
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 46
+      },
+      {
+        "word": "心",
+        "count": 38
+      },
+      {
+        "word": "客",
+        "count": 26
+      },
+      {
+        "word": "事",
+        "count": 26
+      },
+      {
+        "word": "功",
+        "count": 26
+      },
+      {
+        "word": "生",
+        "count": 24
+      },
+      {
+        "word": "雨",
+        "count": 22
+      },
+      {
+        "word": "空",
+        "count": 20
+      },
+      {
+        "word": "春",
+        "count": 20
+      },
+      {
+        "word": "道",
+        "count": 19
+      },
+      {
+        "word": "花",
+        "count": 19
+      },
+      {
+        "word": "新",
+        "count": 18
+      },
+      {
+        "word": "水",
+        "count": 17
+      },
+      {
+        "word": "日",
+        "count": 17
+      },
+      {
+        "word": "流",
+        "count": 15
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6829,
+      "N_score": 0.329,
+      "F_score": 0.4354,
+      "P_score": 0.5935
+    },
+    "dark_bright_ratio": 0.6364
+  },
+  "style": {
+    "total_chars": 9138,
+    "heroic_score": 0.45,
+    "style_label": "兼融",
+    "allusion_density": 0.3721,
+    "realistic_score": 0.4675,
+    "romantic_score": 0.5325,
+    "raw_counts": {
+      "heroic": 36,
+      "gentle": 44,
+      "allusions": 34,
+      "realistic": 36,
+      "romantic": 41
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5665,
+    "N_vs_S": 0.4307,
+    "F_vs_T": 0.616,
+    "P_vs_J": 0.5935,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

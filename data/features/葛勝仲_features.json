@@ -1,0 +1,148 @@
+{
+  "poet_id": "葛勝仲",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5486,
+    "sentiment_distribution": {
+      "positive": 0.52,
+      "neutral": 0.06,
+      "negative": 0.42
+    },
+    "emotional_volatility": 0.4154,
+    "darkest_poems": [
+      "送寧守罷任赴闕四首  其四",
+      "己丑次梅溪樂平寺兄子宗丞嘗監鎮即寺爲廨卒官晚之東莊",
+      "襄陽大悲院作"
+    ],
+    "brightest_poems": [
+      "赭山承慶報慈禅院劉希範資政墳寺張參預爲神道碑",
+      "同子充遊堯祠見交代李行正詩追用李太白舊韻因亦次韻呈子充",
+      "記夢詩  其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 184,
+      "solitary": 166,
+      "abstract": 228,
+      "nature_concrete": 303,
+      "emotion": 85,
+      "rational": 94,
+      "action_driven": 67,
+      "wandering": 155,
+      "dark": 156,
+      "bright": 169
+    },
+    "imagery_ratios": {
+      "social": 0.1145,
+      "solitary": 0.1033,
+      "abstract": 0.1419,
+      "nature_concrete": 0.1886,
+      "emotion": 0.0529,
+      "rational": 0.0585,
+      "action_driven": 0.0417,
+      "wandering": 0.0965,
+      "dark": 0.0971,
+      "bright": 0.1052
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 67
+      },
+      {
+        "word": "空",
+        "count": 60
+      },
+      {
+        "word": "心",
+        "count": 54
+      },
+      {
+        "word": "清",
+        "count": 47
+      },
+      {
+        "word": "客",
+        "count": 44
+      },
+      {
+        "word": "笑",
+        "count": 44
+      },
+      {
+        "word": "生",
+        "count": 40
+      },
+      {
+        "word": "行",
+        "count": 34
+      },
+      {
+        "word": "石",
+        "count": 30
+      },
+      {
+        "word": "苦",
+        "count": 30
+      },
+      {
+        "word": "真",
+        "count": 29
+      },
+      {
+        "word": "水",
+        "count": 29
+      },
+      {
+        "word": "流",
+        "count": 27
+      },
+      {
+        "word": "寒",
+        "count": 27
+      },
+      {
+        "word": "日",
+        "count": 24
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5257,
+      "N_score": 0.4294,
+      "F_score": 0.4749,
+      "P_score": 0.6982
+    },
+    "dark_bright_ratio": 0.52
+  },
+  "style": {
+    "total_chars": 14170,
+    "heroic_score": 0.427,
+    "style_label": "兼融",
+    "allusion_density": 0.3035,
+    "realistic_score": 0.5221,
+    "romantic_score": 0.4779,
+    "raw_counts": {
+      "heroic": 38,
+      "gentle": 51,
+      "allusions": 43,
+      "realistic": 71,
+      "romantic": 65
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4763,
+    "N_vs_S": 0.4536,
+    "F_vs_T": 0.6528,
+    "P_vs_J": 0.6982,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

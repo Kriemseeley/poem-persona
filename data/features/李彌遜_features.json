@@ -1,0 +1,148 @@
+{
+  "poet_id": "李彌遜",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.632,
+    "sentiment_distribution": {
+      "positive": 0.61,
+      "neutral": 0.04,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.3985,
+    "darkest_poems": [
+      "雪後詹伯尹周少隱見過置酒次伯尹韻",
+      "歲後三日與羅叔共二郡似表弟席上分梅花年後多韻得多字刻燭成",
+      "再用王才元少師韻"
+    ],
+    "brightest_poems": [
+      "青原臺與兄弟同賦",
+      "次韻王才元陪季申樞密諸公遊東山之作",
+      "丞廳後圃雙梅一枝發和似表弟韻"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 143,
+      "solitary": 142,
+      "abstract": 182,
+      "nature_concrete": 315,
+      "emotion": 97,
+      "rational": 76,
+      "action_driven": 76,
+      "wandering": 112,
+      "dark": 177,
+      "bright": 175
+    },
+    "imagery_ratios": {
+      "social": 0.0957,
+      "solitary": 0.095,
+      "abstract": 0.1217,
+      "nature_concrete": 0.2107,
+      "emotion": 0.0649,
+      "rational": 0.0508,
+      "action_driven": 0.0508,
+      "wandering": 0.0749,
+      "dark": 0.1184,
+      "bright": 0.1171
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 80
+      },
+      {
+        "word": "山",
+        "count": 63
+      },
+      {
+        "word": "空",
+        "count": 56
+      },
+      {
+        "word": "生",
+        "count": 37
+      },
+      {
+        "word": "清",
+        "count": 36
+      },
+      {
+        "word": "日",
+        "count": 36
+      },
+      {
+        "word": "月",
+        "count": 33
+      },
+      {
+        "word": "行",
+        "count": 33
+      },
+      {
+        "word": "花",
+        "count": 31
+      },
+      {
+        "word": "春",
+        "count": 31
+      },
+      {
+        "word": "事",
+        "count": 30
+      },
+      {
+        "word": "客",
+        "count": 28
+      },
+      {
+        "word": "成",
+        "count": 26
+      },
+      {
+        "word": "落",
+        "count": 23
+      },
+      {
+        "word": "苦",
+        "count": 22
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5018,
+      "N_score": 0.3662,
+      "F_score": 0.5607,
+      "P_score": 0.5957
+    },
+    "dark_bright_ratio": 0.4972
+  },
+  "style": {
+    "total_chars": 12271,
+    "heroic_score": 0.3889,
+    "style_label": "婉约",
+    "allusion_density": 0.22,
+    "realistic_score": 0.5364,
+    "romantic_score": 0.4636,
+    "raw_counts": {
+      "heroic": 42,
+      "gentle": 66,
+      "allusions": 27,
+      "realistic": 59,
+      "romantic": 51
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4454,
+    "N_vs_S": 0.4149,
+    "F_vs_T": 0.6788,
+    "P_vs_J": 0.5957,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

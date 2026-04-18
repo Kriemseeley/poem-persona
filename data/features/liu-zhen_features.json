@@ -1,0 +1,148 @@
+{
+  "poet_id": "liu-zhen",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9092,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2087,
+    "darkest_poems": [
+      "射鸢诗",
+      "杂诗",
+      "斗鸡诗"
+    ],
+    "brightest_poems": [
+      "公宴诗",
+      "赠五官中郎将诗之一",
+      "赠五官中郎将诗之二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 19,
+      "solitary": 16,
+      "abstract": 14,
+      "nature_concrete": 29,
+      "emotion": 10,
+      "rational": 7,
+      "action_driven": 9,
+      "wandering": 22,
+      "dark": 11,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.125,
+      "solitary": 0.1053,
+      "abstract": 0.0921,
+      "nature_concrete": 0.1908,
+      "emotion": 0.0658,
+      "rational": 0.0461,
+      "action_driven": 0.0592,
+      "wandering": 0.1447,
+      "dark": 0.0724,
+      "bright": 0.0987
+    },
+    "top_imagery_words": [
+      {
+        "word": "游",
+        "count": 10
+      },
+      {
+        "word": "风",
+        "count": 9
+      },
+      {
+        "word": "清",
+        "count": 5
+      },
+      {
+        "word": "欢",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "日",
+        "count": 4
+      },
+      {
+        "word": "复",
+        "count": 4
+      },
+      {
+        "word": "流",
+        "count": 4
+      },
+      {
+        "word": "会",
+        "count": 3
+      },
+      {
+        "word": "松",
+        "count": 3
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      },
+      {
+        "word": "光",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5429,
+      "N_score": 0.3256,
+      "F_score": 0.5882,
+      "P_score": 0.7097
+    },
+    "dark_bright_ratio": 0.5769
+  },
+  "style": {
+    "total_chars": 908,
+    "heroic_score": 0.3333,
+    "style_label": "婉约",
+    "allusion_density": 0.1101,
+    "realistic_score": 0.3636,
+    "romantic_score": 0.6364,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 12,
+      "allusions": 1,
+      "realistic": 4,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4381,
+    "N_vs_S": 0.481,
+    "F_vs_T": 0.5028,
+    "P_vs_J": 0.7097,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

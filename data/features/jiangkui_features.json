@@ -1,0 +1,148 @@
+{
+  "poet_id": "jiangkui",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.9089,
+    "sentiment_distribution": {
+      "positive": 0.92,
+      "neutral": 0.02,
+      "negative": 0.06
+    },
+    "emotional_volatility": 0.2272,
+    "darkest_poems": [
+      "次石湖书扇韵",
+      "除夜自石湖归苕溪·其一",
+      "湖上寓居杂咏·其二"
+    ],
+    "brightest_poems": [
+      "石湖仙·松江烟浦",
+      "摸鱼儿",
+      "除夜自石湖归苕溪十首"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 249,
+      "solitary": 193,
+      "abstract": 196,
+      "nature_concrete": 652,
+      "emotion": 220,
+      "rational": 71,
+      "action_driven": 74,
+      "wandering": 297,
+      "dark": 277,
+      "bright": 237
+    },
+    "imagery_ratios": {
+      "social": 0.101,
+      "solitary": 0.0783,
+      "abstract": 0.0795,
+      "nature_concrete": 0.2644,
+      "emotion": 0.0892,
+      "rational": 0.0288,
+      "action_driven": 0.03,
+      "wandering": 0.1204,
+      "dark": 0.1123,
+      "bright": 0.0961
+    },
+    "top_imagery_words": [
+      {
+        "word": "春",
+        "count": 68
+      },
+      {
+        "word": "风",
+        "count": 65
+      },
+      {
+        "word": "客",
+        "count": 64
+      },
+      {
+        "word": "花",
+        "count": 64
+      },
+      {
+        "word": "无",
+        "count": 60
+      },
+      {
+        "word": "游",
+        "count": 56
+      },
+      {
+        "word": "夜",
+        "count": 52
+      },
+      {
+        "word": "山",
+        "count": 51
+      },
+      {
+        "word": "云",
+        "count": 51
+      },
+      {
+        "word": "空",
+        "count": 50
+      },
+      {
+        "word": "来",
+        "count": 50
+      },
+      {
+        "word": "心",
+        "count": 48
+      },
+      {
+        "word": "归",
+        "count": 48
+      },
+      {
+        "word": "月",
+        "count": 46
+      },
+      {
+        "word": "冷",
+        "count": 42
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5633,
+      "N_score": 0.2311,
+      "F_score": 0.756,
+      "P_score": 0.8005
+    },
+    "dark_bright_ratio": 0.4611
+  },
+  "style": {
+    "total_chars": 11500,
+    "heroic_score": 0.1491,
+    "style_label": "婉约",
+    "allusion_density": 0.7391,
+    "realistic_score": 0.419,
+    "romantic_score": 0.581,
+    "raw_counts": {
+      "heroic": 48,
+      "gentle": 274,
+      "allusions": 85,
+      "realistic": 75,
+      "romantic": 104
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3562,
+    "N_vs_S": 0.406,
+    "F_vs_T": 0.6052,
+    "P_vs_J": 0.8005,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

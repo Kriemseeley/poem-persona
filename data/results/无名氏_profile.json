@@ -1,0 +1,36 @@
+{
+  "poet_id": "无名氏",
+  "name": "无名氏",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 23,
+      "N_S": 48,
+      "F_T": 67,
+      "P_J": 65
+    },
+    "confidence": "medium",
+    "explanation": "分析基于NLP特征：极低的E值（0.228）表明其作品高度内倾，多个人情感抒发而非社交场景；N/S值接近中位（0.481），结合高F值（0.669），指向其情感驱动下的直觉与幻想（INFP的Fi-Ne特征）；高P值（0.647）符合其作品主题的漂泊与随性，缺乏严格的秩序规划。生平缺失，但文本特征强烈指向一个沉浸于内心情感世界、通过诗歌匿名表达的理想主义者与漂泊者，符合INFP的“调停者”原型。"
+  },
+  "persona": {
+    "title": "匿名幻想家、情绪漂流瓶",
+    "description": "人生信条：我的诗就是我的树洞，懂的自然懂。",
+    "signature_poem": "山有木兮木有枝，心悦君兮君不知。",
+    "modern_translation": "我疯狂暗示，你像个木头"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.2276,
+    "N_vs_S": 0.4808,
+    "F_vs_T": 0.669,
+    "P_vs_J": 0.6468,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

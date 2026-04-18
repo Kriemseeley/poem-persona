@@ -1,0 +1,148 @@
+{
+  "poet_id": "bao-zhao",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9171,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2223,
+    "darkest_poems": [
+      "拟行路难·其四",
+      "拟行路难·其一",
+      "拟行路难·其六"
+    ],
+    "brightest_poems": [
+      "代春日行",
+      "舞鹤赋",
+      "代白头吟"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 59,
+      "solitary": 31,
+      "abstract": 55,
+      "nature_concrete": 112,
+      "emotion": 86,
+      "rational": 25,
+      "action_driven": 34,
+      "wandering": 51,
+      "dark": 91,
+      "bright": 74
+    },
+    "imagery_ratios": {
+      "social": 0.0955,
+      "solitary": 0.0502,
+      "abstract": 0.089,
+      "nature_concrete": 0.1812,
+      "emotion": 0.1392,
+      "rational": 0.0405,
+      "action_driven": 0.055,
+      "wandering": 0.0825,
+      "dark": 0.1472,
+      "bright": 0.1197
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 26
+      },
+      {
+        "word": "生",
+        "count": 19
+      },
+      {
+        "word": "风",
+        "count": 17
+      },
+      {
+        "word": "思",
+        "count": 15
+      },
+      {
+        "word": "魂",
+        "count": 12
+      },
+      {
+        "word": "日",
+        "count": 12
+      },
+      {
+        "word": "悲",
+        "count": 12
+      },
+      {
+        "word": "苦",
+        "count": 12
+      },
+      {
+        "word": "去",
+        "count": 12
+      },
+      {
+        "word": "寒",
+        "count": 12
+      },
+      {
+        "word": "酒",
+        "count": 10
+      },
+      {
+        "word": "春",
+        "count": 10
+      },
+      {
+        "word": "盛",
+        "count": 10
+      },
+      {
+        "word": "歌",
+        "count": 9
+      },
+      {
+        "word": "无",
+        "count": 9
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6556,
+      "N_score": 0.3293,
+      "F_score": 0.7748,
+      "P_score": 0.6
+    },
+    "dark_bright_ratio": 0.4485
+  },
+  "style": {
+    "total_chars": 3447,
+    "heroic_score": 0.2927,
+    "style_label": "婉约",
+    "allusion_density": 0.6382,
+    "realistic_score": 0.4898,
+    "romantic_score": 0.5102,
+    "raw_counts": {
+      "heroic": 24,
+      "gentle": 58,
+      "allusions": 22,
+      "realistic": 24,
+      "romantic": 25
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4741,
+    "N_vs_S": 0.4197,
+    "F_vs_T": 0.6097,
+    "P_vs_J": 0.6,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

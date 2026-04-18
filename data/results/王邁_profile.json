@@ -1,0 +1,36 @@
+{
+  "poet_id": "王邁",
+  "name": "王邁",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 60,
+      "N_S": 52,
+      "F_T": 75,
+      "P_J": 62
+    },
+    "confidence": "medium",
+    "explanation": "王邁的MBTI判定为ENFP（竞选者）。生平显示他多次因直言进谏被贬黜（E倾向的社交参与和F倾向的情感驱动），NLP数据中E/I(0.521)和F/T(0.649)均偏向E和F，印证了他外向敢言、情感充沛的特质。N/S指标接近中位(0.499)，结合其官员身份，既有现实考量(S)，也有理想主义(N)。P/J指标(0.553)偏向P，符合他仕途起伏、不固守官场规则的随性人生轨迹，是典型的ENFP“为理想抗争”人格。"
+  },
+  "persona": {
+    "title": "南宋头铁谏官、职场反骨仔",
+    "description": "人生信条：路见不平必须怼，大不了就削职免官",
+    "signature_poem": "应诏言事忤圣意，直言轮对敢削秩",
+    "modern_translation": "老板不对我就说，大不了就炒鱿鱼"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.5213,
+    "N_vs_S": 0.4995,
+    "F_vs_T": 0.6492,
+    "P_vs_J": 0.5526,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "晁公遡",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6318,
+    "sentiment_distribution": {
+      "positive": 0.57,
+      "neutral": 0.11,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.4049,
+    "darkest_poems": [
+      "正月十四日游凌雲寺",
+      "題先主廟",
+      "麥"
+    ],
+    "brightest_poems": [
+      "送杜時可歸太學",
+      "羅仲思送伯父以道帖",
+      "楊周輔來考試刑法同在別闈剛直士也喜爲賦此"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 154,
+      "solitary": 92,
+      "abstract": 115,
+      "nature_concrete": 234,
+      "emotion": 89,
+      "rational": 74,
+      "action_driven": 68,
+      "wandering": 115,
+      "dark": 92,
+      "bright": 174
+    },
+    "imagery_ratios": {
+      "social": 0.1276,
+      "solitary": 0.0762,
+      "abstract": 0.0953,
+      "nature_concrete": 0.1939,
+      "emotion": 0.0737,
+      "rational": 0.0613,
+      "action_driven": 0.0563,
+      "wandering": 0.0953,
+      "dark": 0.0762,
+      "bright": 0.1442
+    },
+    "top_imagery_words": [
+      {
+        "word": "清",
+        "count": 40
+      },
+      {
+        "word": "山",
+        "count": 39
+      },
+      {
+        "word": "行",
+        "count": 35
+      },
+      {
+        "word": "生",
+        "count": 33
+      },
+      {
+        "word": "笑",
+        "count": 32
+      },
+      {
+        "word": "空",
+        "count": 28
+      },
+      {
+        "word": "日",
+        "count": 27
+      },
+      {
+        "word": "游",
+        "count": 26
+      },
+      {
+        "word": "客",
+        "count": 24
+      },
+      {
+        "word": "心",
+        "count": 24
+      },
+      {
+        "word": "思",
+        "count": 22
+      },
+      {
+        "word": "念",
+        "count": 21
+      },
+      {
+        "word": "光",
+        "count": 21
+      },
+      {
+        "word": "明",
+        "count": 21
+      },
+      {
+        "word": "酒",
+        "count": 19
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.626,
+      "N_score": 0.3295,
+      "F_score": 0.546,
+      "P_score": 0.6284
+    },
+    "dark_bright_ratio": 0.6541
+  },
+  "style": {
+    "total_chars": 12980,
+    "heroic_score": 0.2791,
+    "style_label": "婉约",
+    "allusion_density": 0.3929,
+    "realistic_score": 0.5429,
+    "romantic_score": 0.4571,
+    "raw_counts": {
+      "heroic": 36,
+      "gentle": 93,
+      "allusions": 51,
+      "realistic": 76,
+      "romantic": 64
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4526,
+    "N_vs_S": 0.3933,
+    "F_vs_T": 0.6779,
+    "P_vs_J": 0.6284,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

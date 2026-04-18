@@ -1,0 +1,148 @@
+{
+  "poet_id": "薛能",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5024,
+    "sentiment_distribution": {
+      "positive": 0.48,
+      "neutral": 0.06,
+      "negative": 0.46
+    },
+    "emotional_volatility": 0.4097,
+    "darkest_poems": [
+      "恭禧皇太后挽歌詞三首 一",
+      "黃河",
+      "舞曲歌辭 柘枝詞 三"
+    ],
+    "brightest_poems": [
+      "春日閑居",
+      "昇平詞十首 六",
+      "春早選寓長安二首 二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 54,
+      "solitary": 38,
+      "abstract": 56,
+      "nature_concrete": 171,
+      "emotion": 65,
+      "rational": 30,
+      "action_driven": 41,
+      "wandering": 39,
+      "dark": 64,
+      "bright": 119
+    },
+    "imagery_ratios": {
+      "social": 0.0798,
+      "solitary": 0.0561,
+      "abstract": 0.0827,
+      "nature_concrete": 0.2526,
+      "emotion": 0.096,
+      "rational": 0.0443,
+      "action_driven": 0.0606,
+      "wandering": 0.0576,
+      "dark": 0.0945,
+      "bright": 0.1758
+    },
+    "top_imagery_words": [
+      {
+        "word": "日",
+        "count": 41
+      },
+      {
+        "word": "心",
+        "count": 26
+      },
+      {
+        "word": "春",
+        "count": 23
+      },
+      {
+        "word": "花",
+        "count": 22
+      },
+      {
+        "word": "生",
+        "count": 21
+      },
+      {
+        "word": "空",
+        "count": 18
+      },
+      {
+        "word": "山",
+        "count": 18
+      },
+      {
+        "word": "新",
+        "count": 18
+      },
+      {
+        "word": "清",
+        "count": 14
+      },
+      {
+        "word": "暖",
+        "count": 14
+      },
+      {
+        "word": "功",
+        "count": 14
+      },
+      {
+        "word": "明",
+        "count": 13
+      },
+      {
+        "word": "客",
+        "count": 12
+      },
+      {
+        "word": "水",
+        "count": 12
+      },
+      {
+        "word": "月",
+        "count": 12
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.587,
+      "N_score": 0.2467,
+      "F_score": 0.6842,
+      "P_score": 0.4875
+    },
+    "dark_bright_ratio": 0.6503
+  },
+  "style": {
+    "total_chars": 5474,
+    "heroic_score": 0.3235,
+    "style_label": "婉约",
+    "allusion_density": 0.0548,
+    "realistic_score": 0.5278,
+    "romantic_score": 0.4722,
+    "raw_counts": {
+      "heroic": 22,
+      "gentle": 46,
+      "allusions": 3,
+      "realistic": 19,
+      "romantic": 17
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4552,
+    "N_vs_S": 0.3594,
+    "F_vs_T": 0.7518,
+    "P_vs_J": 0.4875,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ISFJ"
+    }
+  }
+}

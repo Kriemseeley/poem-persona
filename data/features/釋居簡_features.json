@@ -1,0 +1,148 @@
+{
+  "poet_id": "釋居簡",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5258,
+    "sentiment_distribution": {
+      "positive": 0.51,
+      "neutral": 0.05,
+      "negative": 0.44
+    },
+    "emotional_volatility": 0.4153,
+    "darkest_poems": [
+      "趙紫芝雪中見寄  其一",
+      "薛子舒半鏡",
+      "登齊雲樓"
+    ],
+    "brightest_poems": [
+      "蝗去",
+      "頤齋",
+      "九日登蓮峰得二石一石如魚而尾赤名之曰頳尾一石有眼口鼻名之曰山鬼  其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 97,
+      "solitary": 76,
+      "abstract": 127,
+      "nature_concrete": 268,
+      "emotion": 78,
+      "rational": 62,
+      "action_driven": 67,
+      "wandering": 67,
+      "dark": 120,
+      "bright": 168
+    },
+    "imagery_ratios": {
+      "social": 0.0858,
+      "solitary": 0.0673,
+      "abstract": 0.1124,
+      "nature_concrete": 0.2372,
+      "emotion": 0.069,
+      "rational": 0.0549,
+      "action_driven": 0.0593,
+      "wandering": 0.0593,
+      "dark": 0.1062,
+      "bright": 0.1487
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 56
+      },
+      {
+        "word": "山",
+        "count": 40
+      },
+      {
+        "word": "月",
+        "count": 30
+      },
+      {
+        "word": "生",
+        "count": 29
+      },
+      {
+        "word": "水",
+        "count": 28
+      },
+      {
+        "word": "春",
+        "count": 27
+      },
+      {
+        "word": "空",
+        "count": 26
+      },
+      {
+        "word": "花",
+        "count": 26
+      },
+      {
+        "word": "苦",
+        "count": 22
+      },
+      {
+        "word": "新",
+        "count": 21
+      },
+      {
+        "word": "日",
+        "count": 20
+      },
+      {
+        "word": "成",
+        "count": 20
+      },
+      {
+        "word": "行",
+        "count": 19
+      },
+      {
+        "word": "清",
+        "count": 18
+      },
+      {
+        "word": "明",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5607,
+      "N_score": 0.3215,
+      "F_score": 0.5571,
+      "P_score": 0.5
+    },
+    "dark_bright_ratio": 0.5833
+  },
+  "style": {
+    "total_chars": 10674,
+    "heroic_score": 0.3721,
+    "style_label": "婉约",
+    "allusion_density": 0.2248,
+    "realistic_score": 0.4839,
+    "romantic_score": 0.5161,
+    "raw_counts": {
+      "heroic": 32,
+      "gentle": 54,
+      "allusions": 24,
+      "realistic": 60,
+      "romantic": 64
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4664,
+    "N_vs_S": 0.4188,
+    "F_vs_T": 0.6939,
+    "P_vs_J": 0.5,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ISFJ"
+    }
+  }
+}

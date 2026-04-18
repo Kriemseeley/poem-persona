@@ -1,0 +1,148 @@
+{
+  "poet_id": "岑參",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6142,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.05,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.4111,
+    "darkest_poems": [
+      "江行遇梅花之作",
+      "登北庭北樓呈幕中諸公",
+      "入劒門作寄杜楊二郎中時二公並爲杜元帥判官"
+    ],
+    "brightest_poems": [
+      "登嘉州凌雲寺作",
+      "楊雄草玄臺",
+      "下外江舟懷終南舊居"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 130,
+      "solitary": 118,
+      "abstract": 156,
+      "nature_concrete": 461,
+      "emotion": 107,
+      "rational": 95,
+      "action_driven": 55,
+      "wandering": 120,
+      "dark": 159,
+      "bright": 158
+    },
+    "imagery_ratios": {
+      "social": 0.0834,
+      "solitary": 0.0757,
+      "abstract": 0.1001,
+      "nature_concrete": 0.2957,
+      "emotion": 0.0686,
+      "rational": 0.0609,
+      "action_driven": 0.0353,
+      "wandering": 0.077,
+      "dark": 0.102,
+      "bright": 0.1013
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 86
+      },
+      {
+        "word": "山",
+        "count": 78
+      },
+      {
+        "word": "心",
+        "count": 60
+      },
+      {
+        "word": "月",
+        "count": 53
+      },
+      {
+        "word": "日",
+        "count": 49
+      },
+      {
+        "word": "客",
+        "count": 40
+      },
+      {
+        "word": "水",
+        "count": 36
+      },
+      {
+        "word": "生",
+        "count": 33
+      },
+      {
+        "word": "雨",
+        "count": 32
+      },
+      {
+        "word": "行",
+        "count": 32
+      },
+      {
+        "word": "夜",
+        "count": 32
+      },
+      {
+        "word": "草",
+        "count": 30
+      },
+      {
+        "word": "城",
+        "count": 27
+      },
+      {
+        "word": "道",
+        "count": 26
+      },
+      {
+        "word": "花",
+        "count": 26
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5242,
+      "N_score": 0.2528,
+      "F_score": 0.5297,
+      "P_score": 0.6857
+    },
+    "dark_bright_ratio": 0.4984
+  },
+  "style": {
+    "total_chars": 12063,
+    "heroic_score": 0.2824,
+    "style_label": "婉约",
+    "allusion_density": 0.315,
+    "realistic_score": 0.4667,
+    "romantic_score": 0.5333,
+    "raw_counts": {
+      "heroic": 37,
+      "gentle": 94,
+      "allusions": 38,
+      "realistic": 35,
+      "romantic": 40
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4033,
+    "N_vs_S": 0.3931,
+    "F_vs_T": 0.676,
+    "P_vs_J": 0.6857,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

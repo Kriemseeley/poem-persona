@@ -1,0 +1,148 @@
+{
+  "poet_id": "jiaodao",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7759,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2778,
+    "darkest_poems": [
+      "雪晴晚望",
+      "题兴化寺园亭",
+      "宿山寺"
+    ],
+    "brightest_poems": [
+      "题诗后",
+      "忆江上吴处士",
+      "寄韩潮州愈"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 4,
+      "solitary": 6,
+      "abstract": 1,
+      "nature_concrete": 44,
+      "emotion": 2,
+      "rational": 3,
+      "action_driven": 2,
+      "wandering": 13,
+      "dark": 10,
+      "bright": 11
+    },
+    "imagery_ratios": {
+      "social": 0.0417,
+      "solitary": 0.0625,
+      "abstract": 0.0104,
+      "nature_concrete": 0.4583,
+      "emotion": 0.0208,
+      "rational": 0.0312,
+      "action_driven": 0.0208,
+      "wandering": 0.1354,
+      "dark": 0.1042,
+      "bright": 0.1146
+    },
+    "top_imagery_words": [
+      {
+        "word": "云",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "松",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "海",
+        "count": 3
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "流",
+        "count": 3
+      },
+      {
+        "word": "去",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "寒",
+        "count": 3
+      },
+      {
+        "word": "心",
+        "count": 2
+      },
+      {
+        "word": "日",
+        "count": 2
+      },
+      {
+        "word": "草",
+        "count": 2
+      },
+      {
+        "word": "树",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4,
+      "N_score": 0.0222,
+      "F_score": 0.4,
+      "P_score": 0.8667
+    },
+    "dark_bright_ratio": 0.5238
+  },
+  "style": {
+    "total_chars": 441,
+    "heroic_score": 0.5714,
+    "style_label": "兼融",
+    "allusion_density": 0.2268,
+    "realistic_score": 0.8,
+    "romantic_score": 0.2,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 3,
+      "allusions": 1,
+      "realistic": 4,
+      "romantic": 1
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4857,
+    "N_vs_S": 0.1111,
+    "F_vs_T": 0.4778,
+    "P_vs_J": 0.8667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

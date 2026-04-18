@@ -1,0 +1,148 @@
+{
+  "poet_id": "姚勉",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5121,
+    "sentiment_distribution": {
+      "positive": 0.44,
+      "neutral": 0.13,
+      "negative": 0.43
+    },
+    "emotional_volatility": 0.3893,
+    "darkest_poems": [
+      "花下聞鶑",
+      "贈尋賢相士",
+      "海棠落盡葉間猶見數花"
+    ],
+    "brightest_poems": [
+      "晝步江村",
+      "遊湖",
+      "贈畫師二首  其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 31,
+      "solitary": 42,
+      "abstract": 54,
+      "nature_concrete": 163,
+      "emotion": 21,
+      "rational": 24,
+      "action_driven": 21,
+      "wandering": 22,
+      "dark": 33,
+      "bright": 74
+    },
+    "imagery_ratios": {
+      "social": 0.0639,
+      "solitary": 0.0866,
+      "abstract": 0.1113,
+      "nature_concrete": 0.3361,
+      "emotion": 0.0433,
+      "rational": 0.0495,
+      "action_driven": 0.0433,
+      "wandering": 0.0454,
+      "dark": 0.068,
+      "bright": 0.1526
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 24
+      },
+      {
+        "word": "山",
+        "count": 21
+      },
+      {
+        "word": "湖",
+        "count": 17
+      },
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "空",
+        "count": 16
+      },
+      {
+        "word": "雨",
+        "count": 14
+      },
+      {
+        "word": "日",
+        "count": 14
+      },
+      {
+        "word": "香",
+        "count": 14
+      },
+      {
+        "word": "雪",
+        "count": 13
+      },
+      {
+        "word": "春",
+        "count": 12
+      },
+      {
+        "word": "清",
+        "count": 11
+      },
+      {
+        "word": "法",
+        "count": 10
+      },
+      {
+        "word": "水",
+        "count": 10
+      },
+      {
+        "word": "道",
+        "count": 9
+      },
+      {
+        "word": "月",
+        "count": 9
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4247,
+      "N_score": 0.2488,
+      "F_score": 0.4667,
+      "P_score": 0.5116
+    },
+    "dark_bright_ratio": 0.6916
+  },
+  "style": {
+    "total_chars": 3399,
+    "heroic_score": 0.1143,
+    "style_label": "婉约",
+    "allusion_density": 0.1765,
+    "realistic_score": 0.3095,
+    "romantic_score": 0.6905,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 31,
+      "allusions": 6,
+      "realistic": 13,
+      "romantic": 29
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2695,
+    "N_vs_S": 0.4697,
+    "F_vs_T": 0.6226,
+    "P_vs_J": 0.5116,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

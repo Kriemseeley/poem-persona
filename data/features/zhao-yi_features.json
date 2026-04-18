@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhao-yi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7172,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.0,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.3564,
+    "darkest_poems": [
+      "后园居诗",
+      "论诗五首·其二",
+      "论诗五首·其三"
+    ],
+    "brightest_poems": [
+      "题遗山诗",
+      "论诗五首",
+      "赤壁"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 2,
+      "abstract": 12,
+      "nature_concrete": 17,
+      "emotion": 6,
+      "rational": 8,
+      "action_driven": 8,
+      "wandering": 15,
+      "dark": 10,
+      "bright": 18
+    },
+    "imagery_ratios": {
+      "social": 0.0857,
+      "solitary": 0.019,
+      "abstract": 0.1143,
+      "nature_concrete": 0.1619,
+      "emotion": 0.0571,
+      "rational": 0.0762,
+      "action_driven": 0.0762,
+      "wandering": 0.1429,
+      "dark": 0.0952,
+      "bright": 0.1714
+    },
+    "top_imagery_words": [
+      {
+        "word": "新",
+        "count": 6
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "苦",
+        "count": 4
+      },
+      {
+        "word": "都",
+        "count": 3
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "史",
+        "count": 3
+      },
+      {
+        "word": "事",
+        "count": 3
+      },
+      {
+        "word": "生",
+        "count": 3
+      },
+      {
+        "word": "客",
+        "count": 2
+      },
+      {
+        "word": "笑",
+        "count": 2
+      },
+      {
+        "word": "道",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8182,
+      "N_score": 0.4138,
+      "F_score": 0.4286,
+      "P_score": 0.6522
+    },
+    "dark_bright_ratio": 0.6429
+  },
+  "style": {
+    "total_chars": 659,
+    "heroic_score": 0.5,
+    "style_label": "兼融",
+    "allusion_density": 0.1517,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 2,
+      "allusions": 1,
+      "realistic": 2,
+      "romantic": 2
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6591,
+    "N_vs_S": 0.4569,
+    "F_vs_T": 0.5707,
+    "P_vs_J": 0.6522,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

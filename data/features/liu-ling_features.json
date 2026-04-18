@@ -1,0 +1,148 @@
+{
+  "poet_id": "liu-ling",
+  "poem_count": 3,
+  "sentiment": {
+    "poem_count_analyzed": 3,
+    "avg_sentiment": 0.7181,
+    "sentiment_distribution": {
+      "positive": 0.6667,
+      "neutral": 0.0,
+      "negative": 0.3333
+    },
+    "emotional_volatility": 0.3469,
+    "darkest_poems": [
+      "咒辞",
+      "北芒客舍诗",
+      "酒德颂"
+    ],
+    "brightest_poems": [
+      "咒辞",
+      "北芒客舍诗",
+      "酒德颂"
+    ]
+  },
+  "imagery": {
+    "total_poems": 3,
+    "total_imagery_counts": {
+      "social": 4,
+      "solitary": 2,
+      "abstract": 9,
+      "nature_concrete": 5,
+      "emotion": 4,
+      "rational": 5,
+      "action_driven": 2,
+      "wandering": 4,
+      "dark": 5,
+      "bright": 5
+    },
+    "imagery_ratios": {
+      "social": 0.0889,
+      "solitary": 0.0444,
+      "abstract": 0.2,
+      "nature_concrete": 0.1111,
+      "emotion": 0.0889,
+      "rational": 0.1111,
+      "action_driven": 0.0444,
+      "wandering": 0.0889,
+      "dark": 0.1111,
+      "bright": 0.1111
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 4
+      },
+      {
+        "word": "生",
+        "count": 3
+      },
+      {
+        "word": "酒",
+        "count": 2
+      },
+      {
+        "word": "法",
+        "count": 2
+      },
+      {
+        "word": "心",
+        "count": 2
+      },
+      {
+        "word": "思",
+        "count": 2
+      },
+      {
+        "word": "奋",
+        "count": 2
+      },
+      {
+        "word": "寒",
+        "count": 2
+      },
+      {
+        "word": "杯",
+        "count": 1
+      },
+      {
+        "word": "饮",
+        "count": 1
+      },
+      {
+        "word": "静",
+        "count": 1
+      },
+      {
+        "word": "隐",
+        "count": 1
+      },
+      {
+        "word": "玄",
+        "count": 1
+      },
+      {
+        "word": "天地",
+        "count": 1
+      },
+      {
+        "word": "真",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6667,
+      "N_score": 0.6429,
+      "F_score": 0.4444,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.5
+  },
+  "style": {
+    "total_chars": 349,
+    "heroic_score": 0.2,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 1.0,
+    "romantic_score": 0.0,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 4,
+      "allusions": 0,
+      "realistic": 4,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4334,
+    "N_vs_S": 0.3215,
+    "F_vs_T": 0.5691,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

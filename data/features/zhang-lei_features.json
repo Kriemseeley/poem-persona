@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-lei",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8676,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.2,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1938,
+    "darkest_poems": [
+      "秋蕊香·帘幕疏疏风透",
+      "夜坐",
+      "夏日三首·其一"
+    ],
+    "brightest_poems": [
+      "示秬秸",
+      "风流子·木叶亭皋下",
+      "读中兴碑"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 8,
+      "abstract": 14,
+      "nature_concrete": 55,
+      "emotion": 18,
+      "rational": 6,
+      "action_driven": 9,
+      "wandering": 10,
+      "dark": 18,
+      "bright": 11
+    },
+    "imagery_ratios": {
+      "social": 0.0629,
+      "solitary": 0.0503,
+      "abstract": 0.0881,
+      "nature_concrete": 0.3459,
+      "emotion": 0.1132,
+      "rational": 0.0377,
+      "action_driven": 0.0566,
+      "wandering": 0.0629,
+      "dark": 0.1132,
+      "bright": 0.0692
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 9
+      },
+      {
+        "word": "无",
+        "count": 7
+      },
+      {
+        "word": "雨",
+        "count": 5
+      },
+      {
+        "word": "月",
+        "count": 5
+      },
+      {
+        "word": "马",
+        "count": 5
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      },
+      {
+        "word": "落",
+        "count": 4
+      },
+      {
+        "word": "无人",
+        "count": 3
+      },
+      {
+        "word": "清",
+        "count": 3
+      },
+      {
+        "word": "魂",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "云",
+        "count": 3
+      },
+      {
+        "word": "花",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5556,
+      "N_score": 0.2029,
+      "F_score": 0.75,
+      "P_score": 0.5263
+    },
+    "dark_bright_ratio": 0.3793
+  },
+  "style": {
+    "total_chars": 849,
+    "heroic_score": 0.2609,
+    "style_label": "婉约",
+    "allusion_density": 0.1178,
+    "realistic_score": 0.5714,
+    "romantic_score": 0.4286,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 17,
+      "allusions": 1,
+      "realistic": 4,
+      "romantic": 3
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4083,
+    "N_vs_S": 0.3157,
+    "F_vs_T": 0.5688,
+    "P_vs_J": 0.5263,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+<div  class="w-full">
+                <h2 class="text-3xl font-medium text-gray-900 mb-8 leading-tight text-center font-serif">
+                    请选择你的连接深度
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                    <!-- Quick Mode -->
+                    <button @click="selectMode(8)"
+                        class="option-btn text-left p-6 rounded-xl border border-gray-200 bg-white shadow-sm flex flex-col items-center group">
+                        <div
+                            class="w-12 h-12 rounded-full bg-blue-50 text-exaBlue flex items-center justify-center font-semibold text-lg mb-4 group-hover:bg-exaBlue group-hover:text-white transition-colors">
+                            8</div>
+                        <h3 class="font-bold text-gray-900 text-lg mb-2">快捷签</h3>
+                        <p class="text-sm text-gray-500 text-center leading-relaxed">轻度体验，凭直觉快速测试，适合摸鱼时间。</p>
+                    </button>
+                    <!-- Medium Mode -->
+                    <button @click="selectMode(30)"
+                        class="option-btn text-left p-6 rounded-xl border-2 border-exaBlue bg-blue-50/30 shadow-md flex flex-col items-center group relative overflow-hidden">
+                        <div
+                            class="absolute top-0 right-0 bg-exaBlue text-white text-[10px] font-bold px-2 py-1 rounded-bl-lg tracking-wider">
+                            RECOMMENDED</div>
+                        <div
+                            class="w-12 h-12 rounded-full bg-exaBlue text-white flex items-center justify-center font-semibold text-lg mb-4 shadow-sm">
+                            30</div>
+                        <h3 class="font-bold text-gray-900 text-lg mb-2">深度局</h3>
+                        <p class="text-sm text-gray-500 text-center leading-relaxed">全方位衡量情感与处世维度，最均衡的测试体验。</p>
+                    </button>
+                    <!-- Precise Mode -->
+                    <button @click="selectMode(80)"
+                        class="option-btn text-left p-6 rounded-xl border border-gray-200 bg-white shadow-sm flex flex-col items-center group">
+                        <div
+                            class="w-12 h-12 rounded-full bg-gray-100 text-gray-500 flex items-center justify-center font-semibold text-lg mb-4 group-hover:bg-gray-800 group-hover:text-white transition-colors">
+                            80</div>
+                        <h3 class="font-bold text-gray-900 text-lg mb-2">灵魂拷问</h3>
+                        <p class="text-sm text-gray-500 text-center leading-relaxed">极致精准的史诗级试炼，深度剖析你的古典人格。</p>
+                    </button>
+                </div>

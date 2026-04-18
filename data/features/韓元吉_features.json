@@ -1,0 +1,148 @@
+{
+  "poet_id": "韓元吉",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6337,
+    "sentiment_distribution": {
+      "positive": 0.62,
+      "neutral": 0.06,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.3952,
+    "darkest_poems": [
+      "溪山堂次韵",
+      "平生八見女而存者五人比又得女少稷作詩見寬次韵謝之",
+      "永豐行"
+    ],
+    "brightest_poems": [
+      "玩鞭亭",
+      "歸耕堂",
+      "送朱元晦"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 240,
+      "solitary": 140,
+      "abstract": 177,
+      "nature_concrete": 433,
+      "emotion": 87,
+      "rational": 129,
+      "action_driven": 71,
+      "wandering": 138,
+      "dark": 120,
+      "bright": 228
+    },
+    "imagery_ratios": {
+      "social": 0.1361,
+      "solitary": 0.0794,
+      "abstract": 0.1004,
+      "nature_concrete": 0.2456,
+      "emotion": 0.0493,
+      "rational": 0.0732,
+      "action_driven": 0.0403,
+      "wandering": 0.0783,
+      "dark": 0.0681,
+      "bright": 0.1293
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 96
+      },
+      {
+        "word": "客",
+        "count": 66
+      },
+      {
+        "word": "空",
+        "count": 58
+      },
+      {
+        "word": "生",
+        "count": 50
+      },
+      {
+        "word": "笑",
+        "count": 46
+      },
+      {
+        "word": "心",
+        "count": 46
+      },
+      {
+        "word": "事",
+        "count": 46
+      },
+      {
+        "word": "水",
+        "count": 45
+      },
+      {
+        "word": "清",
+        "count": 38
+      },
+      {
+        "word": "石",
+        "count": 35
+      },
+      {
+        "word": "酒",
+        "count": 32
+      },
+      {
+        "word": "日",
+        "count": 32
+      },
+      {
+        "word": "名",
+        "count": 31
+      },
+      {
+        "word": "城",
+        "count": 30
+      },
+      {
+        "word": "月",
+        "count": 29
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6316,
+      "N_score": 0.2902,
+      "F_score": 0.4028,
+      "P_score": 0.6603
+    },
+    "dark_bright_ratio": 0.6552
+  },
+  "style": {
+    "total_chars": 14660,
+    "heroic_score": 0.4409,
+    "style_label": "兼融",
+    "allusion_density": 0.2865,
+    "realistic_score": 0.4138,
+    "romantic_score": 0.5862,
+    "raw_counts": {
+      "heroic": 41,
+      "gentle": 52,
+      "allusions": 42,
+      "realistic": 60,
+      "romantic": 85
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5363,
+    "N_vs_S": 0.4382,
+    "F_vs_T": 0.5966,
+    "P_vs_J": 0.6603,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

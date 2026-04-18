@@ -1,0 +1,148 @@
+{
+  "poet_id": "孫應時",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.7078,
+    "sentiment_distribution": {
+      "positive": 0.68,
+      "neutral": 0.07,
+      "negative": 0.25
+    },
+    "emotional_volatility": 0.3859,
+    "darkest_poems": [
+      "和劉過夏蟲五詠 螢",
+      "到荆州春物正佳樞使王公招宴歡甚已而幕府諸公携餞荆江亭併成四詩  其二",
+      "五月二十日還舊居有感"
+    ],
+    "brightest_poems": [
+      "澗壁阻風登小山四望書懷",
+      "讀士元傳",
+      "勝果僧舍與葉養源論武侯出處作數韵記之"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 141,
+      "solitary": 90,
+      "abstract": 147,
+      "nature_concrete": 274,
+      "emotion": 120,
+      "rational": 96,
+      "action_driven": 49,
+      "wandering": 101,
+      "dark": 92,
+      "bright": 167
+    },
+    "imagery_ratios": {
+      "social": 0.1104,
+      "solitary": 0.0705,
+      "abstract": 0.1151,
+      "nature_concrete": 0.2146,
+      "emotion": 0.094,
+      "rational": 0.0752,
+      "action_driven": 0.0384,
+      "wandering": 0.0791,
+      "dark": 0.072,
+      "bright": 0.1308
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 78
+      },
+      {
+        "word": "日",
+        "count": 40
+      },
+      {
+        "word": "事",
+        "count": 38
+      },
+      {
+        "word": "生",
+        "count": 37
+      },
+      {
+        "word": "山",
+        "count": 34
+      },
+      {
+        "word": "笑",
+        "count": 32
+      },
+      {
+        "word": "明",
+        "count": 29
+      },
+      {
+        "word": "客",
+        "count": 28
+      },
+      {
+        "word": "游",
+        "count": 28
+      },
+      {
+        "word": "空",
+        "count": 28
+      },
+      {
+        "word": "行",
+        "count": 28
+      },
+      {
+        "word": "清",
+        "count": 27
+      },
+      {
+        "word": "月",
+        "count": 26
+      },
+      {
+        "word": "水",
+        "count": 22
+      },
+      {
+        "word": "春",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6104,
+      "N_score": 0.3492,
+      "F_score": 0.5556,
+      "P_score": 0.6733
+    },
+    "dark_bright_ratio": 0.6448
+  },
+  "style": {
+    "total_chars": 11113,
+    "heroic_score": 0.3305,
+    "style_label": "婉约",
+    "allusion_density": 0.4229,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 39,
+      "gentle": 79,
+      "allusions": 47,
+      "realistic": 58,
+      "romantic": 58
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4705,
+    "N_vs_S": 0.4246,
+    "F_vs_T": 0.6637,
+    "P_vs_J": 0.6733,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

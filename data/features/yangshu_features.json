@@ -1,0 +1,148 @@
+{
+  "poet_id": "yangshu",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8499,
+    "sentiment_distribution": {
+      "positive": 0.86,
+      "neutral": 0.02,
+      "negative": 0.12
+    },
+    "emotional_volatility": 0.2833,
+    "darkest_poems": [
+      "木兰花",
+      "山亭柳·赠歌者",
+      "蝶恋花·梨叶疏红蝉韵歇"
+    ],
+    "brightest_poems": [
+      "酒泉子·三月暖风",
+      "秋蕊香·梅蕊雪残香瘦",
+      "凤衔杯·青蘋昨夜秋风起"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 205,
+      "solitary": 81,
+      "abstract": 107,
+      "nature_concrete": 370,
+      "emotion": 172,
+      "rational": 32,
+      "action_driven": 23,
+      "wandering": 131,
+      "dark": 121,
+      "bright": 259
+    },
+    "imagery_ratios": {
+      "social": 0.1366,
+      "solitary": 0.054,
+      "abstract": 0.0713,
+      "nature_concrete": 0.2465,
+      "emotion": 0.1146,
+      "rational": 0.0213,
+      "action_driven": 0.0153,
+      "wandering": 0.0873,
+      "dark": 0.0806,
+      "bright": 0.1726
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 62
+      },
+      {
+        "word": "风",
+        "count": 56
+      },
+      {
+        "word": "酒",
+        "count": 41
+      },
+      {
+        "word": "春",
+        "count": 41
+      },
+      {
+        "word": "香",
+        "count": 37
+      },
+      {
+        "word": "无",
+        "count": 36
+      },
+      {
+        "word": "情",
+        "count": 33
+      },
+      {
+        "word": "日",
+        "count": 27
+      },
+      {
+        "word": "月",
+        "count": 27
+      },
+      {
+        "word": "燕",
+        "count": 27
+      },
+      {
+        "word": "欢",
+        "count": 26
+      },
+      {
+        "word": "去",
+        "count": 26
+      },
+      {
+        "word": "生",
+        "count": 25
+      },
+      {
+        "word": "清",
+        "count": 24
+      },
+      {
+        "word": "归",
+        "count": 24
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7168,
+      "N_score": 0.2243,
+      "F_score": 0.8431,
+      "P_score": 0.8506
+    },
+    "dark_bright_ratio": 0.6816
+  },
+  "style": {
+    "total_chars": 6261,
+    "heroic_score": 0.0704,
+    "style_label": "婉约",
+    "allusion_density": 0.3993,
+    "realistic_score": 0.1746,
+    "romantic_score": 0.8254,
+    "raw_counts": {
+      "heroic": 20,
+      "gentle": 264,
+      "allusions": 25,
+      "realistic": 22,
+      "romantic": 104
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3936,
+    "N_vs_S": 0.5249,
+    "F_vs_T": 0.7048,
+    "P_vs_J": 0.8506,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

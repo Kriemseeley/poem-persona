@@ -1,0 +1,148 @@
+{
+  "poet_id": "張耒",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6682,
+    "sentiment_distribution": {
+      "positive": 0.65,
+      "neutral": 0.06,
+      "negative": 0.29
+    },
+    "emotional_volatility": 0.3998,
+    "darkest_poems": [
+      "片雪歌",
+      "七夕歌",
+      "二月詞"
+    ],
+    "brightest_poems": [
+      "種菊",
+      "逐蛇",
+      "登高"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 211,
+      "solitary": 113,
+      "abstract": 177,
+      "nature_concrete": 455,
+      "emotion": 141,
+      "rational": 72,
+      "action_driven": 89,
+      "wandering": 139,
+      "dark": 186,
+      "bright": 245
+    },
+    "imagery_ratios": {
+      "social": 0.1154,
+      "solitary": 0.0618,
+      "abstract": 0.0968,
+      "nature_concrete": 0.2489,
+      "emotion": 0.0771,
+      "rational": 0.0394,
+      "action_driven": 0.0487,
+      "wandering": 0.076,
+      "dark": 0.1018,
+      "bright": 0.134
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 60
+      },
+      {
+        "word": "山",
+        "count": 59
+      },
+      {
+        "word": "日",
+        "count": 58
+      },
+      {
+        "word": "客",
+        "count": 48
+      },
+      {
+        "word": "笑",
+        "count": 48
+      },
+      {
+        "word": "空",
+        "count": 48
+      },
+      {
+        "word": "春",
+        "count": 48
+      },
+      {
+        "word": "水",
+        "count": 46
+      },
+      {
+        "word": "夜",
+        "count": 46
+      },
+      {
+        "word": "生",
+        "count": 41
+      },
+      {
+        "word": "雨",
+        "count": 39
+      },
+      {
+        "word": "月",
+        "count": 37
+      },
+      {
+        "word": "明",
+        "count": 37
+      },
+      {
+        "word": "去",
+        "count": 35
+      },
+      {
+        "word": "清",
+        "count": 34
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6512,
+      "N_score": 0.2801,
+      "F_score": 0.662,
+      "P_score": 0.6096
+    },
+    "dark_bright_ratio": 0.5684
+  },
+  "style": {
+    "total_chars": 15563,
+    "heroic_score": 0.3226,
+    "style_label": "婉约",
+    "allusion_density": 0.3213,
+    "realistic_score": 0.481,
+    "romantic_score": 0.519,
+    "raw_counts": {
+      "heroic": 60,
+      "gentle": 126,
+      "allusions": 50,
+      "realistic": 114,
+      "romantic": 123
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4869,
+    "N_vs_S": 0.3996,
+    "F_vs_T": 0.7308,
+    "P_vs_J": 0.6096,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

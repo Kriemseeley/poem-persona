@@ -1,0 +1,148 @@
+{
+  "poet_id": "xie-lingyun",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8126,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2908,
+    "darkest_poems": [
+      "岁暮",
+      "东阳溪中赠答二首·其一",
+      "东阳溪中赠答诗二首·其二"
+    ],
+    "brightest_poems": [
+      "登池上楼",
+      "于南山往北山经湖中瞻眺",
+      "燕歌行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 12,
+      "solitary": 13,
+      "abstract": 21,
+      "nature_concrete": 49,
+      "emotion": 21,
+      "rational": 6,
+      "action_driven": 5,
+      "wandering": 19,
+      "dark": 21,
+      "bright": 19
+    },
+    "imagery_ratios": {
+      "social": 0.0645,
+      "solitary": 0.0699,
+      "abstract": 0.1129,
+      "nature_concrete": 0.2634,
+      "emotion": 0.1129,
+      "rational": 0.0323,
+      "action_driven": 0.0269,
+      "wandering": 0.1022,
+      "dark": 0.1129,
+      "bright": 0.1022
+    },
+    "top_imagery_words": [
+      {
+        "word": "游",
+        "count": 6
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "云",
+        "count": 6
+      },
+      {
+        "word": "月",
+        "count": 6
+      },
+      {
+        "word": "无",
+        "count": 5
+      },
+      {
+        "word": "水",
+        "count": 5
+      },
+      {
+        "word": "流",
+        "count": 5
+      },
+      {
+        "word": "明",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "清",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "夜",
+        "count": 4
+      },
+      {
+        "word": "理",
+        "count": 3
+      },
+      {
+        "word": "魂",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.48,
+      "N_score": 0.3,
+      "F_score": 0.7778,
+      "P_score": 0.7917
+    },
+    "dark_bright_ratio": 0.475
+  },
+  "style": {
+    "total_chars": 890,
+    "heroic_score": 0.2222,
+    "style_label": "婉约",
+    "allusion_density": 0.3371,
+    "realistic_score": 0.6,
+    "romantic_score": 0.4,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 14,
+      "allusions": 3,
+      "realistic": 3,
+      "romantic": 2
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3511,
+    "N_vs_S": 0.35,
+    "F_vs_T": 0.6797,
+    "P_vs_J": 0.7917,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

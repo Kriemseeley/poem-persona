@@ -1,0 +1,148 @@
+{
+  "poet_id": "qian-qianyi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.925,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1192,
+    "darkest_poems": [
+      "金陵秋兴八首次草堂韵己亥七月初一作·其一",
+      "金陵秋兴八首次草堂韵己亥七月初一作之二",
+      "雨不止题壁"
+    ],
+    "brightest_poems": [
+      "和盛集陶落叶",
+      "西湖杂感六首",
+      "秋水阁记"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 17,
+      "solitary": 12,
+      "abstract": 23,
+      "nature_concrete": 98,
+      "emotion": 24,
+      "rational": 7,
+      "action_driven": 11,
+      "wandering": 27,
+      "dark": 28,
+      "bright": 19
+    },
+    "imagery_ratios": {
+      "social": 0.0639,
+      "solitary": 0.0451,
+      "abstract": 0.0865,
+      "nature_concrete": 0.3684,
+      "emotion": 0.0902,
+      "rational": 0.0263,
+      "action_driven": 0.0414,
+      "wandering": 0.1015,
+      "dark": 0.1053,
+      "bright": 0.0714
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 18
+      },
+      {
+        "word": "湖",
+        "count": 13
+      },
+      {
+        "word": "客",
+        "count": 8
+      },
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "无",
+        "count": 7
+      },
+      {
+        "word": "水",
+        "count": 7
+      },
+      {
+        "word": "笑",
+        "count": 6
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "月",
+        "count": 5
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "流",
+        "count": 5
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "海",
+        "count": 4
+      },
+      {
+        "word": "雨",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5862,
+      "N_score": 0.1901,
+      "F_score": 0.7742,
+      "P_score": 0.7105
+    },
+    "dark_bright_ratio": 0.4043
+  },
+  "style": {
+    "total_chars": 1432,
+    "heroic_score": 0.3243,
+    "style_label": "婉约",
+    "allusion_density": 0.6285,
+    "realistic_score": 0.4615,
+    "romantic_score": 0.5385,
+    "raw_counts": {
+      "heroic": 12,
+      "gentle": 25,
+      "allusions": 9,
+      "realistic": 6,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4553,
+    "N_vs_S": 0.3643,
+    "F_vs_T": 0.5063,
+    "P_vs_J": 0.7105,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

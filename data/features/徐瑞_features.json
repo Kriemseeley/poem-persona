@@ -1,0 +1,148 @@
+{
+  "poet_id": "徐瑞",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5456,
+    "sentiment_distribution": {
+      "positive": 0.49,
+      "neutral": 0.14,
+      "negative": 0.37
+    },
+    "emotional_volatility": 0.3668,
+    "darkest_poems": [
+      "余自入山距出山五十五日竹屋青燈山陰杖屨忘其癡不了事矣隨所賦錄之得二十首 蒲花",
+      "故夏與南翁往來里社共聽松風盤旋久之欲作數語不果近日偶至其下悵然興懷追賦六言一首",
+      "東湖枕上"
+    ],
+    "brightest_poems": [
+      "余自入山距出山五十五日竹屋青燈山陰杖屨忘其癡不了事矣隨所賦錄之得二十首 石漥",
+      "余自入山距出山五十五日竹屋青燈山陰杖屨忘其癡不了事矣隨所賦錄之得二十首 論詩",
+      "尋梅十首  其六"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 42,
+      "solitary": 53,
+      "abstract": 43,
+      "nature_concrete": 121,
+      "emotion": 26,
+      "rational": 11,
+      "action_driven": 15,
+      "wandering": 35,
+      "dark": 63,
+      "bright": 51
+    },
+    "imagery_ratios": {
+      "social": 0.0913,
+      "solitary": 0.1152,
+      "abstract": 0.0935,
+      "nature_concrete": 0.263,
+      "emotion": 0.0565,
+      "rational": 0.0239,
+      "action_driven": 0.0326,
+      "wandering": 0.0761,
+      "dark": 0.137,
+      "bright": 0.1109
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 27
+      },
+      {
+        "word": "客",
+        "count": 20
+      },
+      {
+        "word": "空",
+        "count": 18
+      },
+      {
+        "word": "笑",
+        "count": 16
+      },
+      {
+        "word": "花",
+        "count": 13
+      },
+      {
+        "word": "石",
+        "count": 13
+      },
+      {
+        "word": "清",
+        "count": 12
+      },
+      {
+        "word": "水",
+        "count": 10
+      },
+      {
+        "word": "雨",
+        "count": 10
+      },
+      {
+        "word": "春",
+        "count": 10
+      },
+      {
+        "word": "生",
+        "count": 10
+      },
+      {
+        "word": "枯",
+        "count": 9
+      },
+      {
+        "word": "落",
+        "count": 9
+      },
+      {
+        "word": "酒",
+        "count": 8
+      },
+      {
+        "word": "梅",
+        "count": 8
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4421,
+      "N_score": 0.2622,
+      "F_score": 0.7027,
+      "P_score": 0.7
+    },
+    "dark_bright_ratio": 0.4474
+  },
+  "style": {
+    "total_chars": 3000,
+    "heroic_score": 0.3077,
+    "style_label": "婉约",
+    "allusion_density": 0.4333,
+    "realistic_score": 0.52,
+    "romantic_score": 0.48,
+    "raw_counts": {
+      "heroic": 8,
+      "gentle": 18,
+      "allusions": 13,
+      "realistic": 13,
+      "romantic": 12
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3749,
+    "N_vs_S": 0.3711,
+    "F_vs_T": 0.7182,
+    "P_vs_J": 0.7,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

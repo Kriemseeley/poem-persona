@@ -1,0 +1,36 @@
+{
+  "poet_id": "朱翌",
+  "name": "朱翌",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 12,
+      "N_S": 15,
+      "F_T": 82,
+      "P_J": 62
+    },
+    "confidence": "medium",
+    "explanation": "NLP数据显示其I（内向）、S（实感）、F（情感）、P（感知）倾向均强于对侧。生平中，他号“山居士”、“省事老人”，南渡后因触怒权贵被贬，晚年复起，体现了内在理想与外部现实的拉扯，符合INFP的“调停者”特质。作品意象多聚焦具体自然观察（低N_S），情感丰沛（高F_T），风格内省而随性（低E_I，高P_J），整体指向一个在动荡中寻求内心平静与道德坚守的INFP人格。"
+  },
+  "persona": {
+    "title": "南宋内省诗人、理想主义隐士",
+    "description": "人生信条：在现实夹缝中守护内心的桃花源。",
+    "signature_poem": "山深人不知，独坐观群动",
+    "modern_translation": "世界不懂我，但我懂世界"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4414,
+    "N_vs_S": 0.4217,
+    "F_vs_T": 0.6588,
+    "P_vs_J": 0.5621,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

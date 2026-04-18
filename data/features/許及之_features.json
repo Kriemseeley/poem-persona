@@ -1,0 +1,148 @@
+{
+  "poet_id": "許及之",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6427,
+    "sentiment_distribution": {
+      "positive": 0.63,
+      "neutral": 0.05,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.4178,
+    "darkest_poems": [
+      "與同社遊山園次翁常之韻",
+      "轉庵觀趙十一聖花",
+      "崧高齊上施參政壽"
+    ],
+    "brightest_poems": [
+      "次韻陳伯壽食黄雀有感",
+      "次韻酬轉庵",
+      "德久送沙噀信筆爲謝"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 177,
+      "solitary": 125,
+      "abstract": 228,
+      "nature_concrete": 321,
+      "emotion": 165,
+      "rational": 119,
+      "action_driven": 100,
+      "wandering": 109,
+      "dark": 139,
+      "bright": 216
+    },
+    "imagery_ratios": {
+      "social": 0.1042,
+      "solitary": 0.0736,
+      "abstract": 0.1342,
+      "nature_concrete": 0.1889,
+      "emotion": 0.0971,
+      "rational": 0.07,
+      "action_driven": 0.0589,
+      "wandering": 0.0642,
+      "dark": 0.0818,
+      "bright": 0.1271
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 98
+      },
+      {
+        "word": "山",
+        "count": 55
+      },
+      {
+        "word": "生",
+        "count": 52
+      },
+      {
+        "word": "客",
+        "count": 44
+      },
+      {
+        "word": "成",
+        "count": 34
+      },
+      {
+        "word": "事",
+        "count": 33
+      },
+      {
+        "word": "同",
+        "count": 32
+      },
+      {
+        "word": "苦",
+        "count": 32
+      },
+      {
+        "word": "名",
+        "count": 31
+      },
+      {
+        "word": "日",
+        "count": 30
+      },
+      {
+        "word": "思",
+        "count": 30
+      },
+      {
+        "word": "雨",
+        "count": 29
+      },
+      {
+        "word": "笑",
+        "count": 28
+      },
+      {
+        "word": "行",
+        "count": 27
+      },
+      {
+        "word": "明",
+        "count": 27
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5861,
+      "N_score": 0.4153,
+      "F_score": 0.581,
+      "P_score": 0.5215
+    },
+    "dark_bright_ratio": 0.6085
+  },
+  "style": {
+    "total_chars": 16429,
+    "heroic_score": 0.2828,
+    "style_label": "婉约",
+    "allusion_density": 0.3104,
+    "realistic_score": 0.4637,
+    "romantic_score": 0.5363,
+    "raw_counts": {
+      "heroic": 41,
+      "gentle": 104,
+      "allusions": 51,
+      "realistic": 83,
+      "romantic": 96
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4345,
+    "N_vs_S": 0.4758,
+    "F_vs_T": 0.7083,
+    "P_vs_J": 0.5215,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

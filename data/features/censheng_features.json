@@ -1,0 +1,148 @@
+{
+  "poet_id": "censheng",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8028,
+    "sentiment_distribution": {
+      "positive": 0.79,
+      "neutral": 0.05,
+      "negative": 0.16
+    },
+    "emotional_volatility": 0.324,
+    "darkest_poems": [
+      "秦筝歌送外甥萧正归京",
+      "山房春事二首",
+      "灭胡曲"
+    ],
+    "brightest_poems": [
+      "入剑门作寄杜杨二郎中时二公并为杜元帅判官",
+      "北庭贻宗学士道别",
+      "与独孤渐道别长句兼呈严八侍御"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 151,
+      "solitary": 94,
+      "abstract": 145,
+      "nature_concrete": 613,
+      "emotion": 111,
+      "rational": 68,
+      "action_driven": 83,
+      "wandering": 194,
+      "dark": 154,
+      "bright": 135
+    },
+    "imagery_ratios": {
+      "social": 0.0864,
+      "solitary": 0.0538,
+      "abstract": 0.083,
+      "nature_concrete": 0.3507,
+      "emotion": 0.0635,
+      "rational": 0.0389,
+      "action_driven": 0.0475,
+      "wandering": 0.111,
+      "dark": 0.0881,
+      "bright": 0.0772
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 81
+      },
+      {
+        "word": "花",
+        "count": 56
+      },
+      {
+        "word": "马",
+        "count": 52
+      },
+      {
+        "word": "客",
+        "count": 50
+      },
+      {
+        "word": "风",
+        "count": 47
+      },
+      {
+        "word": "月",
+        "count": 43
+      },
+      {
+        "word": "云",
+        "count": 42
+      },
+      {
+        "word": "来",
+        "count": 42
+      },
+      {
+        "word": "日",
+        "count": 40
+      },
+      {
+        "word": "无",
+        "count": 36
+      },
+      {
+        "word": "空",
+        "count": 36
+      },
+      {
+        "word": "城",
+        "count": 34
+      },
+      {
+        "word": "酒",
+        "count": 33
+      },
+      {
+        "word": "夜",
+        "count": 32
+      },
+      {
+        "word": "行",
+        "count": 30
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6163,
+      "N_score": 0.1913,
+      "F_score": 0.6201,
+      "P_score": 0.7004
+    },
+    "dark_bright_ratio": 0.4671
+  },
+  "style": {
+    "total_chars": 8931,
+    "heroic_score": 0.4043,
+    "style_label": "兼融",
+    "allusion_density": 0.3359,
+    "realistic_score": 0.3302,
+    "romantic_score": 0.6698,
+    "raw_counts": {
+      "heroic": 76,
+      "gentle": 112,
+      "allusions": 30,
+      "realistic": 35,
+      "romantic": 71
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5103,
+    "N_vs_S": 0.4305,
+    "F_vs_T": 0.6341,
+    "P_vs_J": 0.7004,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

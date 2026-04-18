@@ -1,0 +1,148 @@
+{
+  "poet_id": "蔡襄",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6606,
+    "sentiment_distribution": {
+      "positive": 0.66,
+      "neutral": 0.05,
+      "negative": 0.29
+    },
+    "emotional_volatility": 0.4083,
+    "darkest_poems": [
+      "和黄介夫憶竹",
+      "釣龍臺",
+      "送許寺丞知古田縣"
+    ],
+    "brightest_poems": [
+      "答葛公綽求猿",
+      "和答孫推官久病新起見過",
+      "久寓悟空院剎行而書之"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 132,
+      "solitary": 147,
+      "abstract": 227,
+      "nature_concrete": 343,
+      "emotion": 133,
+      "rational": 137,
+      "action_driven": 104,
+      "wandering": 139,
+      "dark": 173,
+      "bright": 247
+    },
+    "imagery_ratios": {
+      "social": 0.0741,
+      "solitary": 0.0825,
+      "abstract": 0.1274,
+      "nature_concrete": 0.1925,
+      "emotion": 0.0746,
+      "rational": 0.0769,
+      "action_driven": 0.0584,
+      "wandering": 0.078,
+      "dark": 0.0971,
+      "bright": 0.1386
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 78
+      },
+      {
+        "word": "空",
+        "count": 56
+      },
+      {
+        "word": "日",
+        "count": 55
+      },
+      {
+        "word": "清",
+        "count": 51
+      },
+      {
+        "word": "山",
+        "count": 46
+      },
+      {
+        "word": "生",
+        "count": 41
+      },
+      {
+        "word": "行",
+        "count": 39
+      },
+      {
+        "word": "春",
+        "count": 37
+      },
+      {
+        "word": "水",
+        "count": 32
+      },
+      {
+        "word": "去",
+        "count": 31
+      },
+      {
+        "word": "名",
+        "count": 30
+      },
+      {
+        "word": "流",
+        "count": 30
+      },
+      {
+        "word": "明",
+        "count": 30
+      },
+      {
+        "word": "花",
+        "count": 29
+      },
+      {
+        "word": "事",
+        "count": 29
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4731,
+      "N_score": 0.3982,
+      "F_score": 0.4926,
+      "P_score": 0.572
+    },
+    "dark_bright_ratio": 0.5881
+  },
+  "style": {
+    "total_chars": 16060,
+    "heroic_score": 0.4035,
+    "style_label": "兼融",
+    "allusion_density": 0.3487,
+    "realistic_score": 0.4489,
+    "romantic_score": 0.5511,
+    "raw_counts": {
+      "heroic": 69,
+      "gentle": 102,
+      "allusions": 56,
+      "realistic": 79,
+      "romantic": 97
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4383,
+    "N_vs_S": 0.4747,
+    "F_vs_T": 0.6546,
+    "P_vs_J": 0.572,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

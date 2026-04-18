@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-hu",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.6735,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.0,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.4096,
+    "darkest_poems": [
+      "题松汀驿",
+      "正月十五夜灯",
+      "集灵台·其一"
+    ],
+    "brightest_poems": [
+      "宫词二首",
+      "集灵台·其二",
+      "赠内人"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 6,
+      "solitary": 3,
+      "abstract": 6,
+      "nature_concrete": 23,
+      "emotion": 5,
+      "rational": 0,
+      "action_driven": 1,
+      "wandering": 4,
+      "dark": 14,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0779,
+      "solitary": 0.039,
+      "abstract": 0.0779,
+      "nature_concrete": 0.2987,
+      "emotion": 0.0649,
+      "rational": 0.0,
+      "action_driven": 0.013,
+      "wandering": 0.0519,
+      "dark": 0.1818,
+      "bright": 0.1948
+    },
+    "top_imagery_words": [
+      {
+        "word": "泪",
+        "count": 6
+      },
+      {
+        "word": "月",
+        "count": 5
+      },
+      {
+        "word": "明",
+        "count": 5
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "落",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      },
+      {
+        "word": "新",
+        "count": 3
+      },
+      {
+        "word": "笑",
+        "count": 2
+      },
+      {
+        "word": "空",
+        "count": 2
+      },
+      {
+        "word": "树",
+        "count": 2
+      },
+      {
+        "word": "光",
+        "count": 2
+      },
+      {
+        "word": "满",
+        "count": 2
+      },
+      {
+        "word": "歌",
+        "count": 1
+      },
+      {
+        "word": "舞",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6667,
+      "N_score": 0.2069,
+      "F_score": 1.0,
+      "P_score": 0.8
+    },
+    "dark_bright_ratio": 0.5172
+  },
+  "style": {
+    "total_chars": 367,
+    "heroic_score": 0.125,
+    "style_label": "婉约",
+    "allusion_density": 0.545,
+    "realistic_score": 0.0,
+    "romantic_score": 1.0,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 7,
+      "allusions": 2,
+      "realistic": 0,
+      "romantic": 5
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3958,
+    "N_vs_S": 0.6035,
+    "F_vs_T": 0.9096,
+    "P_vs_J": 0.8,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

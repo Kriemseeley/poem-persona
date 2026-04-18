@@ -1,0 +1,148 @@
+{
+  "poet_id": "dumumu",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8577,
+    "sentiment_distribution": {
+      "positive": 0.86,
+      "neutral": 0.03,
+      "negative": 0.11
+    },
+    "emotional_volatility": 0.2793,
+    "darkest_poems": [
+      "河湟",
+      "送人",
+      "冬至日遇京使发寄舍弟"
+    ],
+    "brightest_poems": [
+      "郡斋独酌",
+      "池州送孟迟先辈",
+      "李长吉歌诗叙"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 150,
+      "solitary": 102,
+      "abstract": 130,
+      "nature_concrete": 442,
+      "emotion": 132,
+      "rational": 66,
+      "action_driven": 80,
+      "wandering": 158,
+      "dark": 148,
+      "bright": 189
+    },
+    "imagery_ratios": {
+      "social": 0.0939,
+      "solitary": 0.0639,
+      "abstract": 0.0814,
+      "nature_concrete": 0.2768,
+      "emotion": 0.0827,
+      "rational": 0.0413,
+      "action_driven": 0.0501,
+      "wandering": 0.0989,
+      "dark": 0.0927,
+      "bright": 0.1183
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 46
+      },
+      {
+        "word": "来",
+        "count": 42
+      },
+      {
+        "word": "无",
+        "count": 39
+      },
+      {
+        "word": "山",
+        "count": 39
+      },
+      {
+        "word": "日",
+        "count": 39
+      },
+      {
+        "word": "水",
+        "count": 34
+      },
+      {
+        "word": "云",
+        "count": 34
+      },
+      {
+        "word": "生",
+        "count": 32
+      },
+      {
+        "word": "雨",
+        "count": 30
+      },
+      {
+        "word": "月",
+        "count": 30
+      },
+      {
+        "word": "心",
+        "count": 28
+      },
+      {
+        "word": "春",
+        "count": 26
+      },
+      {
+        "word": "明",
+        "count": 26
+      },
+      {
+        "word": "去",
+        "count": 25
+      },
+      {
+        "word": "歌",
+        "count": 23
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5952,
+      "N_score": 0.2273,
+      "F_score": 0.6667,
+      "P_score": 0.6639
+    },
+    "dark_bright_ratio": 0.5608
+  },
+  "style": {
+    "total_chars": 9208,
+    "heroic_score": 0.3279,
+    "style_label": "婉约",
+    "allusion_density": 0.5756,
+    "realistic_score": 0.4,
+    "romantic_score": 0.6,
+    "raw_counts": {
+      "heroic": 60,
+      "gentle": 123,
+      "allusions": 53,
+      "realistic": 42,
+      "romantic": 63
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4616,
+    "N_vs_S": 0.4136,
+    "F_vs_T": 0.6126,
+    "P_vs_J": 0.6639,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

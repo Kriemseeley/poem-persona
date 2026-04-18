@@ -1,0 +1,36 @@
+{
+  "poet_id": "孔平仲",
+  "name": "孔平仲",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 62,
+      "N_S": 30,
+      "F_T": 86,
+      "P_J": 85
+    },
+    "confidence": "medium",
+    "explanation": "根据NLP数据，孔平仲在E（0.524）和P（0.725）维度倾向明显，符合其社交与随性主题。F值高达0.730，表明其作品情感浓度与波动极强，是典型的情感驱动型人格。N值0.353偏低，结合其生平与作品风格，更偏向于从具体事物（S）中触发深刻情感与联想，而非纯粹的抽象直觉（N），这符合ENFP中“Ne外倾直觉”与“Fi内倾情感”结合，善于从现实细节中捕捉并升华情感的特质。综合判定为ENFP（竞选者型）。"
+  },
+  "persona": {
+    "title": "北宋情感雷达、社交氛围组",
+    "description": "主打一个真情实感，情绪价值拉满，但内心戏比谁都多。",
+    "signature_poem": "暂凭杯酒长精神",
+    "modern_translation": "先干了这杯，给emo的自己充个电"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.5245,
+    "N_vs_S": 0.3528,
+    "F_vs_T": 0.7299,
+    "P_vs_J": 0.7249,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "liu-kai",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.6524,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.0,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.3834,
+    "darkest_poems": [
+      "桂花",
+      "长春花",
+      "雨后回文"
+    ],
+    "brightest_poems": [
+      "季夏雨过小有秋气",
+      "夏雨",
+      "自古 其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 3,
+      "solitary": 9,
+      "abstract": 6,
+      "nature_concrete": 23,
+      "emotion": 6,
+      "rational": 5,
+      "action_driven": 5,
+      "wandering": 6,
+      "dark": 10,
+      "bright": 11
+    },
+    "imagery_ratios": {
+      "social": 0.0357,
+      "solitary": 0.1071,
+      "abstract": 0.0714,
+      "nature_concrete": 0.2738,
+      "emotion": 0.0714,
+      "rational": 0.0595,
+      "action_driven": 0.0595,
+      "wandering": 0.0714,
+      "dark": 0.119,
+      "bright": 0.131
+    },
+    "top_imagery_words": [
+      {
+        "word": "雨",
+        "count": 4
+      },
+      {
+        "word": "功",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "花",
+        "count": 3
+      },
+      {
+        "word": "光",
+        "count": 3
+      },
+      {
+        "word": "冷",
+        "count": 2
+      },
+      {
+        "word": "心",
+        "count": 2
+      },
+      {
+        "word": "无",
+        "count": 2
+      },
+      {
+        "word": "空",
+        "count": 2
+      },
+      {
+        "word": "水",
+        "count": 2
+      },
+      {
+        "word": "苦",
+        "count": 2
+      },
+      {
+        "word": "来",
+        "count": 2
+      },
+      {
+        "word": "寒",
+        "count": 2
+      },
+      {
+        "word": "盛",
+        "count": 2
+      },
+      {
+        "word": "舞",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.25,
+      "N_score": 0.2069,
+      "F_score": 0.5455,
+      "P_score": 0.5455
+    },
+    "dark_bright_ratio": 0.5238
+  },
+  "style": {
+    "total_chars": 393,
+    "heroic_score": 0.25,
+    "style_label": "婉约",
+    "allusion_density": 1.2723,
+    "realistic_score": 0.4286,
+    "romantic_score": 0.5714,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 3,
+      "allusions": 5,
+      "realistic": 3,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.25,
+    "N_vs_S": 0.3891,
+    "F_vs_T": 0.6562,
+    "P_vs_J": 0.5455,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

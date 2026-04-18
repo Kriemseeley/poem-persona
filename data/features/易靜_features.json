@@ -1,0 +1,148 @@
+{
+  "poet_id": "易靜",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.2143,
+    "sentiment_distribution": {
+      "positive": 0.19,
+      "neutral": 0.04,
+      "negative": 0.77
+    },
+    "emotional_volatility": 0.3397,
+    "darkest_poems": [
+      "兵要望江南 委任第一（京本作「占委任第一」二十六首） 四",
+      "兵要望江南 委任第一（京本作「占委任第一」二十六首） 十四",
+      "兵要望江南 風角第二（辛本作「占風角第二」、京本作「占風第三」。三十三首） 四"
+    ],
+    "brightest_poems": [
+      "兵要望江南 占氣第四（京本作「占氣第二十三」○三十一首） 六",
+      "兵要望江南 委任第一（京本作「占委任第一」二十六首） 十五",
+      "兵要望江南 委任第一（京本作「占委任第一」二十六首） 二十二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 246,
+      "solitary": 4,
+      "abstract": 400,
+      "nature_concrete": 27,
+      "emotion": 17,
+      "rational": 105,
+      "action_driven": 73,
+      "wandering": 36,
+      "dark": 39,
+      "bright": 37
+    },
+    "imagery_ratios": {
+      "social": 0.25,
+      "solitary": 0.0041,
+      "abstract": 0.4065,
+      "nature_concrete": 0.0274,
+      "emotion": 0.0173,
+      "rational": 0.1067,
+      "action_driven": 0.0742,
+      "wandering": 0.0366,
+      "dark": 0.0396,
+      "bright": 0.0376
+    },
+    "top_imagery_words": [
+      {
+        "word": "本",
+        "count": 366
+      },
+      {
+        "word": "京",
+        "count": 220
+      },
+      {
+        "word": "兵",
+        "count": 57
+      },
+      {
+        "word": "行",
+        "count": 24
+      },
+      {
+        "word": "功",
+        "count": 22
+      },
+      {
+        "word": "黑",
+        "count": 16
+      },
+      {
+        "word": "法",
+        "count": 14
+      },
+      {
+        "word": "征",
+        "count": 13
+      },
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "日",
+        "count": 12
+      },
+      {
+        "word": "客",
+        "count": 10
+      },
+      {
+        "word": "守",
+        "count": 10
+      },
+      {
+        "word": "城",
+        "count": 9
+      },
+      {
+        "word": "成",
+        "count": 9
+      },
+      {
+        "word": "情",
+        "count": 8
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.984,
+      "N_score": 0.9368,
+      "F_score": 0.1393,
+      "P_score": 0.3303
+    },
+    "dark_bright_ratio": 0.4868
+  },
+  "style": {
+    "total_chars": 6428,
+    "heroic_score": 0.8667,
+    "style_label": "豪放",
+    "allusion_density": 0.0778,
+    "realistic_score": 0.8889,
+    "romantic_score": 0.1111,
+    "raw_counts": {
+      "heroic": 65,
+      "gentle": 10,
+      "allusions": 5,
+      "realistic": 8,
+      "romantic": 1
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.9254,
+    "N_vs_S": 0.524,
+    "F_vs_T": 0.4093,
+    "P_vs_J": 0.3303,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ENTJ"
+    }
+  }
+}

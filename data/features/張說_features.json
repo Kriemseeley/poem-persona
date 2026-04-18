@@ -1,0 +1,148 @@
+{
+  "poet_id": "張說",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6769,
+    "sentiment_distribution": {
+      "positive": 0.62,
+      "neutral": 0.1,
+      "negative": 0.28
+    },
+    "emotional_volatility": 0.3643,
+    "darkest_poems": [
+      "郊廟歌辭 享太廟樂章 凱安四章 三",
+      "唐享太廟樂章 凱安三首 三",
+      "雜曲歌辭 舞馬千秋萬歲樂府詞 二"
+    ],
+    "brightest_poems": [
+      "唐享太廟樂章 福和",
+      "奉和聖製過晉陽宮應制",
+      "奉和聖製義成校獵喜雪應制"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 61,
+      "solitary": 16,
+      "abstract": 117,
+      "nature_concrete": 79,
+      "emotion": 34,
+      "rational": 48,
+      "action_driven": 47,
+      "wandering": 21,
+      "dark": 18,
+      "bright": 96
+    },
+    "imagery_ratios": {
+      "social": 0.1136,
+      "solitary": 0.0298,
+      "abstract": 0.2179,
+      "nature_concrete": 0.1471,
+      "emotion": 0.0633,
+      "rational": 0.0894,
+      "action_driven": 0.0875,
+      "wandering": 0.0391,
+      "dark": 0.0335,
+      "bright": 0.1788
+    },
+    "top_imagery_words": [
+      {
+        "word": "神",
+        "count": 30
+      },
+      {
+        "word": "心",
+        "count": 28
+      },
+      {
+        "word": "成",
+        "count": 24
+      },
+      {
+        "word": "盛",
+        "count": 24
+      },
+      {
+        "word": "歌",
+        "count": 20
+      },
+      {
+        "word": "孝",
+        "count": 20
+      },
+      {
+        "word": "明",
+        "count": 17
+      },
+      {
+        "word": "功",
+        "count": 16
+      },
+      {
+        "word": "日",
+        "count": 15
+      },
+      {
+        "word": "舞",
+        "count": 14
+      },
+      {
+        "word": "海",
+        "count": 14
+      },
+      {
+        "word": "清",
+        "count": 12
+      },
+      {
+        "word": "命",
+        "count": 12
+      },
+      {
+        "word": "行",
+        "count": 12
+      },
+      {
+        "word": "生",
+        "count": 12
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7922,
+      "N_score": 0.5969,
+      "F_score": 0.4146,
+      "P_score": 0.3088
+    },
+    "dark_bright_ratio": 0.8421
+  },
+  "style": {
+    "total_chars": 4705,
+    "heroic_score": 0.4762,
+    "style_label": "兼融",
+    "allusion_density": 0.1275,
+    "realistic_score": 0.2676,
+    "romantic_score": 0.7324,
+    "raw_counts": {
+      "heroic": 20,
+      "gentle": 22,
+      "allusions": 6,
+      "realistic": 19,
+      "romantic": 52
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6342,
+    "N_vs_S": 0.6646,
+    "F_vs_T": 0.5716,
+    "P_vs_J": 0.3088,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ENFJ"
+    }
+  }
+}

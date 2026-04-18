@@ -1,0 +1,148 @@
+{
+  "poet_id": "齊己",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5611,
+    "sentiment_distribution": {
+      "positive": 0.55,
+      "neutral": 0.05,
+      "negative": 0.4
+    },
+    "emotional_volatility": 0.4082,
+    "darkest_poems": [
+      "秋興寄胤公",
+      "嘗茶",
+      "夏日梅雨中寄睦公"
+    ],
+    "brightest_poems": [
+      "聞鴈",
+      "逢鄉友",
+      "除夜"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 71,
+      "solitary": 66,
+      "abstract": 99,
+      "nature_concrete": 192,
+      "emotion": 57,
+      "rational": 28,
+      "action_driven": 22,
+      "wandering": 85,
+      "dark": 111,
+      "bright": 104
+    },
+    "imagery_ratios": {
+      "social": 0.085,
+      "solitary": 0.079,
+      "abstract": 0.1186,
+      "nature_concrete": 0.2299,
+      "emotion": 0.0683,
+      "rational": 0.0335,
+      "action_driven": 0.0263,
+      "wandering": 0.1018,
+      "dark": 0.1329,
+      "bright": 0.1246
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 46
+      },
+      {
+        "word": "空",
+        "count": 38
+      },
+      {
+        "word": "去",
+        "count": 29
+      },
+      {
+        "word": "山",
+        "count": 27
+      },
+      {
+        "word": "春",
+        "count": 22
+      },
+      {
+        "word": "行",
+        "count": 20
+      },
+      {
+        "word": "日",
+        "count": 19
+      },
+      {
+        "word": "吟",
+        "count": 18
+      },
+      {
+        "word": "月",
+        "count": 18
+      },
+      {
+        "word": "夜",
+        "count": 17
+      },
+      {
+        "word": "生",
+        "count": 17
+      },
+      {
+        "word": "水",
+        "count": 16
+      },
+      {
+        "word": "道",
+        "count": 15
+      },
+      {
+        "word": "草",
+        "count": 15
+      },
+      {
+        "word": "影",
+        "count": 15
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5182,
+      "N_score": 0.3402,
+      "F_score": 0.6706,
+      "P_score": 0.7944
+    },
+    "dark_bright_ratio": 0.4837
+  },
+  "style": {
+    "total_chars": 5433,
+    "heroic_score": 0.1525,
+    "style_label": "婉约",
+    "allusion_density": 0.2025,
+    "realistic_score": 0.5111,
+    "romantic_score": 0.4889,
+    "raw_counts": {
+      "heroic": 9,
+      "gentle": 50,
+      "allusions": 11,
+      "realistic": 23,
+      "romantic": 22
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3353,
+    "N_vs_S": 0.4145,
+    "F_vs_T": 0.7435,
+    "P_vs_J": 0.7944,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

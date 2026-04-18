@@ -1,0 +1,148 @@
+{
+  "poet_id": "fanshu",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9513,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1051,
+    "darkest_poems": [
+      "野色",
+      "御街行·秋日怀旧",
+      "书扇示门人"
+    ],
+    "brightest_poems": [
+      "苏幕遮·怀旧",
+      "剔银灯·与欧阳公席上分题",
+      "严先生祠堂记"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 19,
+      "solitary": 17,
+      "abstract": 32,
+      "nature_concrete": 44,
+      "emotion": 26,
+      "rational": 20,
+      "action_driven": 19,
+      "wandering": 20,
+      "dark": 21,
+      "bright": 36
+    },
+    "imagery_ratios": {
+      "social": 0.0748,
+      "solitary": 0.0669,
+      "abstract": 0.126,
+      "nature_concrete": 0.1732,
+      "emotion": 0.1024,
+      "rational": 0.0787,
+      "action_driven": 0.0748,
+      "wandering": 0.0787,
+      "dark": 0.0827,
+      "bright": 0.1417
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "无",
+        "count": 9
+      },
+      {
+        "word": "光",
+        "count": 8
+      },
+      {
+        "word": "生",
+        "count": 8
+      },
+      {
+        "word": "山",
+        "count": 7
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "月",
+        "count": 6
+      },
+      {
+        "word": "泪",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "事",
+        "count": 5
+      },
+      {
+        "word": "来",
+        "count": 5
+      },
+      {
+        "word": "夜",
+        "count": 5
+      },
+      {
+        "word": "酒",
+        "count": 4
+      },
+      {
+        "word": "日",
+        "count": 4
+      },
+      {
+        "word": "成",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5278,
+      "N_score": 0.4211,
+      "F_score": 0.5652,
+      "P_score": 0.5128
+    },
+    "dark_bright_ratio": 0.6316
+  },
+  "style": {
+    "total_chars": 1365,
+    "heroic_score": 0.28,
+    "style_label": "婉约",
+    "allusion_density": 0.6593,
+    "realistic_score": 0.2727,
+    "romantic_score": 0.7273,
+    "raw_counts": {
+      "heroic": 7,
+      "gentle": 18,
+      "allusions": 9,
+      "realistic": 6,
+      "romantic": 16
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4039,
+    "N_vs_S": 0.5742,
+    "F_vs_T": 0.3877,
+    "P_vs_J": 0.5128,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

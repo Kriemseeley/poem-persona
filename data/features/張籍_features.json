@@ -1,0 +1,148 @@
+{
+  "poet_id": "張籍",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5467,
+    "sentiment_distribution": {
+      "positive": 0.52,
+      "neutral": 0.02,
+      "negative": 0.46
+    },
+    "emotional_volatility": 0.4353,
+    "darkest_poems": [
+      "築城詞",
+      "塞下曲",
+      "將軍行"
+    ],
+    "brightest_poems": [
+      "車遙遙",
+      "妾薄命",
+      "楚宮行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 148,
+      "solitary": 41,
+      "abstract": 74,
+      "nature_concrete": 294,
+      "emotion": 45,
+      "rational": 36,
+      "action_driven": 52,
+      "wandering": 129,
+      "dark": 137,
+      "bright": 103
+    },
+    "imagery_ratios": {
+      "social": 0.1398,
+      "solitary": 0.0387,
+      "abstract": 0.0699,
+      "nature_concrete": 0.2776,
+      "emotion": 0.0425,
+      "rational": 0.034,
+      "action_driven": 0.0491,
+      "wandering": 0.1218,
+      "dark": 0.1294,
+      "bright": 0.0973
+    },
+    "top_imagery_words": [
+      {
+        "word": "行",
+        "count": 61
+      },
+      {
+        "word": "水",
+        "count": 51
+      },
+      {
+        "word": "日",
+        "count": 47
+      },
+      {
+        "word": "山",
+        "count": 45
+      },
+      {
+        "word": "城",
+        "count": 39
+      },
+      {
+        "word": "空",
+        "count": 38
+      },
+      {
+        "word": "心",
+        "count": 34
+      },
+      {
+        "word": "夜",
+        "count": 34
+      },
+      {
+        "word": "客",
+        "count": 32
+      },
+      {
+        "word": "春",
+        "count": 28
+      },
+      {
+        "word": "去",
+        "count": 27
+      },
+      {
+        "word": "苦",
+        "count": 22
+      },
+      {
+        "word": "月",
+        "count": 21
+      },
+      {
+        "word": "生",
+        "count": 21
+      },
+      {
+        "word": "酒",
+        "count": 18
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7831,
+      "N_score": 0.2011,
+      "F_score": 0.5556,
+      "P_score": 0.7127
+    },
+    "dark_bright_ratio": 0.4292
+  },
+  "style": {
+    "total_chars": 8106,
+    "heroic_score": 0.4898,
+    "style_label": "兼融",
+    "allusion_density": 0.2467,
+    "realistic_score": 0.6168,
+    "romantic_score": 0.3832,
+    "raw_counts": {
+      "heroic": 24,
+      "gentle": 25,
+      "allusions": 20,
+      "realistic": 66,
+      "romantic": 41
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6364,
+    "N_vs_S": 0.2922,
+    "F_vs_T": 0.7131,
+    "P_vs_J": 0.7127,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

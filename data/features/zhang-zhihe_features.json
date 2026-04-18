@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-zhihe",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.772,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.1,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.249,
+    "darkest_poems": [
+      "空洞歌",
+      "上巳日忆江南禊事",
+      "渔父·云溪湾里钓鱼翁"
+    ],
+    "brightest_poems": [
+      "渔父",
+      "渔父·钓台渔父褐为裘",
+      "渔父歌"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 3,
+      "abstract": 14,
+      "nature_concrete": 41,
+      "emotion": 1,
+      "rational": 1,
+      "action_driven": 2,
+      "wandering": 14,
+      "dark": 5,
+      "bright": 10
+    },
+    "imagery_ratios": {
+      "social": 0.099,
+      "solitary": 0.0297,
+      "abstract": 0.1386,
+      "nature_concrete": 0.4059,
+      "emotion": 0.0099,
+      "rational": 0.0099,
+      "action_driven": 0.0198,
+      "wandering": 0.1386,
+      "dark": 0.0495,
+      "bright": 0.099
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "流",
+        "count": 5
+      },
+      {
+        "word": "欢",
+        "count": 4
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 4
+      },
+      {
+        "word": "化",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "归",
+        "count": 3
+      },
+      {
+        "word": "歌",
+        "count": 2
+      },
+      {
+        "word": "共",
+        "count": 2
+      },
+      {
+        "word": "游",
+        "count": 2
+      },
+      {
+        "word": "松",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7692,
+      "N_score": 0.2545,
+      "F_score": 0.5,
+      "P_score": 0.875
+    },
+    "dark_bright_ratio": 0.6667
+  },
+  "style": {
+    "total_chars": 514,
+    "heroic_score": 0.0,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.2222,
+    "romantic_score": 0.7778,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 4,
+      "allusions": 0,
+      "realistic": 2,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3846,
+    "N_vs_S": 0.5161,
+    "F_vs_T": 0.499,
+    "P_vs_J": 0.875,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

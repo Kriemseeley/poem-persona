@@ -1,0 +1,148 @@
+{
+  "poet_id": "wang-linggong",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.5954,
+    "sentiment_distribution": {
+      "positive": 0.5,
+      "neutral": 0.1,
+      "negative": 0.4
+    },
+    "emotional_volatility": 0.38,
+    "darkest_poems": [
+      "暑旱苦热",
+      "送春",
+      "暑热思风"
+    ],
+    "brightest_poems": [
+      "读老杜诗集",
+      "春游",
+      "梦蝗"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 23,
+      "solitary": 9,
+      "abstract": 31,
+      "nature_concrete": 46,
+      "emotion": 19,
+      "rational": 14,
+      "action_driven": 6,
+      "wandering": 26,
+      "dark": 28,
+      "bright": 18
+    },
+    "imagery_ratios": {
+      "social": 0.1045,
+      "solitary": 0.0409,
+      "abstract": 0.1409,
+      "nature_concrete": 0.2091,
+      "emotion": 0.0864,
+      "rational": 0.0636,
+      "action_driven": 0.0273,
+      "wandering": 0.1182,
+      "dark": 0.1273,
+      "bright": 0.0818
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 14
+      },
+      {
+        "word": "无",
+        "count": 10
+      },
+      {
+        "word": "来",
+        "count": 10
+      },
+      {
+        "word": "日",
+        "count": 9
+      },
+      {
+        "word": "风",
+        "count": 7
+      },
+      {
+        "word": "海",
+        "count": 5
+      },
+      {
+        "word": "去",
+        "count": 5
+      },
+      {
+        "word": "饮",
+        "count": 4
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "虚",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "泪",
+        "count": 4
+      },
+      {
+        "word": "春",
+        "count": 4
+      },
+      {
+        "word": "生",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7188,
+      "N_score": 0.4026,
+      "F_score": 0.5758,
+      "P_score": 0.8125
+    },
+    "dark_bright_ratio": 0.3913
+  },
+  "style": {
+    "total_chars": 1455,
+    "heroic_score": 0.3333,
+    "style_label": "婉约",
+    "allusion_density": 0.3436,
+    "realistic_score": 0.7188,
+    "romantic_score": 0.2812,
+    "raw_counts": {
+      "heroic": 7,
+      "gentle": 14,
+      "allusions": 5,
+      "realistic": 23,
+      "romantic": 9
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5261,
+    "N_vs_S": 0.3419,
+    "F_vs_T": 0.6679,
+    "P_vs_J": 0.8125,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

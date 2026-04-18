@@ -1,0 +1,148 @@
+{
+  "poet_id": "wangshen",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.742,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.1,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3372,
+    "darkest_poems": [
+      "在京思故园见乡人问",
+      "咏怀",
+      "醉后"
+    ],
+    "brightest_poems": [
+      "野望",
+      "赠程处士",
+      "醉乡记"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 24,
+      "solitary": 9,
+      "abstract": 26,
+      "nature_concrete": 24,
+      "emotion": 12,
+      "rational": 8,
+      "action_driven": 11,
+      "wandering": 28,
+      "dark": 10,
+      "bright": 16
+    },
+    "imagery_ratios": {
+      "social": 0.1429,
+      "solitary": 0.0536,
+      "abstract": 0.1548,
+      "nature_concrete": 0.1429,
+      "emotion": 0.0714,
+      "rational": 0.0476,
+      "action_driven": 0.0655,
+      "wandering": 0.1667,
+      "dark": 0.0595,
+      "bright": 0.0952
+    },
+    "top_imagery_words": [
+      {
+        "word": "游",
+        "count": 8
+      },
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "生",
+        "count": 7
+      },
+      {
+        "word": "行",
+        "count": 5
+      },
+      {
+        "word": "酒",
+        "count": 4
+      },
+      {
+        "word": "饮",
+        "count": 4
+      },
+      {
+        "word": "道",
+        "count": 4
+      },
+      {
+        "word": "志",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "日",
+        "count": 4
+      },
+      {
+        "word": "去",
+        "count": 4
+      },
+      {
+        "word": "往",
+        "count": 4
+      },
+      {
+        "word": "落",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "树",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7273,
+      "N_score": 0.52,
+      "F_score": 0.6,
+      "P_score": 0.7179
+    },
+    "dark_bright_ratio": 0.6154
+  },
+  "style": {
+    "total_chars": 993,
+    "heroic_score": 0.0833,
+    "style_label": "婉约",
+    "allusion_density": 1.4099,
+    "realistic_score": 0.6923,
+    "romantic_score": 0.3077,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 11,
+      "allusions": 14,
+      "realistic": 9,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4053,
+    "N_vs_S": 0.4138,
+    "F_vs_T": 0.6372,
+    "P_vs_J": 0.7179,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "晁說之",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6137,
+    "sentiment_distribution": {
+      "positive": 0.59,
+      "neutral": 0.09,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.3975,
+    "darkest_poems": [
+      "始到無極作",
+      "奉高道中作",
+      "還資道斯立詩卷  其一"
+    ],
+    "brightest_poems": [
+      "題卲武軍泰寧縣葉恪循道清風樓",
+      "趙君年十六作雨詩極奇驗可畏說之輒次韻和之",
+      "和胡少汲遊山"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 120,
+      "solitary": 76,
+      "abstract": 129,
+      "nature_concrete": 291,
+      "emotion": 122,
+      "rational": 55,
+      "action_driven": 44,
+      "wandering": 89,
+      "dark": 88,
+      "bright": 139
+    },
+    "imagery_ratios": {
+      "social": 0.1041,
+      "solitary": 0.0659,
+      "abstract": 0.1119,
+      "nature_concrete": 0.2524,
+      "emotion": 0.1058,
+      "rational": 0.0477,
+      "action_driven": 0.0382,
+      "wandering": 0.0772,
+      "dark": 0.0763,
+      "bright": 0.1206
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 56
+      },
+      {
+        "word": "客",
+        "count": 48
+      },
+      {
+        "word": "日",
+        "count": 46
+      },
+      {
+        "word": "空",
+        "count": 32
+      },
+      {
+        "word": "生",
+        "count": 32
+      },
+      {
+        "word": "心",
+        "count": 30
+      },
+      {
+        "word": "雨",
+        "count": 27
+      },
+      {
+        "word": "笑",
+        "count": 26
+      },
+      {
+        "word": "志",
+        "count": 26
+      },
+      {
+        "word": "清",
+        "count": 24
+      },
+      {
+        "word": "明",
+        "count": 21
+      },
+      {
+        "word": "月",
+        "count": 20
+      },
+      {
+        "word": "苦",
+        "count": 20
+      },
+      {
+        "word": "水",
+        "count": 18
+      },
+      {
+        "word": "道",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6122,
+      "N_score": 0.3071,
+      "F_score": 0.6893,
+      "P_score": 0.6692
+    },
+    "dark_bright_ratio": 0.6123
+  },
+  "style": {
+    "total_chars": 9731,
+    "heroic_score": 0.1942,
+    "style_label": "婉约",
+    "allusion_density": 0.2877,
+    "realistic_score": 0.4458,
+    "romantic_score": 0.5542,
+    "raw_counts": {
+      "heroic": 20,
+      "gentle": 83,
+      "allusions": 28,
+      "realistic": 37,
+      "romantic": 46
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4032,
+    "N_vs_S": 0.4306,
+    "F_vs_T": 0.7422,
+    "P_vs_J": 0.6692,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

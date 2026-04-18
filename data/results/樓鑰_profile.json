@@ -1,0 +1,36 @@
+{
+  "poet_id": "樓鑰",
+  "name": "樓鑰",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 41,
+      "N_S": 47,
+      "F_T": 83,
+      "P_J": 81
+    },
+    "confidence": "medium",
+    "explanation": "楼钥生平仕途起伏，因忤权贵而遭贬谪，体现了ENFP的理想主义与对价值观的坚持（F倾向）。NLP数据显示其F（0.662）与P（0.653）倾向明显，符合ENFP情感丰富、适应性强的特质。E/I（0.455）与N/S（0.483）接近中位，结合其官员与学者身份，既有对外政务（偏E），也有内省著述（偏I）；意象兼具具体与抽象（偏S/N均衡），但整体以情感驱动和灵活应对（高F、P）为主导，故判定为ENFP。"
+  },
+  "persona": {
+    "title": "官场理想家、情感输出机",
+    "description": "人生信条：为官要正直，做人要真情，但计划赶不上变化。",
+    "signature_poem": "（请补充一句楼钥的代表诗句，例如其表达情感或志向的诗句）",
+    "modern_translation": "（请补充对应诗句的网感翻译）"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4551,
+    "N_vs_S": 0.4827,
+    "F_vs_T": 0.6623,
+    "P_vs_J": 0.6532,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

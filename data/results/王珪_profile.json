@@ -1,0 +1,36 @@
+{
+  "poet_id": "王珪",
+  "name": "王珪",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 46,
+      "N_S": 53,
+      "F_T": 71,
+      "P_J": 73
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为ENFP。生平显示他是三朝元老、高级官员（J倾向），但其诗词的NLP特征（F=0.707，P=0.731）强烈指向情感丰富与随性感知。这种反差揭示了他的“隐性人格”：在严谨的朝堂身份（ISTJ面具）下，文字中流露的是对时光易逝的敏锐感触（N）、充沛的情感表达（F）以及对自由闲适的向往（P）。E/I指标接近中位（0.456），符合其作为官员必要的社交性，但内心可能更偏内省。"
+  },
+  "persona": {
+    "title": "朝堂气氛组、情感输出机",
+    "description": "人生信条：上班是上班，生活是生活，主打一个情绪自由",
+    "signature_poem": "待得归鞍到时，只怕春深",
+    "modern_translation": "等我忙完这阵，黄花菜都凉了"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4557,
+    "N_vs_S": 0.5313,
+    "F_vs_T": 0.7073,
+    "P_vs_J": 0.7308,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "luyou",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8445,
+    "sentiment_distribution": {
+      "positive": 0.83,
+      "neutral": 0.03,
+      "negative": 0.14
+    },
+    "emotional_volatility": 0.2856,
+    "darkest_poems": [
+      "乙卯重五诗",
+      "关山月",
+      "长相思·云千重"
+    ],
+    "brightest_poems": [
+      "双头莲·呈范至能待制",
+      "五月十一日夜且半梦从大驾亲征尽复汉唐故地",
+      "哀郢二首"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 136,
+      "solitary": 105,
+      "abstract": 161,
+      "nature_concrete": 385,
+      "emotion": 103,
+      "rational": 77,
+      "action_driven": 115,
+      "wandering": 153,
+      "dark": 185,
+      "bright": 147
+    },
+    "imagery_ratios": {
+      "social": 0.0868,
+      "solitary": 0.067,
+      "abstract": 0.1027,
+      "nature_concrete": 0.2457,
+      "emotion": 0.0657,
+      "rational": 0.0491,
+      "action_driven": 0.0734,
+      "wandering": 0.0976,
+      "dark": 0.1181,
+      "bright": 0.0938
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 52
+      },
+      {
+        "word": "空",
+        "count": 50
+      },
+      {
+        "word": "无",
+        "count": 45
+      },
+      {
+        "word": "风",
+        "count": 44
+      },
+      {
+        "word": "心",
+        "count": 30
+      },
+      {
+        "word": "花",
+        "count": 28
+      },
+      {
+        "word": "来",
+        "count": 27
+      },
+      {
+        "word": "雨",
+        "count": 25
+      },
+      {
+        "word": "月",
+        "count": 25
+      },
+      {
+        "word": "夜",
+        "count": 25
+      },
+      {
+        "word": "生",
+        "count": 25
+      },
+      {
+        "word": "酒",
+        "count": 24
+      },
+      {
+        "word": "笑",
+        "count": 24
+      },
+      {
+        "word": "日",
+        "count": 24
+      },
+      {
+        "word": "春",
+        "count": 23
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5643,
+      "N_score": 0.2949,
+      "F_score": 0.5722,
+      "P_score": 0.5709
+    },
+    "dark_bright_ratio": 0.4428
+  },
+  "style": {
+    "total_chars": 7662,
+    "heroic_score": 0.4348,
+    "style_label": "兼融",
+    "allusion_density": 0.6787,
+    "realistic_score": 0.5167,
+    "romantic_score": 0.4833,
+    "raw_counts": {
+      "heroic": 90,
+      "gentle": 117,
+      "allusions": 52,
+      "realistic": 62,
+      "romantic": 58
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4996,
+    "N_vs_S": 0.3891,
+    "F_vs_T": 0.5717,
+    "P_vs_J": 0.5709,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

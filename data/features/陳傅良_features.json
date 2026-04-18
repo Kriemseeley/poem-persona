@@ -1,0 +1,148 @@
+{
+  "poet_id": "陳傅良",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6089,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.05,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.4184,
+    "darkest_poems": [
+      "再用喜雪除夕二韵寄宗簡  其一",
+      "送楊似之提舉湖南",
+      "赴桂陽道中喜晴書事"
+    ],
+    "brightest_poems": [
+      "送謝倅景英赴闕",
+      "寄陳同甫生日",
+      "張漕行部過湘岸有作因次其韵"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 125,
+      "solitary": 57,
+      "abstract": 111,
+      "nature_concrete": 234,
+      "emotion": 64,
+      "rational": 91,
+      "action_driven": 50,
+      "wandering": 88,
+      "dark": 109,
+      "bright": 130
+    },
+    "imagery_ratios": {
+      "social": 0.118,
+      "solitary": 0.0538,
+      "abstract": 0.1048,
+      "nature_concrete": 0.221,
+      "emotion": 0.0604,
+      "rational": 0.0859,
+      "action_driven": 0.0472,
+      "wandering": 0.0831,
+      "dark": 0.1029,
+      "bright": 0.1228
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 46
+      },
+      {
+        "word": "日",
+        "count": 37
+      },
+      {
+        "word": "山",
+        "count": 36
+      },
+      {
+        "word": "空",
+        "count": 34
+      },
+      {
+        "word": "事",
+        "count": 33
+      },
+      {
+        "word": "笑",
+        "count": 28
+      },
+      {
+        "word": "心",
+        "count": 26
+      },
+      {
+        "word": "道",
+        "count": 24
+      },
+      {
+        "word": "水",
+        "count": 24
+      },
+      {
+        "word": "月",
+        "count": 23
+      },
+      {
+        "word": "名",
+        "count": 23
+      },
+      {
+        "word": "生",
+        "count": 23
+      },
+      {
+        "word": "夜",
+        "count": 22
+      },
+      {
+        "word": "苦",
+        "count": 20
+      },
+      {
+        "word": "酒",
+        "count": 19
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6868,
+      "N_score": 0.3217,
+      "F_score": 0.4129,
+      "P_score": 0.6377
+    },
+    "dark_bright_ratio": 0.5439
+  },
+  "style": {
+    "total_chars": 10501,
+    "heroic_score": 0.3824,
+    "style_label": "婉约",
+    "allusion_density": 0.4,
+    "realistic_score": 0.6136,
+    "romantic_score": 0.3864,
+    "raw_counts": {
+      "heroic": 26,
+      "gentle": 42,
+      "allusions": 42,
+      "realistic": 54,
+      "romantic": 34
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5346,
+    "N_vs_S": 0.354,
+    "F_vs_T": 0.6249,
+    "P_vs_J": 0.6377,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

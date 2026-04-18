@@ -1,0 +1,148 @@
+{
+  "poet_id": "彭汝礪",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6185,
+    "sentiment_distribution": {
+      "positive": 0.57,
+      "neutral": 0.08,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.3893,
+    "darkest_poems": [
+      "寄佛印禪師",
+      "送君宜之臨城簿二首  其一",
+      "次正夫相寄佳句"
+    ],
+    "brightest_poems": [
+      "正夫臥疾予往訪之正夫置酒因作是詩",
+      "寄君時四章章四句",
+      "送張子固"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 101,
+      "solitary": 55,
+      "abstract": 116,
+      "nature_concrete": 247,
+      "emotion": 60,
+      "rational": 65,
+      "action_driven": 61,
+      "wandering": 92,
+      "dark": 100,
+      "bright": 109
+    },
+    "imagery_ratios": {
+      "social": 0.1004,
+      "solitary": 0.0547,
+      "abstract": 0.1153,
+      "nature_concrete": 0.2455,
+      "emotion": 0.0596,
+      "rational": 0.0646,
+      "action_driven": 0.0606,
+      "wandering": 0.0915,
+      "dark": 0.0994,
+      "bright": 0.1083
+    },
+    "top_imagery_words": [
+      {
+        "word": "日",
+        "count": 39
+      },
+      {
+        "word": "心",
+        "count": 34
+      },
+      {
+        "word": "花",
+        "count": 30
+      },
+      {
+        "word": "生",
+        "count": 30
+      },
+      {
+        "word": "山",
+        "count": 26
+      },
+      {
+        "word": "行",
+        "count": 26
+      },
+      {
+        "word": "游",
+        "count": 24
+      },
+      {
+        "word": "事",
+        "count": 23
+      },
+      {
+        "word": "夜",
+        "count": 23
+      },
+      {
+        "word": "功",
+        "count": 20
+      },
+      {
+        "word": "月",
+        "count": 19
+      },
+      {
+        "word": "酒",
+        "count": 18
+      },
+      {
+        "word": "明",
+        "count": 17
+      },
+      {
+        "word": "清",
+        "count": 16
+      },
+      {
+        "word": "空",
+        "count": 16
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6474,
+      "N_score": 0.3196,
+      "F_score": 0.48,
+      "P_score": 0.6013
+    },
+    "dark_bright_ratio": 0.5215
+  },
+  "style": {
+    "total_chars": 8823,
+    "heroic_score": 0.3243,
+    "style_label": "婉约",
+    "allusion_density": 0.374,
+    "realistic_score": 0.5893,
+    "romantic_score": 0.4107,
+    "raw_counts": {
+      "heroic": 24,
+      "gentle": 50,
+      "allusions": 33,
+      "realistic": 66,
+      "romantic": 46
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4859,
+    "N_vs_S": 0.3651,
+    "F_vs_T": 0.6293,
+    "P_vs_J": 0.6013,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

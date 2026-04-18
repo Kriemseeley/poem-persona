@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhong-yi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8727,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.251,
+    "darkest_poems": [
+      "诉衷情·宝月山作",
+      "醉花阴",
+      "柳梢青·吴中"
+    ],
+    "brightest_poems": [
+      "金明池·天阔云高",
+      "诉衷情·寒食",
+      "诉衷情·建康"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 11,
+      "solitary": 9,
+      "abstract": 7,
+      "nature_concrete": 51,
+      "emotion": 10,
+      "rational": 1,
+      "action_driven": 4,
+      "wandering": 14,
+      "dark": 11,
+      "bright": 18
+    },
+    "imagery_ratios": {
+      "social": 0.0809,
+      "solitary": 0.0662,
+      "abstract": 0.0515,
+      "nature_concrete": 0.375,
+      "emotion": 0.0735,
+      "rational": 0.0074,
+      "action_driven": 0.0294,
+      "wandering": 0.1029,
+      "dark": 0.0809,
+      "bright": 0.1324
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 9
+      },
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "清",
+        "count": 5
+      },
+      {
+        "word": "月",
+        "count": 5
+      },
+      {
+        "word": "残",
+        "count": 5
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "春",
+        "count": 4
+      },
+      {
+        "word": "香",
+        "count": 4
+      },
+      {
+        "word": "酒",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "怨",
+        "count": 3
+      },
+      {
+        "word": "天涯",
+        "count": 3
+      },
+      {
+        "word": "寒",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.55,
+      "N_score": 0.1207,
+      "F_score": 0.9091,
+      "P_score": 0.7778
+    },
+    "dark_bright_ratio": 0.6207
+  },
+  "style": {
+    "total_chars": 664,
+    "heroic_score": 0.1515,
+    "style_label": "婉约",
+    "allusion_density": 0.1506,
+    "realistic_score": 0.6,
+    "romantic_score": 0.4,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 28,
+      "allusions": 1,
+      "realistic": 6,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3508,
+    "N_vs_S": 0.2604,
+    "F_vs_T": 0.7056,
+    "P_vs_J": 0.7778,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

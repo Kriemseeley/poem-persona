@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-yanghao",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8852,
+    "sentiment_distribution": {
+      "positive": 0.88,
+      "neutral": 0.03,
+      "negative": 0.09
+    },
+    "emotional_volatility": 0.2696,
+    "darkest_poems": [
+      "中吕·朝天曲·挂冠",
+      "朱履曲·弄世界机关识破",
+      "朱履曲·警世"
+    ],
+    "brightest_poems": [
+      "维日之良",
+      "毛良卿送牡丹",
+      "夜雨寄吕叔泰"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 367,
+      "solitary": 184,
+      "abstract": 396,
+      "nature_concrete": 969,
+      "emotion": 207,
+      "rational": 202,
+      "action_driven": 184,
+      "wandering": 336,
+      "dark": 251,
+      "bright": 394
+    },
+    "imagery_ratios": {
+      "social": 0.1052,
+      "solitary": 0.0527,
+      "abstract": 0.1135,
+      "nature_concrete": 0.2777,
+      "emotion": 0.0593,
+      "rational": 0.0579,
+      "action_driven": 0.0527,
+      "wandering": 0.0963,
+      "dark": 0.0719,
+      "bright": 0.1129
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 164
+      },
+      {
+        "word": "无",
+        "count": 130
+      },
+      {
+        "word": "云",
+        "count": 130
+      },
+      {
+        "word": "心",
+        "count": 110
+      },
+      {
+        "word": "风",
+        "count": 99
+      },
+      {
+        "word": "来",
+        "count": 88
+      },
+      {
+        "word": "花",
+        "count": 79
+      },
+      {
+        "word": "功",
+        "count": 72
+      },
+      {
+        "word": "日",
+        "count": 69
+      },
+      {
+        "word": "水",
+        "count": 65
+      },
+      {
+        "word": "笑",
+        "count": 54
+      },
+      {
+        "word": "月",
+        "count": 53
+      },
+      {
+        "word": "名",
+        "count": 50
+      },
+      {
+        "word": "游",
+        "count": 48
+      },
+      {
+        "word": "都",
+        "count": 46
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6661,
+      "N_score": 0.2901,
+      "F_score": 0.5061,
+      "P_score": 0.6462
+    },
+    "dark_bright_ratio": 0.6109
+  },
+  "style": {
+    "total_chars": 18321,
+    "heroic_score": 0.4379,
+    "style_label": "兼融",
+    "allusion_density": 0.5567,
+    "realistic_score": 0.4201,
+    "romantic_score": 0.5799,
+    "raw_counts": {
+      "heroic": 148,
+      "gentle": 190,
+      "allusions": 102,
+      "realistic": 134,
+      "romantic": 185
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.552,
+    "N_vs_S": 0.435,
+    "F_vs_T": 0.5227,
+    "P_vs_J": 0.6462,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

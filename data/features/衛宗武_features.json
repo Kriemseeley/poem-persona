@@ -1,0 +1,148 @@
+{
+  "poet_id": "衛宗武",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6562,
+    "sentiment_distribution": {
+      "positive": 0.63,
+      "neutral": 0.08,
+      "negative": 0.29
+    },
+    "emotional_volatility": 0.4033,
+    "darkest_poems": [
+      "春懷  其三",
+      "將到霅隴",
+      "初夏登北山  其一"
+    ],
+    "brightest_poems": [
+      "和趙蓮奧琴",
+      "和趙蓮奧劍",
+      "劉錦山自衡州歸復書仍貽之詩"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 127,
+      "solitary": 134,
+      "abstract": 172,
+      "nature_concrete": 330,
+      "emotion": 68,
+      "rational": 71,
+      "action_driven": 100,
+      "wandering": 125,
+      "dark": 131,
+      "bright": 249
+    },
+    "imagery_ratios": {
+      "social": 0.0843,
+      "solitary": 0.0889,
+      "abstract": 0.1141,
+      "nature_concrete": 0.219,
+      "emotion": 0.0451,
+      "rational": 0.0471,
+      "action_driven": 0.0664,
+      "wandering": 0.0829,
+      "dark": 0.0869,
+      "bright": 0.1652
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 53
+      },
+      {
+        "word": "清",
+        "count": 43
+      },
+      {
+        "word": "春",
+        "count": 42
+      },
+      {
+        "word": "生",
+        "count": 38
+      },
+      {
+        "word": "日",
+        "count": 36
+      },
+      {
+        "word": "行",
+        "count": 36
+      },
+      {
+        "word": "心",
+        "count": 34
+      },
+      {
+        "word": "成",
+        "count": 32
+      },
+      {
+        "word": "空",
+        "count": 30
+      },
+      {
+        "word": "流",
+        "count": 29
+      },
+      {
+        "word": "水",
+        "count": 28
+      },
+      {
+        "word": "明",
+        "count": 28
+      },
+      {
+        "word": "花",
+        "count": 26
+      },
+      {
+        "word": "事",
+        "count": 26
+      },
+      {
+        "word": "月",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4866,
+      "N_score": 0.3426,
+      "F_score": 0.4892,
+      "P_score": 0.5556
+    },
+    "dark_bright_ratio": 0.6553
+  },
+  "style": {
+    "total_chars": 14988,
+    "heroic_score": 0.3429,
+    "style_label": "婉约",
+    "allusion_density": 0.367,
+    "realistic_score": 0.3889,
+    "romantic_score": 0.6111,
+    "raw_counts": {
+      "heroic": 36,
+      "gentle": 69,
+      "allusions": 55,
+      "realistic": 63,
+      "romantic": 99
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4147,
+    "N_vs_S": 0.4768,
+    "F_vs_T": 0.6479,
+    "P_vs_J": 0.5556,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

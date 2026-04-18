@@ -1,0 +1,148 @@
+{
+  "poet_id": "李流謙",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6679,
+    "sentiment_distribution": {
+      "positive": 0.67,
+      "neutral": 0.01,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.424,
+    "darkest_poems": [
+      "一春無日不飲遂作肺嗽效樂天體",
+      "峽中賦百韻",
+      "失題"
+    ],
+    "brightest_poems": [
+      "遊水陸院",
+      "中秋月色甚佳病不及觀",
+      "勾龍元應以詩送王子友從譙綿竹之招語多見及次韻奉酬"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 220,
+      "solitary": 117,
+      "abstract": 226,
+      "nature_concrete": 342,
+      "emotion": 122,
+      "rational": 123,
+      "action_driven": 96,
+      "wandering": 184,
+      "dark": 208,
+      "bright": 251
+    },
+    "imagery_ratios": {
+      "social": 0.1165,
+      "solitary": 0.0619,
+      "abstract": 0.1196,
+      "nature_concrete": 0.181,
+      "emotion": 0.0646,
+      "rational": 0.0651,
+      "action_driven": 0.0508,
+      "wandering": 0.0974,
+      "dark": 0.1101,
+      "bright": 0.1329
+    },
+    "top_imagery_words": [
+      {
+        "word": "生",
+        "count": 72
+      },
+      {
+        "word": "客",
+        "count": 64
+      },
+      {
+        "word": "心",
+        "count": 64
+      },
+      {
+        "word": "笑",
+        "count": 60
+      },
+      {
+        "word": "空",
+        "count": 58
+      },
+      {
+        "word": "日",
+        "count": 58
+      },
+      {
+        "word": "山",
+        "count": 50
+      },
+      {
+        "word": "行",
+        "count": 43
+      },
+      {
+        "word": "事",
+        "count": 40
+      },
+      {
+        "word": "月",
+        "count": 36
+      },
+      {
+        "word": "清",
+        "count": 30
+      },
+      {
+        "word": "酒",
+        "count": 27
+      },
+      {
+        "word": "流",
+        "count": 25
+      },
+      {
+        "word": "游",
+        "count": 24
+      },
+      {
+        "word": "水",
+        "count": 24
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6528,
+      "N_score": 0.3979,
+      "F_score": 0.498,
+      "P_score": 0.6571
+    },
+    "dark_bright_ratio": 0.5468
+  },
+  "style": {
+    "total_chars": 18523,
+    "heroic_score": 0.4968,
+    "style_label": "兼融",
+    "allusion_density": 0.3077,
+    "realistic_score": 0.4813,
+    "romantic_score": 0.5187,
+    "raw_counts": {
+      "heroic": 77,
+      "gentle": 78,
+      "allusions": 57,
+      "realistic": 90,
+      "romantic": 97
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5748,
+    "N_vs_S": 0.4583,
+    "F_vs_T": 0.673,
+    "P_vs_J": 0.6571,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

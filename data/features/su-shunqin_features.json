@@ -1,0 +1,148 @@
+{
+  "poet_id": "su-shunqin",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7935,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3348,
+    "darkest_poems": [
+      "题花山寺壁",
+      "初晴游沧浪亭",
+      "沧浪静吟"
+    ],
+    "brightest_poems": [
+      "沧浪亭怀贯之",
+      "沧浪亭记",
+      "过苏州"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 21,
+      "abstract": 20,
+      "nature_concrete": 55,
+      "emotion": 13,
+      "rational": 4,
+      "action_driven": 11,
+      "wandering": 17,
+      "dark": 16,
+      "bright": 28
+    },
+    "imagery_ratios": {
+      "social": 0.0513,
+      "solitary": 0.1077,
+      "abstract": 0.1026,
+      "nature_concrete": 0.2821,
+      "emotion": 0.0667,
+      "rational": 0.0205,
+      "action_driven": 0.0564,
+      "wandering": 0.0872,
+      "dark": 0.0821,
+      "bright": 0.1436
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 9
+      },
+      {
+        "word": "水",
+        "count": 7
+      },
+      {
+        "word": "竹",
+        "count": 6
+      },
+      {
+        "word": "虚",
+        "count": 6
+      },
+      {
+        "word": "日",
+        "count": 6
+      },
+      {
+        "word": "盛",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "明",
+        "count": 5
+      },
+      {
+        "word": "清",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 4
+      },
+      {
+        "word": "雨",
+        "count": 4
+      },
+      {
+        "word": "草",
+        "count": 4
+      },
+      {
+        "word": "胜",
+        "count": 4
+      },
+      {
+        "word": "归",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3226,
+      "N_score": 0.2667,
+      "F_score": 0.7647,
+      "P_score": 0.6071
+    },
+    "dark_bright_ratio": 0.6364
+  },
+  "style": {
+    "total_chars": 968,
+    "heroic_score": 0.2105,
+    "style_label": "婉约",
+    "allusion_density": 0.6198,
+    "realistic_score": 0.4444,
+    "romantic_score": 0.5556,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 15,
+      "allusions": 6,
+      "realistic": 4,
+      "romantic": 5
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2666,
+    "N_vs_S": 0.4112,
+    "F_vs_T": 0.7171,
+    "P_vs_J": 0.6071,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

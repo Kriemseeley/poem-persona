@@ -1,0 +1,148 @@
+{
+  "poet_id": "陸游",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.4956,
+    "sentiment_distribution": {
+      "positive": 0.44,
+      "neutral": 0.1,
+      "negative": 0.46
+    },
+    "emotional_volatility": 0.4092,
+    "darkest_poems": [
+      "别曾學士",
+      "寄酬曾學士學宛陵先生體比得書云所寓廣教僧舍有陸子泉每對之輒奉懷",
+      "周洪道學士許折贈館中海棠以詩督之"
+    ],
+    "brightest_poems": [
+      "病起寄曾原伯兄弟",
+      "病中簡仲彌性唐克明蘇訓直",
+      "无咎兄郡齋燕集有詩末章見及敬次元韵"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 103,
+      "solitary": 74,
+      "abstract": 84,
+      "nature_concrete": 179,
+      "emotion": 78,
+      "rational": 54,
+      "action_driven": 39,
+      "wandering": 61,
+      "dark": 101,
+      "bright": 100
+    },
+    "imagery_ratios": {
+      "social": 0.118,
+      "solitary": 0.0848,
+      "abstract": 0.0962,
+      "nature_concrete": 0.205,
+      "emotion": 0.0893,
+      "rational": 0.0619,
+      "action_driven": 0.0447,
+      "wandering": 0.0699,
+      "dark": 0.1157,
+      "bright": 0.1145
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 34
+      },
+      {
+        "word": "客",
+        "count": 28
+      },
+      {
+        "word": "生",
+        "count": 26
+      },
+      {
+        "word": "日",
+        "count": 25
+      },
+      {
+        "word": "花",
+        "count": 25
+      },
+      {
+        "word": "空",
+        "count": 22
+      },
+      {
+        "word": "雨",
+        "count": 22
+      },
+      {
+        "word": "山",
+        "count": 21
+      },
+      {
+        "word": "笑",
+        "count": 20
+      },
+      {
+        "word": "月",
+        "count": 17
+      },
+      {
+        "word": "苦",
+        "count": 16
+      },
+      {
+        "word": "事",
+        "count": 16
+      },
+      {
+        "word": "酒",
+        "count": 15
+      },
+      {
+        "word": "清",
+        "count": 15
+      },
+      {
+        "word": "道",
+        "count": 13
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5819,
+      "N_score": 0.3194,
+      "F_score": 0.5909,
+      "P_score": 0.61
+    },
+    "dark_bright_ratio": 0.4975
+  },
+  "style": {
+    "total_chars": 6966,
+    "heroic_score": 0.275,
+    "style_label": "婉约",
+    "allusion_density": 0.2297,
+    "realistic_score": 0.7167,
+    "romantic_score": 0.2833,
+    "raw_counts": {
+      "heroic": 22,
+      "gentle": 58,
+      "allusions": 16,
+      "realistic": 43,
+      "romantic": 17
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4284,
+    "N_vs_S": 0.3014,
+    "F_vs_T": 0.7046,
+    "P_vs_J": 0.61,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

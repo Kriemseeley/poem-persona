@@ -1,0 +1,148 @@
+{
+  "poet_id": "wangjianshu",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.834,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.289,
+    "darkest_poems": [
+      "呈张贞居",
+      "春日草堂奎章照磨林彦广惠酒二首 其一",
+      "赋得玉水记方流"
+    ],
+    "brightest_poems": [
+      "七夕观织女诗",
+      "蠡湖行",
+      "发东仓呈伯京"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 30,
+      "solitary": 15,
+      "abstract": 15,
+      "nature_concrete": 86,
+      "emotion": 19,
+      "rational": 5,
+      "action_driven": 6,
+      "wandering": 31,
+      "dark": 16,
+      "bright": 36
+    },
+    "imagery_ratios": {
+      "social": 0.1158,
+      "solitary": 0.0579,
+      "abstract": 0.0579,
+      "nature_concrete": 0.332,
+      "emotion": 0.0734,
+      "rational": 0.0193,
+      "action_driven": 0.0232,
+      "wandering": 0.1197,
+      "dark": 0.0618,
+      "bright": 0.139
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 13
+      },
+      {
+        "word": "客",
+        "count": 10
+      },
+      {
+        "word": "山",
+        "count": 9
+      },
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "春",
+        "count": 8
+      },
+      {
+        "word": "云",
+        "count": 7
+      },
+      {
+        "word": "酒",
+        "count": 6
+      },
+      {
+        "word": "游",
+        "count": 6
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "月",
+        "count": 6
+      },
+      {
+        "word": "来",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 5
+      },
+      {
+        "word": "湖",
+        "count": 5
+      },
+      {
+        "word": "草",
+        "count": 5
+      },
+      {
+        "word": "光",
+        "count": 5
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6667,
+      "N_score": 0.1485,
+      "F_score": 0.7917,
+      "P_score": 0.8378
+    },
+    "dark_bright_ratio": 0.6923
+  },
+  "style": {
+    "total_chars": 1170,
+    "heroic_score": 0.1154,
+    "style_label": "婉约",
+    "allusion_density": 0.3419,
+    "realistic_score": 0.2273,
+    "romantic_score": 0.7727,
+    "raw_counts": {
+      "heroic": 3,
+      "gentle": 23,
+      "allusions": 4,
+      "realistic": 5,
+      "romantic": 17
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3911,
+    "N_vs_S": 0.4606,
+    "F_vs_T": 0.6848,
+    "P_vs_J": 0.8378,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

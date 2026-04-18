@@ -1,0 +1,148 @@
+{
+  "poet_id": "wengjiang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8129,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.269,
+    "darkest_poems": [
+      "菩萨蛮·小山重叠金明灭",
+      "苏武庙",
+      "望江南·梳洗罢"
+    ],
+    "brightest_poems": [
+      "更漏子·玉炉香",
+      "商山早行",
+      "新添声杨柳枝词二首"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 2,
+      "abstract": 9,
+      "nature_concrete": 38,
+      "emotion": 18,
+      "rational": 1,
+      "action_driven": 4,
+      "wandering": 9,
+      "dark": 17,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0738,
+      "solitary": 0.0164,
+      "abstract": 0.0738,
+      "nature_concrete": 0.3115,
+      "emotion": 0.1475,
+      "rational": 0.0082,
+      "action_driven": 0.0328,
+      "wandering": 0.0738,
+      "dark": 0.1393,
+      "bright": 0.123
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "云",
+        "count": 5
+      },
+      {
+        "word": "月",
+        "count": 5
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "明",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "雁",
+        "count": 4
+      },
+      {
+        "word": "恨",
+        "count": 4
+      },
+      {
+        "word": "魂",
+        "count": 3
+      },
+      {
+        "word": "梦",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "思",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      },
+      {
+        "word": "香",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8182,
+      "N_score": 0.1915,
+      "F_score": 0.9474,
+      "P_score": 0.6923
+    },
+    "dark_bright_ratio": 0.4688
+  },
+  "style": {
+    "total_chars": 527,
+    "heroic_score": 0.1304,
+    "style_label": "婉约",
+    "allusion_density": 0.5693,
+    "realistic_score": 0.3333,
+    "romantic_score": 0.6667,
+    "raw_counts": {
+      "heroic": 3,
+      "gentle": 20,
+      "allusions": 3,
+      "realistic": 2,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4743,
+    "N_vs_S": 0.4291,
+    "F_vs_T": 0.7427,
+    "P_vs_J": 0.6923,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

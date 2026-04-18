@@ -1,0 +1,148 @@
+{
+  "poet_id": "liuzonggyuan",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.825,
+    "sentiment_distribution": {
+      "positive": 0.83,
+      "neutral": 0.02,
+      "negative": 0.15
+    },
+    "emotional_volatility": 0.3227,
+    "darkest_poems": [
+      "段太尉逸事状",
+      "愚溪对",
+      "谪龙说"
+    ],
+    "brightest_poems": [
+      "掩役夫张进骸",
+      "巽公院五咏",
+      "界围岩水帘"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 221,
+      "solitary": 243,
+      "abstract": 534,
+      "nature_concrete": 580,
+      "emotion": 162,
+      "rational": 281,
+      "action_driven": 284,
+      "wandering": 299,
+      "dark": 228,
+      "bright": 248
+    },
+    "imagery_ratios": {
+      "social": 0.0718,
+      "solitary": 0.0789,
+      "abstract": 0.1734,
+      "nature_concrete": 0.1883,
+      "emotion": 0.0526,
+      "rational": 0.0912,
+      "action_driven": 0.0922,
+      "wandering": 0.0971,
+      "dark": 0.074,
+      "bright": 0.0805
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 136
+      },
+      {
+        "word": "心",
+        "count": 90
+      },
+      {
+        "word": "道",
+        "count": 79
+      },
+      {
+        "word": "游",
+        "count": 76
+      },
+      {
+        "word": "山",
+        "count": 75
+      },
+      {
+        "word": "日",
+        "count": 73
+      },
+      {
+        "word": "石",
+        "count": 68
+      },
+      {
+        "word": "来",
+        "count": 58
+      },
+      {
+        "word": "生",
+        "count": 57
+      },
+      {
+        "word": "清",
+        "count": 55
+      },
+      {
+        "word": "事",
+        "count": 54
+      },
+      {
+        "word": "行",
+        "count": 53
+      },
+      {
+        "word": "水",
+        "count": 50
+      },
+      {
+        "word": "取",
+        "count": 50
+      },
+      {
+        "word": "死",
+        "count": 45
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4763,
+      "N_score": 0.4794,
+      "F_score": 0.3657,
+      "P_score": 0.5129
+    },
+    "dark_bright_ratio": 0.521
+  },
+  "style": {
+    "total_chars": 25373,
+    "heroic_score": 0.481,
+    "style_label": "兼融",
+    "allusion_density": 0.5912,
+    "realistic_score": 0.6681,
+    "romantic_score": 0.3319,
+    "raw_counts": {
+      "heroic": 101,
+      "gentle": 109,
+      "allusions": 150,
+      "realistic": 157,
+      "romantic": 78
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4787,
+    "N_vs_S": 0.4056,
+    "F_vs_T": 0.5055,
+    "P_vs_J": 0.5129,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

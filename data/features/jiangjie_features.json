@@ -1,0 +1,148 @@
+{
+  "poet_id": "jiangjie",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8619,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2805,
+    "darkest_poems": [
+      "一剪梅·舟过吴江",
+      "梅花引·荆溪阻雪",
+      "贺新郎·兵后寓吴"
+    ],
+    "brightest_poems": [
+      "声声慢·秋声",
+      "女冠子·元夕",
+      "燕归梁·风莲"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 24,
+      "solitary": 15,
+      "abstract": 19,
+      "nature_concrete": 55,
+      "emotion": 18,
+      "rational": 2,
+      "action_driven": 3,
+      "wandering": 27,
+      "dark": 20,
+      "bright": 26
+    },
+    "imagery_ratios": {
+      "social": 0.1148,
+      "solitary": 0.0718,
+      "abstract": 0.0909,
+      "nature_concrete": 0.2632,
+      "emotion": 0.0861,
+      "rational": 0.0096,
+      "action_driven": 0.0144,
+      "wandering": 0.1292,
+      "dark": 0.0957,
+      "bright": 0.1244
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "风",
+        "count": 11
+      },
+      {
+        "word": "客",
+        "count": 10
+      },
+      {
+        "word": "春",
+        "count": 8
+      },
+      {
+        "word": "雨",
+        "count": 7
+      },
+      {
+        "word": "花",
+        "count": 7
+      },
+      {
+        "word": "游",
+        "count": 6
+      },
+      {
+        "word": "梦",
+        "count": 6
+      },
+      {
+        "word": "云",
+        "count": 6
+      },
+      {
+        "word": "愁",
+        "count": 5
+      },
+      {
+        "word": "飘",
+        "count": 5
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "冷",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 4
+      },
+      {
+        "word": "归",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6154,
+      "N_score": 0.2568,
+      "F_score": 0.9,
+      "P_score": 0.9
+    },
+    "dark_bright_ratio": 0.5652
+  },
+  "style": {
+    "total_chars": 944,
+    "heroic_score": 0.1111,
+    "style_label": "婉约",
+    "allusion_density": 0.5297,
+    "realistic_score": 0.1667,
+    "romantic_score": 0.8333,
+    "raw_counts": {
+      "heroic": 3,
+      "gentle": 24,
+      "allusions": 5,
+      "realistic": 3,
+      "romantic": 15
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3632,
+    "N_vs_S": 0.5451,
+    "F_vs_T": 0.7305,
+    "P_vs_J": 0.9,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

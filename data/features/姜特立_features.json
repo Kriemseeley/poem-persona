@@ -1,0 +1,148 @@
+{
+  "poet_id": "姜特立",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6153,
+    "sentiment_distribution": {
+      "positive": 0.57,
+      "neutral": 0.08,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.3893,
+    "darkest_poems": [
+      "松石歌壽皇太子殿下",
+      "續麗人行",
+      "寄華亭黄用之"
+    ],
+    "brightest_poems": [
+      "使北二首  其一",
+      "送陳寺丞得請補外歸鄉",
+      "送宇文尚書歸蜀之官遂寧"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 64,
+      "solitary": 51,
+      "abstract": 76,
+      "nature_concrete": 130,
+      "emotion": 42,
+      "rational": 37,
+      "action_driven": 32,
+      "wandering": 36,
+      "dark": 60,
+      "bright": 86
+    },
+    "imagery_ratios": {
+      "social": 0.1042,
+      "solitary": 0.0831,
+      "abstract": 0.1238,
+      "nature_concrete": 0.2117,
+      "emotion": 0.0684,
+      "rational": 0.0603,
+      "action_driven": 0.0521,
+      "wandering": 0.0586,
+      "dark": 0.0977,
+      "bright": 0.1401
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 22
+      },
+      {
+        "word": "日",
+        "count": 22
+      },
+      {
+        "word": "生",
+        "count": 22
+      },
+      {
+        "word": "清",
+        "count": 20
+      },
+      {
+        "word": "心",
+        "count": 18
+      },
+      {
+        "word": "事",
+        "count": 18
+      },
+      {
+        "word": "道",
+        "count": 15
+      },
+      {
+        "word": "花",
+        "count": 15
+      },
+      {
+        "word": "成",
+        "count": 15
+      },
+      {
+        "word": "寒",
+        "count": 12
+      },
+      {
+        "word": "香",
+        "count": 12
+      },
+      {
+        "word": "春",
+        "count": 11
+      },
+      {
+        "word": "同",
+        "count": 10
+      },
+      {
+        "word": "笑",
+        "count": 10
+      },
+      {
+        "word": "空",
+        "count": 10
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5565,
+      "N_score": 0.3689,
+      "F_score": 0.5316,
+      "P_score": 0.5294
+    },
+    "dark_bright_ratio": 0.589
+  },
+  "style": {
+    "total_chars": 5389,
+    "heroic_score": 0.1833,
+    "style_label": "婉约",
+    "allusion_density": 0.3155,
+    "realistic_score": 0.4219,
+    "romantic_score": 0.5781,
+    "raw_counts": {
+      "heroic": 11,
+      "gentle": 49,
+      "allusions": 17,
+      "realistic": 27,
+      "romantic": 37
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3699,
+    "N_vs_S": 0.4735,
+    "F_vs_T": 0.6551,
+    "P_vs_J": 0.5294,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

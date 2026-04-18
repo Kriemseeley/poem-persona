@@ -1,0 +1,148 @@
+{
+  "poet_id": "cao-cao",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9923,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0227,
+    "darkest_poems": [
+      "度关山",
+      "龟虽寿",
+      "蒿里行"
+    ],
+    "brightest_poems": [
+      "步出夏门行·冬十月",
+      "薤露行",
+      "却东西门行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 24,
+      "solitary": 24,
+      "abstract": 43,
+      "nature_concrete": 54,
+      "emotion": 24,
+      "rational": 50,
+      "action_driven": 35,
+      "wandering": 33,
+      "dark": 27,
+      "bright": 28
+    },
+    "imagery_ratios": {
+      "social": 0.0702,
+      "solitary": 0.0702,
+      "abstract": 0.1257,
+      "nature_concrete": 0.1579,
+      "emotion": 0.0702,
+      "rational": 0.1462,
+      "action_driven": 0.1023,
+      "wandering": 0.0965,
+      "dark": 0.0789,
+      "bright": 0.0819
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 24
+      },
+      {
+        "word": "孤",
+        "count": 16
+      },
+      {
+        "word": "志",
+        "count": 16
+      },
+      {
+        "word": "行",
+        "count": 10
+      },
+      {
+        "word": "事",
+        "count": 9
+      },
+      {
+        "word": "兵",
+        "count": 9
+      },
+      {
+        "word": "义",
+        "count": 8
+      },
+      {
+        "word": "明",
+        "count": 8
+      },
+      {
+        "word": "无",
+        "count": 7
+      },
+      {
+        "word": "日",
+        "count": 6
+      },
+      {
+        "word": "断",
+        "count": 6
+      },
+      {
+        "word": "盛",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 5
+      },
+      {
+        "word": "名",
+        "count": 5
+      },
+      {
+        "word": "归",
+        "count": 5
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5,
+      "N_score": 0.4433,
+      "F_score": 0.3243,
+      "P_score": 0.4853
+    },
+    "dark_bright_ratio": 0.5091
+  },
+  "style": {
+    "total_chars": 2427,
+    "heroic_score": 0.6774,
+    "style_label": "豪放",
+    "allusion_density": 0.3708,
+    "realistic_score": 0.8182,
+    "romantic_score": 0.1818,
+    "raw_counts": {
+      "heroic": 21,
+      "gentle": 10,
+      "allusions": 9,
+      "realistic": 18,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5887,
+    "N_vs_S": 0.3125,
+    "F_vs_T": 0.1848,
+    "P_vs_J": 0.4853,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ESTJ"
+    }
+  }
+}

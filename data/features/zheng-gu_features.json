@@ -1,0 +1,148 @@
+{
+  "poet_id": "zheng-gu",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8018,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3659,
+    "darkest_poems": [
+      "莲叶",
+      "菊",
+      "淮上渔者"
+    ],
+    "brightest_poems": [
+      "鹧鸪",
+      "柳",
+      "中年"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 7,
+      "solitary": 10,
+      "abstract": 3,
+      "nature_concrete": 38,
+      "emotion": 8,
+      "rational": 0,
+      "action_driven": 5,
+      "wandering": 6,
+      "dark": 5,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0722,
+      "solitary": 0.1031,
+      "abstract": 0.0309,
+      "nature_concrete": 0.3918,
+      "emotion": 0.0825,
+      "rational": 0.0,
+      "action_driven": 0.0515,
+      "wandering": 0.0619,
+      "dark": 0.0515,
+      "bright": 0.1546
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 10
+      },
+      {
+        "word": "雨",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 6
+      },
+      {
+        "word": "春",
+        "count": 6
+      },
+      {
+        "word": "淡",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "客",
+        "count": 2
+      },
+      {
+        "word": "游",
+        "count": 2
+      },
+      {
+        "word": "唱",
+        "count": 2
+      },
+      {
+        "word": "松",
+        "count": 2
+      },
+      {
+        "word": "水",
+        "count": 2
+      },
+      {
+        "word": "日",
+        "count": 2
+      },
+      {
+        "word": "愁",
+        "count": 2
+      },
+      {
+        "word": "离",
+        "count": 2
+      },
+      {
+        "word": "苦",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4118,
+      "N_score": 0.0732,
+      "F_score": 1.0,
+      "P_score": 0.5455
+    },
+    "dark_bright_ratio": 0.75
+  },
+  "style": {
+    "total_chars": 463,
+    "heroic_score": 0.4667,
+    "style_label": "兼融",
+    "allusion_density": 0.216,
+    "realistic_score": 1.0,
+    "romantic_score": 0.0,
+    "raw_counts": {
+      "heroic": 7,
+      "gentle": 8,
+      "allusions": 1,
+      "realistic": 2,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4393,
+    "N_vs_S": 0.0366,
+    "F_vs_T": 0.8659,
+    "P_vs_J": 0.5455,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

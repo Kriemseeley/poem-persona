@@ -1,0 +1,36 @@
+{
+  "poet_id": "張鎡",
+  "name": "張鎡",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 57,
+      "N_S": 51,
+      "F_T": 70,
+      "P_J": 52
+    },
+    "confidence": "medium",
+    "explanation": "张镃生平显赫，生活侈汰，热衷社交（从杨万里、陆游学诗并多倡和），E倾向明显。NLP指标显示其N/S、P/J均接近中位线，但F值突出（0.696），结合其构筑园林、追求生活美学的生平，整体呈现ENFP特质：外向、热情、追求新鲜体验与情感共鸣（高F），生活方式随性享乐（略偏P），其诗作多描绘园林景致与闲适生活，抽象与具象意象平衡，是典型的“探索者”与“享乐家”人格。"
+  },
+  "persona": {
+    "title": "南宋富贵闲人、社交花蝴蝶",
+    "description": "人生信条：有钱有闲，主打一个体验感拉满",
+    "signature_poem": "满架蔷薇一院香",
+    "modern_translation": "我的生活，主打一个氛围感"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4313,
+    "N_vs_S": 0.4942,
+    "F_vs_T": 0.6959,
+    "P_vs_J": 0.5215,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

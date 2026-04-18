@@ -1,0 +1,148 @@
+{
+  "poet_id": "liuyong",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.9378,
+    "sentiment_distribution": {
+      "positive": 0.93,
+      "neutral": 0.01,
+      "negative": 0.06
+    },
+    "emotional_volatility": 0.2088,
+    "darkest_poems": [
+      "凤栖梧·帘内清歌帘外宴",
+      "红窗迥·小园东",
+      "八六子·如花貌"
+    ],
+    "brightest_poems": [
+      "长寿乐·繁红嫩翠",
+      "西平乐·尽日凭高目",
+      "玉楼春·皇都今夕知何夕"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 298,
+      "solitary": 146,
+      "abstract": 224,
+      "nature_concrete": 489,
+      "emotion": 326,
+      "rational": 74,
+      "action_driven": 96,
+      "wandering": 275,
+      "dark": 280,
+      "bright": 317
+    },
+    "imagery_ratios": {
+      "social": 0.118,
+      "solitary": 0.0578,
+      "abstract": 0.0887,
+      "nature_concrete": 0.1937,
+      "emotion": 0.1291,
+      "rational": 0.0293,
+      "action_driven": 0.038,
+      "wandering": 0.1089,
+      "dark": 0.1109,
+      "bright": 0.1255
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 70
+      },
+      {
+        "word": "风",
+        "count": 69
+      },
+      {
+        "word": "欢",
+        "count": 62
+      },
+      {
+        "word": "游",
+        "count": 62
+      },
+      {
+        "word": "心",
+        "count": 60
+      },
+      {
+        "word": "云",
+        "count": 54
+      },
+      {
+        "word": "空",
+        "count": 50
+      },
+      {
+        "word": "花",
+        "count": 47
+      },
+      {
+        "word": "雨",
+        "count": 40
+      },
+      {
+        "word": "暖",
+        "count": 40
+      },
+      {
+        "word": "光",
+        "count": 39
+      },
+      {
+        "word": "情",
+        "count": 37
+      },
+      {
+        "word": "来",
+        "count": 37
+      },
+      {
+        "word": "愁",
+        "count": 35
+      },
+      {
+        "word": "去",
+        "count": 35
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6712,
+      "N_score": 0.3142,
+      "F_score": 0.815,
+      "P_score": 0.7412
+    },
+    "dark_bright_ratio": 0.531
+  },
+  "style": {
+    "total_chars": 11741,
+    "heroic_score": 0.1726,
+    "style_label": "婉约",
+    "allusion_density": 0.4088,
+    "realistic_score": 0.2463,
+    "romantic_score": 0.7537,
+    "raw_counts": {
+      "heroic": 83,
+      "gentle": 398,
+      "allusions": 48,
+      "realistic": 50,
+      "romantic": 153
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4219,
+    "N_vs_S": 0.534,
+    "F_vs_T": 0.6163,
+    "P_vs_J": 0.7412,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

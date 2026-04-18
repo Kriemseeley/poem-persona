@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhoubangyuan",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8412,
+    "sentiment_distribution": {
+      "positive": 0.83,
+      "neutral": 0.07,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2871,
+    "darkest_poems": [
+      "无闷（冬）",
+      "满庭芳·夏日溧水无想山作",
+      "四园竹·浮云护月"
+    ],
+    "brightest_poems": [
+      "青房并蒂莲（维扬怀古）",
+      "霜叶飞·露迷衰草",
+      "长相思慢·夜色"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 307,
+      "solitary": 209,
+      "abstract": 237,
+      "nature_concrete": 672,
+      "emotion": 283,
+      "rational": 124,
+      "action_driven": 137,
+      "wandering": 267,
+      "dark": 318,
+      "bright": 307
+    },
+    "imagery_ratios": {
+      "social": 0.1073,
+      "solitary": 0.0731,
+      "abstract": 0.0828,
+      "nature_concrete": 0.2349,
+      "emotion": 0.0989,
+      "rational": 0.0433,
+      "action_driven": 0.0479,
+      "wandering": 0.0933,
+      "dark": 0.1111,
+      "bright": 0.1073
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 86
+      },
+      {
+        "word": "无",
+        "count": 82
+      },
+      {
+        "word": "云",
+        "count": 55
+      },
+      {
+        "word": "花",
+        "count": 54
+      },
+      {
+        "word": "客",
+        "count": 52
+      },
+      {
+        "word": "水",
+        "count": 51
+      },
+      {
+        "word": "空",
+        "count": 48
+      },
+      {
+        "word": "泪",
+        "count": 46
+      },
+      {
+        "word": "清",
+        "count": 42
+      },
+      {
+        "word": "日",
+        "count": 42
+      },
+      {
+        "word": "夜",
+        "count": 42
+      },
+      {
+        "word": "都",
+        "count": 41
+      },
+      {
+        "word": "春",
+        "count": 41
+      },
+      {
+        "word": "游",
+        "count": 40
+      },
+      {
+        "word": "雨",
+        "count": 39
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.595,
+      "N_score": 0.2607,
+      "F_score": 0.6953,
+      "P_score": 0.6609
+    },
+    "dark_bright_ratio": 0.4912
+  },
+  "style": {
+    "total_chars": 17611,
+    "heroic_score": 0.1779,
+    "style_label": "婉约",
+    "allusion_density": 0.3464,
+    "realistic_score": 0.4038,
+    "romantic_score": 0.5962,
+    "raw_counts": {
+      "heroic": 82,
+      "gentle": 379,
+      "allusions": 61,
+      "realistic": 107,
+      "romantic": 158
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3864,
+    "N_vs_S": 0.4284,
+    "F_vs_T": 0.6348,
+    "P_vs_J": 0.6609,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

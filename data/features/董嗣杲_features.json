@@ -1,0 +1,148 @@
+{
+  "poet_id": "董嗣杲",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.53,
+    "sentiment_distribution": {
+      "positive": 0.51,
+      "neutral": 0.05,
+      "negative": 0.44
+    },
+    "emotional_volatility": 0.418,
+    "darkest_poems": [
+      "泊黄家渡",
+      "聞鴈有感",
+      "舟上晚望庾樓  其三"
+    ],
+    "brightest_poems": [
+      "過林口市",
+      "遊東林寺",
+      "壬戌閏重九客中寫夢"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 206,
+      "solitary": 118,
+      "abstract": 175,
+      "nature_concrete": 354,
+      "emotion": 155,
+      "rational": 59,
+      "action_driven": 46,
+      "wandering": 165,
+      "dark": 210,
+      "bright": 188
+    },
+    "imagery_ratios": {
+      "social": 0.1229,
+      "solitary": 0.0704,
+      "abstract": 0.1044,
+      "nature_concrete": 0.2112,
+      "emotion": 0.0925,
+      "rational": 0.0352,
+      "action_driven": 0.0274,
+      "wandering": 0.0984,
+      "dark": 0.1253,
+      "bright": 0.1122
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 70
+      },
+      {
+        "word": "心",
+        "count": 68
+      },
+      {
+        "word": "山",
+        "count": 61
+      },
+      {
+        "word": "空",
+        "count": 58
+      },
+      {
+        "word": "苦",
+        "count": 58
+      },
+      {
+        "word": "水",
+        "count": 42
+      },
+      {
+        "word": "月",
+        "count": 42
+      },
+      {
+        "word": "行",
+        "count": 39
+      },
+      {
+        "word": "笑",
+        "count": 38
+      },
+      {
+        "word": "日",
+        "count": 38
+      },
+      {
+        "word": "酒",
+        "count": 36
+      },
+      {
+        "word": "生",
+        "count": 35
+      },
+      {
+        "word": "寒",
+        "count": 29
+      },
+      {
+        "word": "虚",
+        "count": 28
+      },
+      {
+        "word": "清",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6358,
+      "N_score": 0.3308,
+      "F_score": 0.7243,
+      "P_score": 0.782
+    },
+    "dark_bright_ratio": 0.4724
+  },
+  "style": {
+    "total_chars": 12381,
+    "heroic_score": 0.3267,
+    "style_label": "婉约",
+    "allusion_density": 0.2342,
+    "realistic_score": 0.5873,
+    "romantic_score": 0.4127,
+    "raw_counts": {
+      "heroic": 49,
+      "gentle": 101,
+      "allusions": 29,
+      "realistic": 74,
+      "romantic": 52
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4813,
+    "N_vs_S": 0.3718,
+    "F_vs_T": 0.7802,
+    "P_vs_J": 0.782,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

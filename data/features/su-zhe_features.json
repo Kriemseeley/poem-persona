@@ -1,0 +1,148 @@
+{
+  "poet_id": "su-zhe",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8015,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3796,
+    "darkest_poems": [
+      "渔家傲·和门人祝寿",
+      "送王适徐州赴举",
+      "怀渑池寄子瞻兄"
+    ],
+    "brightest_poems": [
+      "上枢密韩太尉书",
+      "黄州快哉亭记",
+      "东坡先生墓志铭"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 96,
+      "solitary": 36,
+      "abstract": 138,
+      "nature_concrete": 236,
+      "emotion": 59,
+      "rational": 176,
+      "action_driven": 122,
+      "wandering": 102,
+      "dark": 42,
+      "bright": 69
+    },
+    "imagery_ratios": {
+      "social": 0.0892,
+      "solitary": 0.0335,
+      "abstract": 0.1283,
+      "nature_concrete": 0.2193,
+      "emotion": 0.0548,
+      "rational": 0.1636,
+      "action_driven": 0.1134,
+      "wandering": 0.0948,
+      "dark": 0.039,
+      "bright": 0.0641
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 39
+      },
+      {
+        "word": "水",
+        "count": 36
+      },
+      {
+        "word": "山",
+        "count": 35
+      },
+      {
+        "word": "事",
+        "count": 34
+      },
+      {
+        "word": "复",
+        "count": 32
+      },
+      {
+        "word": "河",
+        "count": 28
+      },
+      {
+        "word": "论",
+        "count": 24
+      },
+      {
+        "word": "心",
+        "count": 22
+      },
+      {
+        "word": "法",
+        "count": 20
+      },
+      {
+        "word": "游",
+        "count": 18
+      },
+      {
+        "word": "义",
+        "count": 18
+      },
+      {
+        "word": "湖",
+        "count": 18
+      },
+      {
+        "word": "行",
+        "count": 18
+      },
+      {
+        "word": "日",
+        "count": 16
+      },
+      {
+        "word": "来",
+        "count": 16
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7273,
+      "N_score": 0.369,
+      "F_score": 0.2511,
+      "P_score": 0.4554
+    },
+    "dark_bright_ratio": 0.6216
+  },
+  "style": {
+    "total_chars": 9665,
+    "heroic_score": 0.4923,
+    "style_label": "兼融",
+    "allusion_density": 0.9726,
+    "realistic_score": 0.729,
+    "romantic_score": 0.271,
+    "raw_counts": {
+      "heroic": 32,
+      "gentle": 33,
+      "allusions": 94,
+      "realistic": 78,
+      "romantic": 29
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6098,
+    "N_vs_S": 0.32,
+    "F_vs_T": 0.5051,
+    "P_vs_J": 0.4554,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ESFJ"
+    }
+  }
+}

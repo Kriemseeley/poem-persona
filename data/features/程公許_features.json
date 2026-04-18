@@ -1,0 +1,148 @@
+{
+  "poet_id": "程公許",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6205,
+    "sentiment_distribution": {
+      "positive": 0.62,
+      "neutral": 0.05,
+      "negative": 0.33
+    },
+    "emotional_volatility": 0.4119,
+    "darkest_poems": [
+      "述九頌  其七",
+      "擬古二章  其二",
+      "述志"
+    ],
+    "brightest_poems": [
+      "十四日同張伯修羅堅甫大智賞月探韻即事感興殊激懦衷翌日會保福辱詩示教借張大韻同賦",
+      "送安少愚下第東歸",
+      "上憲使張郎中壽借西山集中甲申秋所賦雨荷詩韻"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 164,
+      "solitary": 132,
+      "abstract": 291,
+      "nature_concrete": 339,
+      "emotion": 144,
+      "rational": 101,
+      "action_driven": 87,
+      "wandering": 119,
+      "dark": 129,
+      "bright": 199
+    },
+    "imagery_ratios": {
+      "social": 0.0962,
+      "solitary": 0.0774,
+      "abstract": 0.1707,
+      "nature_concrete": 0.1988,
+      "emotion": 0.0845,
+      "rational": 0.0592,
+      "action_driven": 0.051,
+      "wandering": 0.0698,
+      "dark": 0.0757,
+      "bright": 0.1167
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 110
+      },
+      {
+        "word": "空",
+        "count": 58
+      },
+      {
+        "word": "山",
+        "count": 52
+      },
+      {
+        "word": "日",
+        "count": 45
+      },
+      {
+        "word": "生",
+        "count": 39
+      },
+      {
+        "word": "清",
+        "count": 36
+      },
+      {
+        "word": "志",
+        "count": 36
+      },
+      {
+        "word": "苦",
+        "count": 34
+      },
+      {
+        "word": "水",
+        "count": 32
+      },
+      {
+        "word": "笑",
+        "count": 30
+      },
+      {
+        "word": "行",
+        "count": 30
+      },
+      {
+        "word": "同",
+        "count": 27
+      },
+      {
+        "word": "道",
+        "count": 26
+      },
+      {
+        "word": "石",
+        "count": 26
+      },
+      {
+        "word": "月",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5541,
+      "N_score": 0.4619,
+      "F_score": 0.5878,
+      "P_score": 0.5777
+    },
+    "dark_bright_ratio": 0.6067
+  },
+  "style": {
+    "total_chars": 17528,
+    "heroic_score": 0.3776,
+    "style_label": "婉约",
+    "allusion_density": 0.3822,
+    "realistic_score": 0.4049,
+    "romantic_score": 0.5951,
+    "raw_counts": {
+      "heroic": 54,
+      "gentle": 89,
+      "allusions": 67,
+      "realistic": 66,
+      "romantic": 97
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4658,
+    "N_vs_S": 0.5285,
+    "F_vs_T": 0.7058,
+    "P_vs_J": 0.5777,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

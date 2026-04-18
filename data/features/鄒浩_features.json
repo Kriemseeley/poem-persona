@@ -1,0 +1,148 @@
+{
+  "poet_id": "鄒浩",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6739,
+    "sentiment_distribution": {
+      "positive": 0.67,
+      "neutral": 0.03,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.4015,
+    "darkest_poems": [
+      "送宋子發節推",
+      "鮮于大受蛻軒",
+      "送曾仲敷赴慶州司戶"
+    ],
+    "brightest_poems": [
+      "再酬仲孺",
+      "世美歸侍政府以送君南浦傷如之何作詩送之  其四",
+      "次韻仲孺見懷十二韻"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 146,
+      "solitary": 121,
+      "abstract": 199,
+      "nature_concrete": 258,
+      "emotion": 116,
+      "rational": 127,
+      "action_driven": 71,
+      "wandering": 108,
+      "dark": 130,
+      "bright": 204
+    },
+    "imagery_ratios": {
+      "social": 0.0986,
+      "solitary": 0.0818,
+      "abstract": 0.1345,
+      "nature_concrete": 0.1743,
+      "emotion": 0.0784,
+      "rational": 0.0858,
+      "action_driven": 0.048,
+      "wandering": 0.073,
+      "dark": 0.0878,
+      "bright": 0.1378
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 98
+      },
+      {
+        "word": "生",
+        "count": 63
+      },
+      {
+        "word": "事",
+        "count": 47
+      },
+      {
+        "word": "空",
+        "count": 44
+      },
+      {
+        "word": "清",
+        "count": 39
+      },
+      {
+        "word": "日",
+        "count": 39
+      },
+      {
+        "word": "山",
+        "count": 38
+      },
+      {
+        "word": "笑",
+        "count": 34
+      },
+      {
+        "word": "成",
+        "count": 25
+      },
+      {
+        "word": "行",
+        "count": 25
+      },
+      {
+        "word": "同",
+        "count": 23
+      },
+      {
+        "word": "真",
+        "count": 23
+      },
+      {
+        "word": "水",
+        "count": 22
+      },
+      {
+        "word": "落",
+        "count": 22
+      },
+      {
+        "word": "月",
+        "count": 21
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5468,
+      "N_score": 0.4354,
+      "F_score": 0.4774,
+      "P_score": 0.6034
+    },
+    "dark_bright_ratio": 0.6108
+  },
+  "style": {
+    "total_chars": 14265,
+    "heroic_score": 0.3214,
+    "style_label": "婉约",
+    "allusion_density": 0.3926,
+    "realistic_score": 0.4583,
+    "romantic_score": 0.5417,
+    "raw_counts": {
+      "heroic": 36,
+      "gentle": 76,
+      "allusions": 56,
+      "realistic": 55,
+      "romantic": 65
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4341,
+    "N_vs_S": 0.4885,
+    "F_vs_T": 0.6402,
+    "P_vs_J": 0.6034,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

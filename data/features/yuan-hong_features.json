@@ -1,0 +1,148 @@
+{
+  "poet_id": "yuan-hong",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7097,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.1,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.344,
+    "darkest_poems": [
+      "咏史诗",
+      "咏史诗二首 其一",
+      "采菊诗"
+    ],
+    "brightest_poems": [
+      "咏史诗二首 其二",
+      "咏史诗",
+      "后汉纪·卷二十三(节选)"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 27,
+      "solitary": 12,
+      "abstract": 38,
+      "nature_concrete": 18,
+      "emotion": 5,
+      "rational": 25,
+      "action_driven": 13,
+      "wandering": 20,
+      "dark": 13,
+      "bright": 16
+    },
+    "imagery_ratios": {
+      "social": 0.1444,
+      "solitary": 0.0642,
+      "abstract": 0.2032,
+      "nature_concrete": 0.0963,
+      "emotion": 0.0267,
+      "rational": 0.1337,
+      "action_driven": 0.0695,
+      "wandering": 0.107,
+      "dark": 0.0695,
+      "bright": 0.0856
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 11
+      },
+      {
+        "word": "名",
+        "count": 9
+      },
+      {
+        "word": "友",
+        "count": 6
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "虚",
+        "count": 6
+      },
+      {
+        "word": "日",
+        "count": 6
+      },
+      {
+        "word": "行",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "法",
+        "count": 4
+      },
+      {
+        "word": "义",
+        "count": 4
+      },
+      {
+        "word": "难",
+        "count": 4
+      },
+      {
+        "word": "盛",
+        "count": 4
+      },
+      {
+        "word": "酒",
+        "count": 3
+      },
+      {
+        "word": "幽",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6923,
+      "N_score": 0.6786,
+      "F_score": 0.1667,
+      "P_score": 0.6061
+    },
+    "dark_bright_ratio": 0.5517
+  },
+  "style": {
+    "total_chars": 1854,
+    "heroic_score": 0.4545,
+    "style_label": "兼融",
+    "allusion_density": 0.7551,
+    "realistic_score": 0.6,
+    "romantic_score": 0.4,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 6,
+      "allusions": 14,
+      "realistic": 9,
+      "romantic": 6
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5734,
+    "N_vs_S": 0.5393,
+    "F_vs_T": 0.4273,
+    "P_vs_J": 0.6061,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ENTP"
+    }
+  }
+}

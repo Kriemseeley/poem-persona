@@ -1,0 +1,148 @@
+{
+  "poet_id": "李綱",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5452,
+    "sentiment_distribution": {
+      "positive": 0.51,
+      "neutral": 0.03,
+      "negative": 0.46
+    },
+    "emotional_volatility": 0.4128,
+    "darkest_poems": [
+      "鉛山道中",
+      "水磑",
+      "昌老詢予來歷以詩答之"
+    ],
+    "brightest_poems": [
+      "述懷",
+      "遣興  其二",
+      "過鵝湖留贈昌長老二首  其二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 69,
+      "solitary": 124,
+      "abstract": 85,
+      "nature_concrete": 336,
+      "emotion": 67,
+      "rational": 42,
+      "action_driven": 47,
+      "wandering": 93,
+      "dark": 137,
+      "bright": 89
+    },
+    "imagery_ratios": {
+      "social": 0.0634,
+      "solitary": 0.1139,
+      "abstract": 0.0781,
+      "nature_concrete": 0.3085,
+      "emotion": 0.0615,
+      "rational": 0.0386,
+      "action_driven": 0.0432,
+      "wandering": 0.0854,
+      "dark": 0.1258,
+      "bright": 0.0817
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 61
+      },
+      {
+        "word": "溪",
+        "count": 41
+      },
+      {
+        "word": "日",
+        "count": 41
+      },
+      {
+        "word": "寒",
+        "count": 37
+      },
+      {
+        "word": "水",
+        "count": 32
+      },
+      {
+        "word": "客",
+        "count": 30
+      },
+      {
+        "word": "行",
+        "count": 29
+      },
+      {
+        "word": "石",
+        "count": 28
+      },
+      {
+        "word": "清",
+        "count": 22
+      },
+      {
+        "word": "心",
+        "count": 20
+      },
+      {
+        "word": "霜",
+        "count": 19
+      },
+      {
+        "word": "雪",
+        "count": 18
+      },
+      {
+        "word": "月",
+        "count": 18
+      },
+      {
+        "word": "幽",
+        "count": 17
+      },
+      {
+        "word": "光",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3575,
+      "N_score": 0.2019,
+      "F_score": 0.6147,
+      "P_score": 0.6643
+    },
+    "dark_bright_ratio": 0.3938
+  },
+  "style": {
+    "total_chars": 7226,
+    "heroic_score": 0.3372,
+    "style_label": "婉约",
+    "allusion_density": 0.1799,
+    "realistic_score": 0.4918,
+    "romantic_score": 0.5082,
+    "raw_counts": {
+      "heroic": 29,
+      "gentle": 57,
+      "allusions": 13,
+      "realistic": 60,
+      "romantic": 62
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3473,
+    "N_vs_S": 0.355,
+    "F_vs_T": 0.7202,
+    "P_vs_J": 0.6643,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

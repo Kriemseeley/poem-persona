@@ -1,0 +1,148 @@
+{
+  "poet_id": "caozhijun",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.969,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0795,
+    "darkest_poems": [
+      "杂诗七首·其四",
+      "七步诗",
+      "梁甫行"
+    ],
+    "brightest_poems": [
+      "美女篇",
+      "赠白马王彪·并序",
+      "铜雀台赋"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 40,
+      "solitary": 28,
+      "abstract": 73,
+      "nature_concrete": 82,
+      "emotion": 54,
+      "rational": 18,
+      "action_driven": 26,
+      "wandering": 52,
+      "dark": 25,
+      "bright": 53
+    },
+    "imagery_ratios": {
+      "social": 0.0887,
+      "solitary": 0.0621,
+      "abstract": 0.1619,
+      "nature_concrete": 0.1818,
+      "emotion": 0.1197,
+      "rational": 0.0399,
+      "action_driven": 0.0576,
+      "wandering": 0.1153,
+      "dark": 0.0554,
+      "bright": 0.1175
+    },
+    "top_imagery_words": [
+      {
+        "word": "游",
+        "count": 16
+      },
+      {
+        "word": "无",
+        "count": 15
+      },
+      {
+        "word": "神",
+        "count": 12
+      },
+      {
+        "word": "明",
+        "count": 12
+      },
+      {
+        "word": "心",
+        "count": 10
+      },
+      {
+        "word": "流",
+        "count": 10
+      },
+      {
+        "word": "水",
+        "count": 9
+      },
+      {
+        "word": "风",
+        "count": 9
+      },
+      {
+        "word": "日",
+        "count": 9
+      },
+      {
+        "word": "情",
+        "count": 8
+      },
+      {
+        "word": "盛",
+        "count": 8
+      },
+      {
+        "word": "城",
+        "count": 7
+      },
+      {
+        "word": "清",
+        "count": 7
+      },
+      {
+        "word": "云",
+        "count": 7
+      },
+      {
+        "word": "月",
+        "count": 7
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5882,
+      "N_score": 0.471,
+      "F_score": 0.75,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.6795
+  },
+  "style": {
+    "total_chars": 3030,
+    "heroic_score": 0.1311,
+    "style_label": "婉约",
+    "allusion_density": 0.5281,
+    "realistic_score": 0.2,
+    "romantic_score": 0.8,
+    "raw_counts": {
+      "heroic": 8,
+      "gentle": 53,
+      "allusions": 16,
+      "realistic": 11,
+      "romantic": 44
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3596,
+    "N_vs_S": 0.6355,
+    "F_vs_T": 0.4545,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

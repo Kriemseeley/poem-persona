@@ -1,0 +1,148 @@
+{
+  "poet_id": "ruan-ji",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9888,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0234,
+    "darkest_poems": [
+      "咏怀八十二首·其十七",
+      "咏怀诗十三首·其一",
+      "咏怀八十二首·其三十一"
+    ],
+    "brightest_poems": [
+      "咏怀八十二首",
+      "大人先生传",
+      "咏怀八十二首·其三十二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 121,
+      "solitary": 88,
+      "abstract": 313,
+      "nature_concrete": 354,
+      "emotion": 133,
+      "rational": 102,
+      "action_driven": 131,
+      "wandering": 202,
+      "dark": 127,
+      "bright": 220
+    },
+    "imagery_ratios": {
+      "social": 0.0676,
+      "solitary": 0.0491,
+      "abstract": 0.1748,
+      "nature_concrete": 0.1977,
+      "emotion": 0.0743,
+      "rational": 0.057,
+      "action_driven": 0.0731,
+      "wandering": 0.1128,
+      "dark": 0.0709,
+      "bright": 0.1228
+    },
+    "top_imagery_words": [
+      {
+        "word": "游",
+        "count": 76
+      },
+      {
+        "word": "无",
+        "count": 64
+      },
+      {
+        "word": "生",
+        "count": 63
+      },
+      {
+        "word": "风",
+        "count": 53
+      },
+      {
+        "word": "云",
+        "count": 53
+      },
+      {
+        "word": "志",
+        "count": 46
+      },
+      {
+        "word": "日",
+        "count": 46
+      },
+      {
+        "word": "山",
+        "count": 37
+      },
+      {
+        "word": "行",
+        "count": 36
+      },
+      {
+        "word": "道",
+        "count": 29
+      },
+      {
+        "word": "去",
+        "count": 29
+      },
+      {
+        "word": "明",
+        "count": 27
+      },
+      {
+        "word": "神",
+        "count": 26
+      },
+      {
+        "word": "鸟",
+        "count": 23
+      },
+      {
+        "word": "野",
+        "count": 23
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5789,
+      "N_score": 0.4693,
+      "F_score": 0.566,
+      "P_score": 0.6066
+    },
+    "dark_bright_ratio": 0.634
+  },
+  "style": {
+    "total_chars": 11566,
+    "heroic_score": 0.3158,
+    "style_label": "婉约",
+    "allusion_density": 0.2421,
+    "realistic_score": 0.3133,
+    "romantic_score": 0.6867,
+    "raw_counts": {
+      "heroic": 54,
+      "gentle": 117,
+      "allusions": 28,
+      "realistic": 47,
+      "romantic": 103
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4474,
+    "N_vs_S": 0.578,
+    "F_vs_T": 0.3064,
+    "P_vs_J": 0.6066,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

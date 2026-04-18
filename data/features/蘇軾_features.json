@@ -1,0 +1,148 @@
+{
+  "poet_id": "蘇軾",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6263,
+    "sentiment_distribution": {
+      "positive": 0.59,
+      "neutral": 0.05,
+      "negative": 0.36
+    },
+    "emotional_volatility": 0.4118,
+    "darkest_poems": [
+      "鳳翔八觀 東湖",
+      "次韵子由辛丑除日見寄",
+      "壬寅二月有詔令郡吏分往屬縣減决囚禁自十三日受命出府至寶雞虢郿盩厔四縣既畢事因朝謁太平宮而宿於南溪溪堂遂並南山而西至樓觀大秦寺延生觀仙遊潭十九日乃歸作詩五百言以記凡所經歷者寄子由"
+    ],
+    "brightest_poems": [
+      "鳳翔八觀 詛楚文",
+      "鳳翔八觀 李氏園",
+      "新葺小園二首  其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 143,
+      "solitary": 122,
+      "abstract": 169,
+      "nature_concrete": 396,
+      "emotion": 96,
+      "rational": 75,
+      "action_driven": 72,
+      "wandering": 144,
+      "dark": 178,
+      "bright": 120
+    },
+    "imagery_ratios": {
+      "social": 0.0944,
+      "solitary": 0.0805,
+      "abstract": 0.1116,
+      "nature_concrete": 0.2614,
+      "emotion": 0.0634,
+      "rational": 0.0495,
+      "action_driven": 0.0475,
+      "wandering": 0.095,
+      "dark": 0.1175,
+      "bright": 0.0792
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 76
+      },
+      {
+        "word": "客",
+        "count": 58
+      },
+      {
+        "word": "水",
+        "count": 53
+      },
+      {
+        "word": "空",
+        "count": 42
+      },
+      {
+        "word": "苦",
+        "count": 40
+      },
+      {
+        "word": "心",
+        "count": 38
+      },
+      {
+        "word": "生",
+        "count": 38
+      },
+      {
+        "word": "石",
+        "count": 35
+      },
+      {
+        "word": "去",
+        "count": 35
+      },
+      {
+        "word": "日",
+        "count": 29
+      },
+      {
+        "word": "事",
+        "count": 28
+      },
+      {
+        "word": "行",
+        "count": 28
+      },
+      {
+        "word": "野",
+        "count": 27
+      },
+      {
+        "word": "神",
+        "count": 25
+      },
+      {
+        "word": "月",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5396,
+      "N_score": 0.2991,
+      "F_score": 0.5614,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.4027
+  },
+  "style": {
+    "total_chars": 12566,
+    "heroic_score": 0.5932,
+    "style_label": "兼融",
+    "allusion_density": 0.756,
+    "realistic_score": 0.483,
+    "romantic_score": 0.517,
+    "raw_counts": {
+      "heroic": 70,
+      "gentle": 48,
+      "allusions": 95,
+      "realistic": 71,
+      "romantic": 76
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5664,
+    "N_vs_S": 0.4081,
+    "F_vs_T": 0.6925,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

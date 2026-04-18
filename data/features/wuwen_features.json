@@ -1,0 +1,148 @@
+{
+  "poet_id": "wuwen",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.9418,
+    "sentiment_distribution": {
+      "positive": 0.94,
+      "neutral": 0.03,
+      "negative": 0.03
+    },
+    "emotional_volatility": 0.1763,
+    "darkest_poems": [
+      "花犯·郭希道送水仙索赋",
+      "点绛唇·试灯夜初晴",
+      "浣溪沙·琴川慧日寺蜡梅"
+    ],
+    "brightest_poems": [
+      "解连环·秋情",
+      "法曲献仙音·秋晚红白莲",
+      "忆旧游·别黄澹翁"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 241,
+      "solitary": 203,
+      "abstract": 203,
+      "nature_concrete": 652,
+      "emotion": 290,
+      "rational": 48,
+      "action_driven": 46,
+      "wandering": 223,
+      "dark": 398,
+      "bright": 293
+    },
+    "imagery_ratios": {
+      "social": 0.0928,
+      "solitary": 0.0782,
+      "abstract": 0.0782,
+      "nature_concrete": 0.2511,
+      "emotion": 0.1117,
+      "rational": 0.0185,
+      "action_driven": 0.0177,
+      "wandering": 0.0859,
+      "dark": 0.1533,
+      "bright": 0.1128
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 84
+      },
+      {
+        "word": "花",
+        "count": 81
+      },
+      {
+        "word": "春",
+        "count": 73
+      },
+      {
+        "word": "冷",
+        "count": 68
+      },
+      {
+        "word": "云",
+        "count": 68
+      },
+      {
+        "word": "香",
+        "count": 66
+      },
+      {
+        "word": "空",
+        "count": 64
+      },
+      {
+        "word": "梦",
+        "count": 64
+      },
+      {
+        "word": "雨",
+        "count": 52
+      },
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "清",
+        "count": 47
+      },
+      {
+        "word": "水",
+        "count": 44
+      },
+      {
+        "word": "客",
+        "count": 42
+      },
+      {
+        "word": "夜",
+        "count": 42
+      },
+      {
+        "word": "愁",
+        "count": 41
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5428,
+      "N_score": 0.2374,
+      "F_score": 0.858,
+      "P_score": 0.829
+    },
+    "dark_bright_ratio": 0.424
+  },
+  "style": {
+    "total_chars": 11135,
+    "heroic_score": 0.1098,
+    "style_label": "婉约",
+    "allusion_density": 0.5029,
+    "realistic_score": 0.2421,
+    "romantic_score": 0.7579,
+    "raw_counts": {
+      "heroic": 54,
+      "gentle": 438,
+      "allusions": 56,
+      "realistic": 61,
+      "romantic": 191
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3263,
+    "N_vs_S": 0.4977,
+    "F_vs_T": 0.6053,
+    "P_vs_J": 0.829,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

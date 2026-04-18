@@ -1,0 +1,148 @@
+{
+  "poet_id": "tao-hongjing",
+  "poem_count": 8,
+  "sentiment": {
+    "poem_count_analyzed": 8,
+    "avg_sentiment": 0.8775,
+    "sentiment_distribution": {
+      "positive": 0.75,
+      "neutral": 0.25,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1968,
+    "darkest_poems": [
+      "答虞中书书",
+      "诏问山中何所有赋诗以答",
+      "胡笳曲"
+    ],
+    "brightest_poems": [
+      "答谢中书书",
+      "和约法师临友人诗",
+      "寒夜怨"
+    ]
+  },
+  "imagery": {
+    "total_poems": 8,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 4,
+      "abstract": 19,
+      "nature_concrete": 24,
+      "emotion": 14,
+      "rational": 4,
+      "action_driven": 4,
+      "wandering": 11,
+      "dark": 20,
+      "bright": 7
+    },
+    "imagery_ratios": {
+      "social": 0.0776,
+      "solitary": 0.0345,
+      "abstract": 0.1638,
+      "nature_concrete": 0.2069,
+      "emotion": 0.1207,
+      "rational": 0.0345,
+      "action_driven": 0.0345,
+      "wandering": 0.0948,
+      "dark": 0.1724,
+      "bright": 0.0603
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 8
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "云",
+        "count": 5
+      },
+      {
+        "word": "来",
+        "count": 5
+      },
+      {
+        "word": "日",
+        "count": 4
+      },
+      {
+        "word": "泪",
+        "count": 4
+      },
+      {
+        "word": "谈",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "情",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      },
+      {
+        "word": "影",
+        "count": 3
+      },
+      {
+        "word": "共",
+        "count": 2
+      },
+      {
+        "word": "志",
+        "count": 2
+      },
+      {
+        "word": "虚",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6923,
+      "N_score": 0.4419,
+      "F_score": 0.7778,
+      "P_score": 0.7333
+    },
+    "dark_bright_ratio": 0.2593
+  },
+  "style": {
+    "total_chars": 538,
+    "heroic_score": 0.1538,
+    "style_label": "婉约",
+    "allusion_density": 0.5576,
+    "realistic_score": 0.3333,
+    "romantic_score": 0.6667,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 11,
+      "allusions": 3,
+      "realistic": 2,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4231,
+    "N_vs_S": 0.5543,
+    "F_vs_T": 0.5857,
+    "P_vs_J": 0.7333,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

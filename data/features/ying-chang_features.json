@@ -1,0 +1,148 @@
+{
+  "poet_id": "ying-chang",
+  "poem_count": 7,
+  "sentiment": {
+    "poem_count_analyzed": 7,
+    "avg_sentiment": 0.723,
+    "sentiment_distribution": {
+      "positive": 0.7143,
+      "neutral": 0.0,
+      "negative": 0.2857
+    },
+    "emotional_volatility": 0.4221,
+    "darkest_poems": [
+      "公宴诗",
+      "公燕诗",
+      "别诗"
+    ],
+    "brightest_poems": [
+      "别诗",
+      "侍五官中郎将建章台集诗",
+      "斗鸡诗"
+    ]
+  },
+  "imagery": {
+    "total_poems": 7,
+    "total_imagery_counts": {
+      "social": 22,
+      "solitary": 2,
+      "abstract": 7,
+      "nature_concrete": 19,
+      "emotion": 10,
+      "rational": 5,
+      "action_driven": 7,
+      "wandering": 17,
+      "dark": 5,
+      "bright": 11
+    },
+    "imagery_ratios": {
+      "social": 0.2095,
+      "solitary": 0.019,
+      "abstract": 0.0667,
+      "nature_concrete": 0.181,
+      "emotion": 0.0952,
+      "rational": 0.0476,
+      "action_driven": 0.0667,
+      "wandering": 0.1619,
+      "dark": 0.0476,
+      "bright": 0.1048
+    },
+    "top_imagery_words": [
+      {
+        "word": "欢",
+        "count": 6
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "论",
+        "count": 4
+      },
+      {
+        "word": "云",
+        "count": 4
+      },
+      {
+        "word": "归",
+        "count": 4
+      },
+      {
+        "word": "会",
+        "count": 3
+      },
+      {
+        "word": "同",
+        "count": 3
+      },
+      {
+        "word": "海",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "伤",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "乐",
+        "count": 3
+      },
+      {
+        "word": "酒",
+        "count": 2
+      },
+      {
+        "word": "宾",
+        "count": 2
+      },
+      {
+        "word": "觞",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.9167,
+      "N_score": 0.2692,
+      "F_score": 0.6667,
+      "P_score": 0.7083
+    },
+    "dark_bright_ratio": 0.6875
+  },
+  "style": {
+    "total_chars": 561,
+    "heroic_score": 0.2,
+    "style_label": "婉约",
+    "allusion_density": 0.3565,
+    "realistic_score": 0.8571,
+    "romantic_score": 0.1429,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 4,
+      "allusions": 2,
+      "realistic": 6,
+      "romantic": 1
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5584,
+    "N_vs_S": 0.2061,
+    "F_vs_T": 0.7554,
+    "P_vs_J": 0.7083,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

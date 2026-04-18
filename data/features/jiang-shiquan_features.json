@@ -1,0 +1,148 @@
+{
+  "poet_id": "jiang-shiquan",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8608,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2406,
+    "darkest_poems": [
+      "湖上晚归",
+      "响屧廊",
+      "题画"
+    ],
+    "brightest_poems": [
+      "念奴娇·春明梦醒",
+      "沁园春·比事属词",
+      "远游（二首选一）"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 25,
+      "solitary": 4,
+      "abstract": 23,
+      "nature_concrete": 43,
+      "emotion": 37,
+      "rational": 7,
+      "action_driven": 5,
+      "wandering": 20,
+      "dark": 17,
+      "bright": 33
+    },
+    "imagery_ratios": {
+      "social": 0.1168,
+      "solitary": 0.0187,
+      "abstract": 0.1075,
+      "nature_concrete": 0.2009,
+      "emotion": 0.1729,
+      "rational": 0.0327,
+      "action_driven": 0.0234,
+      "wandering": 0.0935,
+      "dark": 0.0794,
+      "bright": 0.1542
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "客",
+        "count": 8
+      },
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "笑",
+        "count": 6
+      },
+      {
+        "word": "泪",
+        "count": 6
+      },
+      {
+        "word": "苦",
+        "count": 6
+      },
+      {
+        "word": "生",
+        "count": 6
+      },
+      {
+        "word": "无",
+        "count": 5
+      },
+      {
+        "word": "山",
+        "count": 5
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "云",
+        "count": 4
+      },
+      {
+        "word": "念",
+        "count": 4
+      },
+      {
+        "word": "离",
+        "count": 4
+      },
+      {
+        "word": "怜",
+        "count": 4
+      },
+      {
+        "word": "去",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8621,
+      "N_score": 0.3485,
+      "F_score": 0.8409,
+      "P_score": 0.8
+    },
+    "dark_bright_ratio": 0.66
+  },
+  "style": {
+    "total_chars": 978,
+    "heroic_score": 0.2963,
+    "style_label": "婉约",
+    "allusion_density": 0.5112,
+    "realistic_score": 0.4286,
+    "romantic_score": 0.5714,
+    "raw_counts": {
+      "heroic": 8,
+      "gentle": 19,
+      "allusions": 5,
+      "realistic": 6,
+      "romantic": 8
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5792,
+    "N_vs_S": 0.4599,
+    "F_vs_T": 0.6611,
+    "P_vs_J": 0.8,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

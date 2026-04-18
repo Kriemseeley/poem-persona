@@ -1,0 +1,132 @@
+{
+  "poet_id": "zhuo-wenjun",
+  "poem_count": 1,
+  "sentiment": {
+    "poem_count_analyzed": 1,
+    "avg_sentiment": 0.9994,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0,
+    "darkest_poems": [
+      "诀别书"
+    ],
+    "brightest_poems": [
+      "诀别书"
+    ]
+  },
+  "imagery": {
+    "total_poems": 1,
+    "total_imagery_counts": {
+      "social": 1,
+      "solitary": 1,
+      "abstract": 1,
+      "nature_concrete": 2,
+      "emotion": 4,
+      "rational": 0,
+      "action_driven": 0,
+      "wandering": 0,
+      "dark": 1,
+      "bright": 4
+    },
+    "imagery_ratios": {
+      "social": 0.0714,
+      "solitary": 0.0714,
+      "abstract": 0.0714,
+      "nature_concrete": 0.1429,
+      "emotion": 0.2857,
+      "rational": 0.0,
+      "action_driven": 0.0,
+      "wandering": 0.0,
+      "dark": 0.0714,
+      "bright": 0.2857
+    },
+    "top_imagery_words": [
+      {
+        "word": "水",
+        "count": 2
+      },
+      {
+        "word": "新",
+        "count": 2
+      },
+      {
+        "word": "吟",
+        "count": 1
+      },
+      {
+        "word": "素",
+        "count": 1
+      },
+      {
+        "word": "悟",
+        "count": 1
+      },
+      {
+        "word": "念",
+        "count": 1
+      },
+      {
+        "word": "离",
+        "count": 1
+      },
+      {
+        "word": "别",
+        "count": 1
+      },
+      {
+        "word": "伤",
+        "count": 1
+      },
+      {
+        "word": "断",
+        "count": 1
+      },
+      {
+        "word": "春",
+        "count": 1
+      },
+      {
+        "word": "明",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5,
+      "N_score": 0.3333,
+      "F_score": 1.0,
+      "P_score": 0.5
+    },
+    "dark_bright_ratio": 0.8
+  },
+  "style": {
+    "total_chars": 93,
+    "heroic_score": 0.0,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 3,
+      "allusions": 0,
+      "realistic": 0,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.25,
+    "N_vs_S": 0.4166,
+    "F_vs_T": 0.5,
+    "P_vs_J": 0.5,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ISTJ"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "poet_id": "葉適",
+  "name": "葉適",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 60,
+      "N_S": 35,
+      "F_T": 75,
+      "P_J": 65
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为ENFP。NLP数据显示其E（0.503）和P（0.605）倾向微弱，但F（0.690）倾向明显，S（0.380）倾向较强。结合生平：他既是提出“事功之学”的永嘉学派代表（务实、重S），积极入世、历任多职（E倾向），又因卷入政治风波而长期被贬（P的适应性）。其思想强调“义利并举”，既有理想主义情怀（N-F的价值观驱动），又关注具体实务（S），文字情感充沛（高F），构成了一个务实又怀有理想、在体制内寻求变革的ENFP形象。"
+  },
+  "persona": {
+    "title": "南宋理想实干家、体制内反骨",
+    "description": "人生信条：既要理想主义，也要脚踏实地搞钱搞事业。",
+    "signature_poem": "功名本是真儒事，君知否？",
+    "modern_translation": "搞事业才是真本事，懂？"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.5028,
+    "N_vs_S": 0.3799,
+    "F_vs_T": 0.69,
+    "P_vs_J": 0.605,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

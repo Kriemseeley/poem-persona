@@ -1,0 +1,148 @@
+{
+  "poet_id": "baijuyi",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8237,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.07,
+      "negative": 0.13
+    },
+    "emotional_volatility": 0.2924,
+    "darkest_poems": [
+      "夜雪",
+      "池上",
+      "望驿台"
+    ],
+    "brightest_poems": [
+      "燕诗示刘叟",
+      "阴雨",
+      "寄殷协律"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 210,
+      "solitary": 133,
+      "abstract": 278,
+      "nature_concrete": 589,
+      "emotion": 271,
+      "rational": 96,
+      "action_driven": 134,
+      "wandering": 240,
+      "dark": 248,
+      "bright": 275
+    },
+    "imagery_ratios": {
+      "social": 0.0849,
+      "solitary": 0.0538,
+      "abstract": 0.1124,
+      "nature_concrete": 0.2381,
+      "emotion": 0.1095,
+      "rational": 0.0388,
+      "action_driven": 0.0542,
+      "wandering": 0.097,
+      "dark": 0.1002,
+      "bright": 0.1112
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 112
+      },
+      {
+        "word": "无",
+        "count": 79
+      },
+      {
+        "word": "日",
+        "count": 67
+      },
+      {
+        "word": "花",
+        "count": 57
+      },
+      {
+        "word": "风",
+        "count": 56
+      },
+      {
+        "word": "月",
+        "count": 54
+      },
+      {
+        "word": "夜",
+        "count": 54
+      },
+      {
+        "word": "来",
+        "count": 52
+      },
+      {
+        "word": "生",
+        "count": 47
+      },
+      {
+        "word": "山",
+        "count": 45
+      },
+      {
+        "word": "春",
+        "count": 42
+      },
+      {
+        "word": "云",
+        "count": 41
+      },
+      {
+        "word": "水",
+        "count": 40
+      },
+      {
+        "word": "去",
+        "count": 39
+      },
+      {
+        "word": "苦",
+        "count": 32
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6122,
+      "N_score": 0.3206,
+      "F_score": 0.7384,
+      "P_score": 0.6417
+    },
+    "dark_bright_ratio": 0.5258
+  },
+  "style": {
+    "total_chars": 14654,
+    "heroic_score": 0.1971,
+    "style_label": "婉约",
+    "allusion_density": 0.7234,
+    "realistic_score": 0.522,
+    "romantic_score": 0.478,
+    "raw_counts": {
+      "heroic": 41,
+      "gentle": 167,
+      "allusions": 106,
+      "realistic": 83,
+      "romantic": 76
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4046,
+    "N_vs_S": 0.3993,
+    "F_vs_T": 0.6616,
+    "P_vs_J": 0.6417,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

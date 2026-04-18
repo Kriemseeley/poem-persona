@@ -1,0 +1,148 @@
+{
+  "poet_id": "葉適",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6485,
+    "sentiment_distribution": {
+      "positive": 0.64,
+      "neutral": 0.02,
+      "negative": 0.34
+    },
+    "emotional_volatility": 0.4175,
+    "darkest_poems": [
+      "超然堂",
+      "浄光松風閣",
+      "寄題鍾秀才詠歸堂"
+    ],
+    "brightest_poems": [
+      "王木叔祕監挽詞",
+      "懷遠堂",
+      "鹿鳴宴詩"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 125,
+      "solitary": 87,
+      "abstract": 171,
+      "nature_concrete": 325,
+      "emotion": 109,
+      "rational": 91,
+      "action_driven": 79,
+      "wandering": 121,
+      "dark": 162,
+      "bright": 190
+    },
+    "imagery_ratios": {
+      "social": 0.0856,
+      "solitary": 0.0596,
+      "abstract": 0.1171,
+      "nature_concrete": 0.2226,
+      "emotion": 0.0747,
+      "rational": 0.0623,
+      "action_driven": 0.0541,
+      "wandering": 0.0829,
+      "dark": 0.111,
+      "bright": 0.1301
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 58
+      },
+      {
+        "word": "心",
+        "count": 52
+      },
+      {
+        "word": "山",
+        "count": 51
+      },
+      {
+        "word": "行",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 32
+      },
+      {
+        "word": "生",
+        "count": 31
+      },
+      {
+        "word": "去",
+        "count": 30
+      },
+      {
+        "word": "春",
+        "count": 26
+      },
+      {
+        "word": "花",
+        "count": 24
+      },
+      {
+        "word": "苦",
+        "count": 24
+      },
+      {
+        "word": "雨",
+        "count": 23
+      },
+      {
+        "word": "事",
+        "count": 23
+      },
+      {
+        "word": "夜",
+        "count": 22
+      },
+      {
+        "word": "笑",
+        "count": 20
+      },
+      {
+        "word": "清",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5896,
+      "N_score": 0.3448,
+      "F_score": 0.545,
+      "P_score": 0.605
+    },
+    "dark_bright_ratio": 0.5398
+  },
+  "style": {
+    "total_chars": 12816,
+    "heroic_score": 0.4159,
+    "style_label": "兼融",
+    "allusion_density": 0.4135,
+    "realistic_score": 0.585,
+    "romantic_score": 0.415,
+    "raw_counts": {
+      "heroic": 47,
+      "gentle": 66,
+      "allusions": 53,
+      "realistic": 86,
+      "romantic": 61
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5028,
+    "N_vs_S": 0.3799,
+    "F_vs_T": 0.69,
+    "P_vs_J": 0.605,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

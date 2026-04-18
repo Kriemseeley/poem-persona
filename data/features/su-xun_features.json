@@ -1,0 +1,148 @@
+{
+  "poet_id": "su-xun",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9047,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2114,
+    "darkest_poems": [
+      "木假山记",
+      "九日和韩魏公",
+      "游嘉州龙岩"
+    ],
+    "brightest_poems": [
+      "管仲论",
+      "上欧阳内翰第一书",
+      "张益州画像记"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 28,
+      "solitary": 17,
+      "abstract": 113,
+      "nature_concrete": 51,
+      "emotion": 57,
+      "rational": 144,
+      "action_driven": 92,
+      "wandering": 44,
+      "dark": 48,
+      "bright": 37
+    },
+    "imagery_ratios": {
+      "social": 0.0444,
+      "solitary": 0.0269,
+      "abstract": 0.1791,
+      "nature_concrete": 0.0808,
+      "emotion": 0.0903,
+      "rational": 0.2282,
+      "action_driven": 0.1458,
+      "wandering": 0.0697,
+      "dark": 0.0761,
+      "bright": 0.0586
+    },
+    "top_imagery_words": [
+      {
+        "word": "事",
+        "count": 50
+      },
+      {
+        "word": "无",
+        "count": 39
+      },
+      {
+        "word": "心",
+        "count": 38
+      },
+      {
+        "word": "战",
+        "count": 28
+      },
+      {
+        "word": "兵",
+        "count": 18
+      },
+      {
+        "word": "死",
+        "count": 15
+      },
+      {
+        "word": "道",
+        "count": 13
+      },
+      {
+        "word": "日",
+        "count": 13
+      },
+      {
+        "word": "复",
+        "count": 13
+      },
+      {
+        "word": "成",
+        "count": 12
+      },
+      {
+        "word": "胜",
+        "count": 11
+      },
+      {
+        "word": "论",
+        "count": 10
+      },
+      {
+        "word": "义",
+        "count": 10
+      },
+      {
+        "word": "功",
+        "count": 10
+      },
+      {
+        "word": "思",
+        "count": 9
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6222,
+      "N_score": 0.689,
+      "F_score": 0.2836,
+      "P_score": 0.3235
+    },
+    "dark_bright_ratio": 0.4353
+  },
+  "style": {
+    "total_chars": 6034,
+    "heroic_score": 0.6282,
+    "style_label": "豪放",
+    "allusion_density": 0.5303,
+    "realistic_score": 0.8,
+    "romantic_score": 0.2,
+    "raw_counts": {
+      "heroic": 49,
+      "gentle": 29,
+      "allusions": 32,
+      "realistic": 24,
+      "romantic": 6
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6252,
+    "N_vs_S": 0.4445,
+    "F_vs_T": 0.3532,
+    "P_vs_J": 0.3235,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ESTJ"
+    }
+  }
+}

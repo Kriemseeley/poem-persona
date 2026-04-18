@@ -1,0 +1,148 @@
+{
+  "poet_id": "li-jing",
+  "poem_count": 7,
+  "sentiment": {
+    "poem_count_analyzed": 7,
+    "avg_sentiment": 0.915,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1291,
+    "darkest_poems": [
+      "摊破浣溪沙·手卷真珠上玉钩",
+      "望远行·玉砌花光锦绣明",
+      "保大五年元日大雪同太弟景遂汪王景逖齐王…登楼赋"
+    ],
+    "brightest_poems": [
+      "望远行·碧砌花光照眼明",
+      "句",
+      "摊破浣溪沙·菡萏香销翠叶残"
+    ]
+  },
+  "imagery": {
+    "total_poems": 7,
+    "total_imagery_counts": {
+      "social": 8,
+      "solitary": 6,
+      "abstract": 9,
+      "nature_concrete": 27,
+      "emotion": 13,
+      "rational": 2,
+      "action_driven": 4,
+      "wandering": 9,
+      "dark": 16,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0734,
+      "solitary": 0.055,
+      "abstract": 0.0826,
+      "nature_concrete": 0.2477,
+      "emotion": 0.1193,
+      "rational": 0.0183,
+      "action_driven": 0.0367,
+      "wandering": 0.0826,
+      "dark": 0.1468,
+      "bright": 0.1376
+    },
+    "top_imagery_words": [
+      {
+        "word": "日",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "冷",
+        "count": 4
+      },
+      {
+        "word": "梦",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "恨",
+        "count": 4
+      },
+      {
+        "word": "香",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 3
+      },
+      {
+        "word": "愁",
+        "count": 3
+      },
+      {
+        "word": "落",
+        "count": 3
+      },
+      {
+        "word": "寒",
+        "count": 3
+      },
+      {
+        "word": "春",
+        "count": 3
+      },
+      {
+        "word": "光",
+        "count": 3
+      },
+      {
+        "word": "酒",
+        "count": 2
+      },
+      {
+        "word": "空",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5714,
+      "N_score": 0.25,
+      "F_score": 0.8667,
+      "P_score": 0.6923
+    },
+    "dark_bright_ratio": 0.4839
+  },
+  "style": {
+    "total_chars": 440,
+    "heroic_score": 0.1667,
+    "style_label": "婉约",
+    "allusion_density": 0.6818,
+    "realistic_score": 0.2273,
+    "romantic_score": 0.7727,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 20,
+      "allusions": 3,
+      "realistic": 5,
+      "romantic": 17
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.369,
+    "N_vs_S": 0.5113,
+    "F_vs_T": 0.5625,
+    "P_vs_J": 0.6923,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

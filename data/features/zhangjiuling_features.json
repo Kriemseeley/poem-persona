@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhangjiuling",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9532,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.053,
+    "darkest_poems": [
+      "答陆澧",
+      "感遇十二首·其七",
+      "照镜见白发"
+    ],
+    "brightest_poems": [
+      "感遇十二首·其一",
+      "感遇十二首",
+      "西江夜行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 12,
+      "solitary": 23,
+      "abstract": 39,
+      "nature_concrete": 59,
+      "emotion": 33,
+      "rational": 3,
+      "action_driven": 2,
+      "wandering": 23,
+      "dark": 20,
+      "bright": 25
+    },
+    "imagery_ratios": {
+      "social": 0.0502,
+      "solitary": 0.0962,
+      "abstract": 0.1632,
+      "nature_concrete": 0.2469,
+      "emotion": 0.1381,
+      "rational": 0.0126,
+      "action_driven": 0.0084,
+      "wandering": 0.0962,
+      "dark": 0.0837,
+      "bright": 0.1046
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "客",
+        "count": 8
+      },
+      {
+        "word": "空",
+        "count": 8
+      },
+      {
+        "word": "无",
+        "count": 7
+      },
+      {
+        "word": "云",
+        "count": 7
+      },
+      {
+        "word": "日",
+        "count": 7
+      },
+      {
+        "word": "夜",
+        "count": 7
+      },
+      {
+        "word": "游",
+        "count": 6
+      },
+      {
+        "word": "孤",
+        "count": 6
+      },
+      {
+        "word": "鸟",
+        "count": 6
+      },
+      {
+        "word": "山",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "树",
+        "count": 5
+      },
+      {
+        "word": "情",
+        "count": 5
+      },
+      {
+        "word": "思",
+        "count": 5
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3429,
+      "N_score": 0.398,
+      "F_score": 0.9167,
+      "P_score": 0.92
+    },
+    "dark_bright_ratio": 0.5556
+  },
+  "style": {
+    "total_chars": 1203,
+    "heroic_score": 0.0476,
+    "style_label": "婉约",
+    "allusion_density": 0.2494,
+    "realistic_score": 0.2273,
+    "romantic_score": 0.7727,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 20,
+      "allusions": 3,
+      "realistic": 5,
+      "romantic": 17
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.1952,
+    "N_vs_S": 0.5854,
+    "F_vs_T": 0.5113,
+    "P_vs_J": 0.92,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

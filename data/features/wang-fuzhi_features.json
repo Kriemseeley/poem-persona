@@ -1,0 +1,148 @@
+{
+  "poet_id": "wang-fuzhi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9845,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.037,
+    "darkest_poems": [
+      "蝶恋花·衰柳",
+      "清平乐·咏雨",
+      "摸鱼儿·东洲桃浪潇湘小八景词之三"
+    ],
+    "brightest_poems": [
+      "绮罗香·读邵康节遗事属纩之际闻户外人语惊问所语云何且曰我道复了幽州声息如丝俄顷逝矣有感而作",
+      "蝶恋花·湘水自分漓水下",
+      "玉楼春·白莲"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 6,
+      "solitary": 13,
+      "abstract": 23,
+      "nature_concrete": 66,
+      "emotion": 19,
+      "rational": 2,
+      "action_driven": 4,
+      "wandering": 21,
+      "dark": 31,
+      "bright": 21
+    },
+    "imagery_ratios": {
+      "social": 0.0291,
+      "solitary": 0.0631,
+      "abstract": 0.1117,
+      "nature_concrete": 0.3204,
+      "emotion": 0.0922,
+      "rational": 0.0097,
+      "action_driven": 0.0194,
+      "wandering": 0.1019,
+      "dark": 0.1505,
+      "bright": 0.1019
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 10
+      },
+      {
+        "word": "水",
+        "count": 10
+      },
+      {
+        "word": "风",
+        "count": 7
+      },
+      {
+        "word": "花",
+        "count": 7
+      },
+      {
+        "word": "春",
+        "count": 6
+      },
+      {
+        "word": "香",
+        "count": 6
+      },
+      {
+        "word": "云",
+        "count": 5
+      },
+      {
+        "word": "月",
+        "count": 5
+      },
+      {
+        "word": "冷",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "仙",
+        "count": 4
+      },
+      {
+        "word": "雨",
+        "count": 4
+      },
+      {
+        "word": "流",
+        "count": 4
+      },
+      {
+        "word": "归",
+        "count": 4
+      },
+      {
+        "word": "夜",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3158,
+      "N_score": 0.2584,
+      "F_score": 0.9048,
+      "P_score": 0.84
+    },
+    "dark_bright_ratio": 0.4038
+  },
+  "style": {
+    "total_chars": 845,
+    "heroic_score": 0.24,
+    "style_label": "婉约",
+    "allusion_density": 0.2367,
+    "realistic_score": 0.2273,
+    "romantic_score": 0.7727,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 19,
+      "allusions": 2,
+      "realistic": 5,
+      "romantic": 17
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2779,
+    "N_vs_S": 0.5156,
+    "F_vs_T": 0.4894,
+    "P_vs_J": 0.84,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

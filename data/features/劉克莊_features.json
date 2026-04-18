@@ -1,0 +1,148 @@
+{
+  "poet_id": "劉克莊",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5278,
+    "sentiment_distribution": {
+      "positive": 0.46,
+      "neutral": 0.12,
+      "negative": 0.42
+    },
+    "emotional_volatility": 0.4033,
+    "darkest_poems": [
+      "蒜嶺夜行",
+      "武涉道中",
+      "真州北山"
+    ],
+    "brightest_poems": [
+      "哭容倅舅氏二首  其一",
+      "北山作",
+      "題寺壁二首  其二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 69,
+      "solitary": 54,
+      "abstract": 58,
+      "nature_concrete": 163,
+      "emotion": 32,
+      "rational": 45,
+      "action_driven": 22,
+      "wandering": 64,
+      "dark": 92,
+      "bright": 55
+    },
+    "imagery_ratios": {
+      "social": 0.1055,
+      "solitary": 0.0826,
+      "abstract": 0.0887,
+      "nature_concrete": 0.2492,
+      "emotion": 0.0489,
+      "rational": 0.0688,
+      "action_driven": 0.0336,
+      "wandering": 0.0979,
+      "dark": 0.1407,
+      "bright": 0.0841
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 37
+      },
+      {
+        "word": "客",
+        "count": 32
+      },
+      {
+        "word": "空",
+        "count": 32
+      },
+      {
+        "word": "事",
+        "count": 21
+      },
+      {
+        "word": "去",
+        "count": 21
+      },
+      {
+        "word": "寒",
+        "count": 19
+      },
+      {
+        "word": "生",
+        "count": 17
+      },
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "日",
+        "count": 16
+      },
+      {
+        "word": "花",
+        "count": 16
+      },
+      {
+        "word": "游",
+        "count": 14
+      },
+      {
+        "word": "行",
+        "count": 13
+      },
+      {
+        "word": "魂",
+        "count": 12
+      },
+      {
+        "word": "新",
+        "count": 12
+      },
+      {
+        "word": "野",
+        "count": 11
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.561,
+      "N_score": 0.2624,
+      "F_score": 0.4156,
+      "P_score": 0.7442
+    },
+    "dark_bright_ratio": 0.3741
+  },
+  "style": {
+    "total_chars": 5167,
+    "heroic_score": 0.15,
+    "style_label": "婉约",
+    "allusion_density": 0.329,
+    "realistic_score": 0.7458,
+    "romantic_score": 0.2542,
+    "raw_counts": {
+      "heroic": 3,
+      "gentle": 17,
+      "allusions": 17,
+      "realistic": 44,
+      "romantic": 15
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3555,
+    "N_vs_S": 0.2583,
+    "F_vs_T": 0.6111,
+    "P_vs_J": 0.7442,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

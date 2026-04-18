@@ -1,0 +1,148 @@
+{
+  "poet_id": "fan-chengda",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7704,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.2,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2955,
+    "darkest_poems": [
+      "州桥",
+      "喜晴",
+      "四时田园杂兴·其三十一"
+    ],
+    "brightest_poems": [
+      "霜天晓角·梅",
+      "水调歌头·细数十年事",
+      "车遥遥篇"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 10,
+      "abstract": 7,
+      "nature_concrete": 34,
+      "emotion": 5,
+      "rational": 1,
+      "action_driven": 7,
+      "wandering": 12,
+      "dark": 15,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0783,
+      "solitary": 0.087,
+      "abstract": 0.0609,
+      "nature_concrete": 0.2957,
+      "emotion": 0.0435,
+      "rational": 0.0087,
+      "action_driven": 0.0609,
+      "wandering": 0.1043,
+      "dark": 0.1304,
+      "bright": 0.1304
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "夜",
+        "count": 5
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "星",
+        "count": 3
+      },
+      {
+        "word": "去",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "落",
+        "count": 3
+      },
+      {
+        "word": "明",
+        "count": 3
+      },
+      {
+        "word": "晴",
+        "count": 3
+      },
+      {
+        "word": "共",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4737,
+      "N_score": 0.1707,
+      "F_score": 0.8333,
+      "P_score": 0.6316
+    },
+    "dark_bright_ratio": 0.5
+  },
+  "style": {
+    "total_chars": 513,
+    "heroic_score": 0.1429,
+    "style_label": "婉约",
+    "allusion_density": 0.7797,
+    "realistic_score": 0.7,
+    "romantic_score": 0.3,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 12,
+      "allusions": 4,
+      "realistic": 7,
+      "romantic": 3
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3083,
+    "N_vs_S": 0.2354,
+    "F_vs_T": 0.7122,
+    "P_vs_J": 0.6316,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

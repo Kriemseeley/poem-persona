@@ -1,0 +1,148 @@
+{
+  "poet_id": "陳宓",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6164,
+    "sentiment_distribution": {
+      "positive": 0.61,
+      "neutral": 0.05,
+      "negative": 0.34
+    },
+    "emotional_volatility": 0.4082,
+    "darkest_poems": [
+      "病後寄鄭自正",
+      "和徐紹奕",
+      "某嘗次贊府盧丈高韵復承見示佳篇嘆詠之餘輒成二首  其一"
+    ],
+    "brightest_poems": [
+      "和陳中行校書",
+      "評書",
+      "題傅侍郎寒碧十五韵 浮花"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 68,
+      "solitary": 73,
+      "abstract": 98,
+      "nature_concrete": 240,
+      "emotion": 61,
+      "rational": 64,
+      "action_driven": 70,
+      "wandering": 50,
+      "dark": 74,
+      "bright": 118
+    },
+    "imagery_ratios": {
+      "social": 0.0742,
+      "solitary": 0.0797,
+      "abstract": 0.107,
+      "nature_concrete": 0.262,
+      "emotion": 0.0666,
+      "rational": 0.0699,
+      "action_driven": 0.0764,
+      "wandering": 0.0546,
+      "dark": 0.0808,
+      "bright": 0.1288
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 41
+      },
+      {
+        "word": "日",
+        "count": 35
+      },
+      {
+        "word": "心",
+        "count": 32
+      },
+      {
+        "word": "清",
+        "count": 28
+      },
+      {
+        "word": "月",
+        "count": 24
+      },
+      {
+        "word": "事",
+        "count": 21
+      },
+      {
+        "word": "功",
+        "count": 20
+      },
+      {
+        "word": "春",
+        "count": 19
+      },
+      {
+        "word": "生",
+        "count": 18
+      },
+      {
+        "word": "笑",
+        "count": 16
+      },
+      {
+        "word": "志",
+        "count": 16
+      },
+      {
+        "word": "空",
+        "count": 16
+      },
+      {
+        "word": "苦",
+        "count": 16
+      },
+      {
+        "word": "石",
+        "count": 15
+      },
+      {
+        "word": "水",
+        "count": 14
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4823,
+      "N_score": 0.2899,
+      "F_score": 0.488,
+      "P_score": 0.4167
+    },
+    "dark_bright_ratio": 0.6146
+  },
+  "style": {
+    "total_chars": 9061,
+    "heroic_score": 0.3649,
+    "style_label": "婉约",
+    "allusion_density": 0.3752,
+    "realistic_score": 0.4673,
+    "romantic_score": 0.5327,
+    "raw_counts": {
+      "heroic": 27,
+      "gentle": 47,
+      "allusions": 34,
+      "realistic": 50,
+      "romantic": 57
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4236,
+    "N_vs_S": 0.4113,
+    "F_vs_T": 0.6522,
+    "P_vs_J": 0.4167,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ISFJ"
+    }
+  }
+}

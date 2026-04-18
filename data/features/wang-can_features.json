@@ -1,0 +1,148 @@
+{
+  "poet_id": "wang-can",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9405,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.1,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.162,
+    "darkest_poems": [
+      "从军诗五首·其四",
+      "从军诗五首·其三",
+      "从军诗五首·其二"
+    ],
+    "brightest_poems": [
+      "七哀诗三首·其三",
+      "从军诗五首·其五",
+      "从军诗五首·其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 22,
+      "solitary": 13,
+      "abstract": 34,
+      "nature_concrete": 47,
+      "emotion": 38,
+      "rational": 10,
+      "action_driven": 13,
+      "wandering": 30,
+      "dark": 15,
+      "bright": 11
+    },
+    "imagery_ratios": {
+      "social": 0.0944,
+      "solitary": 0.0558,
+      "abstract": 0.1459,
+      "nature_concrete": 0.2017,
+      "emotion": 0.1631,
+      "rational": 0.0429,
+      "action_driven": 0.0558,
+      "wandering": 0.1288,
+      "dark": 0.0644,
+      "bright": 0.0472
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "无",
+        "count": 15
+      },
+      {
+        "word": "日",
+        "count": 10
+      },
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "山",
+        "count": 6
+      },
+      {
+        "word": "思",
+        "count": 6
+      },
+      {
+        "word": "悲",
+        "count": 6
+      },
+      {
+        "word": "征",
+        "count": 6
+      },
+      {
+        "word": "城",
+        "count": 5
+      },
+      {
+        "word": "流",
+        "count": 5
+      },
+      {
+        "word": "行",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "情",
+        "count": 4
+      },
+      {
+        "word": "泪",
+        "count": 4
+      },
+      {
+        "word": "归",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6286,
+      "N_score": 0.4198,
+      "F_score": 0.7917,
+      "P_score": 0.6977
+    },
+    "dark_bright_ratio": 0.4231
+  },
+  "style": {
+    "total_chars": 1755,
+    "heroic_score": 0.3488,
+    "style_label": "婉约",
+    "allusion_density": 0.4558,
+    "realistic_score": 0.8182,
+    "romantic_score": 0.1818,
+    "raw_counts": {
+      "heroic": 15,
+      "gentle": 28,
+      "allusions": 8,
+      "realistic": 9,
+      "romantic": 2
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4887,
+    "N_vs_S": 0.3008,
+    "F_vs_T": 0.5578,
+    "P_vs_J": 0.6977,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

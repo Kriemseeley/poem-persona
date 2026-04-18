@@ -1,0 +1,148 @@
+{
+  "poet_id": "mei-yaochen",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.6566,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.0,
+      "negative": 0.4
+    },
+    "emotional_volatility": 0.4233,
+    "darkest_poems": [
+      "古意",
+      "陶者",
+      "考试毕登铨楼"
+    ],
+    "brightest_poems": [
+      "春寒",
+      "苏幕遮·草",
+      "汝坟贫女"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 4,
+      "solitary": 13,
+      "abstract": 16,
+      "nature_concrete": 38,
+      "emotion": 8,
+      "rational": 1,
+      "action_driven": 7,
+      "wandering": 15,
+      "dark": 20,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0292,
+      "solitary": 0.0949,
+      "abstract": 0.1168,
+      "nature_concrete": 0.2774,
+      "emotion": 0.0584,
+      "rational": 0.0073,
+      "action_driven": 0.0511,
+      "wandering": 0.1095,
+      "dark": 0.146,
+      "bright": 0.1095
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "雨",
+        "count": 5
+      },
+      {
+        "word": "归",
+        "count": 5
+      },
+      {
+        "word": "来",
+        "count": 5
+      },
+      {
+        "word": "冷",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "死",
+        "count": 4
+      },
+      {
+        "word": "春",
+        "count": 4
+      },
+      {
+        "word": "独",
+        "count": 3
+      },
+      {
+        "word": "孤",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "云",
+        "count": 3
+      },
+      {
+        "word": "花",
+        "count": 3
+      },
+      {
+        "word": "树",
+        "count": 3
+      },
+      {
+        "word": "复",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.2353,
+      "N_score": 0.2963,
+      "F_score": 0.8889,
+      "P_score": 0.6818
+    },
+    "dark_bright_ratio": 0.4286
+  },
+  "style": {
+    "total_chars": 764,
+    "heroic_score": 0.5,
+    "style_label": "兼融",
+    "allusion_density": 0.1309,
+    "realistic_score": 0.5625,
+    "romantic_score": 0.4375,
+    "raw_counts": {
+      "heroic": 9,
+      "gentle": 9,
+      "allusions": 1,
+      "realistic": 9,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3677,
+    "N_vs_S": 0.3669,
+    "F_vs_T": 0.8678,
+    "P_vs_J": 0.6818,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

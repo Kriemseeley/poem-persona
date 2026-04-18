@@ -1,0 +1,148 @@
+{
+  "poet_id": "陸龜蒙",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5759,
+    "sentiment_distribution": {
+      "positive": 0.56,
+      "neutral": 0.06,
+      "negative": 0.38
+    },
+    "emotional_volatility": 0.4201,
+    "darkest_poems": [
+      "奉和襲美太湖詩二十首 初入太湖",
+      "奉和襲美太湖詩二十首 太湖石",
+      "雜諷九首 四"
+    ],
+    "brightest_poems": [
+      "次幽獨君韻 二",
+      "村夜二篇 二",
+      "引泉詩"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 114,
+      "solitary": 132,
+      "abstract": 257,
+      "nature_concrete": 307,
+      "emotion": 121,
+      "rational": 105,
+      "action_driven": 102,
+      "wandering": 94,
+      "dark": 195,
+      "bright": 208
+    },
+    "imagery_ratios": {
+      "social": 0.0697,
+      "solitary": 0.0807,
+      "abstract": 0.1572,
+      "nature_concrete": 0.1878,
+      "emotion": 0.074,
+      "rational": 0.0642,
+      "action_driven": 0.0624,
+      "wandering": 0.0575,
+      "dark": 0.1193,
+      "bright": 0.1272
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 62
+      },
+      {
+        "word": "空",
+        "count": 58
+      },
+      {
+        "word": "清",
+        "count": 45
+      },
+      {
+        "word": "生",
+        "count": 41
+      },
+      {
+        "word": "日",
+        "count": 37
+      },
+      {
+        "word": "水",
+        "count": 36
+      },
+      {
+        "word": "明",
+        "count": 36
+      },
+      {
+        "word": "山",
+        "count": 32
+      },
+      {
+        "word": "苦",
+        "count": 32
+      },
+      {
+        "word": "真",
+        "count": 28
+      },
+      {
+        "word": "月",
+        "count": 28
+      },
+      {
+        "word": "魂",
+        "count": 27
+      },
+      {
+        "word": "寒",
+        "count": 25
+      },
+      {
+        "word": "客",
+        "count": 24
+      },
+      {
+        "word": "道",
+        "count": 24
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4634,
+      "N_score": 0.4557,
+      "F_score": 0.5354,
+      "P_score": 0.4796
+    },
+    "dark_bright_ratio": 0.5161
+  },
+  "style": {
+    "total_chars": 15398,
+    "heroic_score": 0.4313,
+    "style_label": "兼融",
+    "allusion_density": 0.3312,
+    "realistic_score": 0.4049,
+    "romantic_score": 0.5951,
+    "raw_counts": {
+      "heroic": 69,
+      "gentle": 91,
+      "allusions": 51,
+      "realistic": 66,
+      "romantic": 97
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4474,
+    "N_vs_S": 0.5254,
+    "F_vs_T": 0.6878,
+    "P_vs_J": 0.4796,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "INFJ"
+    }
+  }
+}

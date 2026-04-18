@@ -1,0 +1,148 @@
+{
+  "poet_id": "劉長卿",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6477,
+    "sentiment_distribution": {
+      "positive": 0.64,
+      "neutral": 0.04,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.375,
+    "darkest_poems": [
+      "得遇入京（伯三八一二）",
+      "夏口送屈突司直使湖南",
+      "逢雪宿芙蓉山主人"
+    ],
+    "brightest_poems": [
+      "相和歌辭 銅雀臺",
+      "和州留別穆郎中",
+      "代邊將有懷"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 71,
+      "solitary": 57,
+      "abstract": 59,
+      "nature_concrete": 238,
+      "emotion": 53,
+      "rational": 22,
+      "action_driven": 25,
+      "wandering": 75,
+      "dark": 110,
+      "bright": 90
+    },
+    "imagery_ratios": {
+      "social": 0.0887,
+      "solitary": 0.0712,
+      "abstract": 0.0737,
+      "nature_concrete": 0.2975,
+      "emotion": 0.0663,
+      "rational": 0.0275,
+      "action_driven": 0.0312,
+      "wandering": 0.0938,
+      "dark": 0.1375,
+      "bright": 0.1125
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 48
+      },
+      {
+        "word": "山",
+        "count": 44
+      },
+      {
+        "word": "客",
+        "count": 38
+      },
+      {
+        "word": "水",
+        "count": 33
+      },
+      {
+        "word": "寒",
+        "count": 31
+      },
+      {
+        "word": "心",
+        "count": 30
+      },
+      {
+        "word": "春",
+        "count": 25
+      },
+      {
+        "word": "日",
+        "count": 23
+      },
+      {
+        "word": "月",
+        "count": 22
+      },
+      {
+        "word": "落",
+        "count": 22
+      },
+      {
+        "word": "行",
+        "count": 18
+      },
+      {
+        "word": "同",
+        "count": 17
+      },
+      {
+        "word": "草",
+        "count": 17
+      },
+      {
+        "word": "去",
+        "count": 17
+      },
+      {
+        "word": "夜",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5547,
+      "N_score": 0.1987,
+      "F_score": 0.7067,
+      "P_score": 0.75
+    },
+    "dark_bright_ratio": 0.45
+  },
+  "style": {
+    "total_chars": 5003,
+    "heroic_score": 0.1731,
+    "style_label": "婉约",
+    "allusion_density": 0.6396,
+    "realistic_score": 0.8654,
+    "romantic_score": 0.1346,
+    "raw_counts": {
+      "heroic": 9,
+      "gentle": 43,
+      "allusions": 32,
+      "realistic": 45,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3639,
+    "N_vs_S": 0.1666,
+    "F_vs_T": 0.7284,
+    "P_vs_J": 0.75,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "libai",
+  "poem_count": 3940,
+  "sentiment": {
+    "poem_count_analyzed": 3940,
+    "avg_sentiment": 0.8531,
+    "sentiment_distribution": {
+      "positive": 0.8033,
+      "neutral": 0.003,
+      "negative": 0.1937
+    },
+    "emotional_volatility": 0.2834,
+    "darkest_poems": [
+      "采莲曲",
+      "侠客行",
+      "夏日山中"
+    ],
+    "brightest_poems": [
+      "赠从弟南平太守之遥二首",
+      "万愤词投魏郎中",
+      "豫章行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 3940,
+    "total_imagery_counts": {
+      "social": 8517,
+      "solitary": 7048,
+      "abstract": 10232,
+      "nature_concrete": 30389,
+      "emotion": 10110,
+      "rational": 3542,
+      "action_driven": 6991,
+      "wandering": 12199,
+      "dark": 9839,
+      "bright": 9942
+    },
+    "imagery_ratios": {
+      "social": 0.0783,
+      "solitary": 0.0648,
+      "abstract": 0.094,
+      "nature_concrete": 0.2793,
+      "emotion": 0.0929,
+      "rational": 0.0326,
+      "action_driven": 0.0643,
+      "wandering": 0.1121,
+      "dark": 0.0904,
+      "bright": 0.0914
+    },
+    "top_imagery_words": [
+      {
+        "word": "海",
+        "count": 4134
+      },
+      {
+        "word": "云",
+        "count": 3858
+      },
+      {
+        "word": "空",
+        "count": 3832
+      },
+      {
+        "word": "心",
+        "count": 3160
+      },
+      {
+        "word": "风",
+        "count": 3143
+      },
+      {
+        "word": "游",
+        "count": 3026
+      },
+      {
+        "word": "山",
+        "count": 2769
+      },
+      {
+        "word": "笑",
+        "count": 2354
+      },
+      {
+        "word": "明",
+        "count": 2311
+      },
+      {
+        "word": "草",
+        "count": 2259
+      },
+      {
+        "word": "月",
+        "count": 2056
+      },
+      {
+        "word": "去",
+        "count": 1955
+      },
+      {
+        "word": "行",
+        "count": 1932
+      },
+      {
+        "word": "来",
+        "count": 1624
+      },
+      {
+        "word": "日",
+        "count": 1622
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5472,
+      "N_score": 0.2519,
+      "F_score": 0.7406,
+      "P_score": 0.6357
+    },
+    "dark_bright_ratio": 0.5026
+  },
+  "style": {
+    "total_chars": 555421,
+    "heroic_score": 0.6079,
+    "style_label": "豪放",
+    "allusion_density": 0.7609,
+    "realistic_score": 0.3649,
+    "romantic_score": 0.6351,
+    "raw_counts": {
+      "heroic": 6563,
+      "gentle": 4234,
+      "allusions": 4226,
+      "realistic": 3879,
+      "romantic": 6751
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5776,
+    "N_vs_S": 0.4435,
+    "F_vs_T": 0.6537,
+    "P_vs_J": 0.6357,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

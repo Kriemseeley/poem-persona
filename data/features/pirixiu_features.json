@@ -1,0 +1,148 @@
+{
+  "poet_id": "pirixiu",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7856,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.2,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2882,
+    "darkest_poems": [
+      "春夕酒醒",
+      "汴河怀古二首",
+      "秋江晓望"
+    ],
+    "brightest_poems": [
+      "咏螃蟹呈浙西从事",
+      "橡媪叹",
+      "馆娃宫怀古五绝"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 3,
+      "abstract": 12,
+      "nature_concrete": 26,
+      "emotion": 5,
+      "rational": 11,
+      "action_driven": 8,
+      "wandering": 10,
+      "dark": 14,
+      "bright": 14
+    },
+    "imagery_ratios": {
+      "social": 0.0885,
+      "solitary": 0.0265,
+      "abstract": 0.1062,
+      "nature_concrete": 0.2301,
+      "emotion": 0.0442,
+      "rational": 0.0973,
+      "action_driven": 0.0708,
+      "wandering": 0.0885,
+      "dark": 0.1239,
+      "bright": 0.1239
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "香",
+        "count": 6
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "泪",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "事",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      },
+      {
+        "word": "客",
+        "count": 2
+      },
+      {
+        "word": "共",
+        "count": 2
+      },
+      {
+        "word": "笑",
+        "count": 2
+      },
+      {
+        "word": "论",
+        "count": 2
+      },
+      {
+        "word": "独",
+        "count": 2
+      },
+      {
+        "word": "道",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7692,
+      "N_score": 0.3158,
+      "F_score": 0.3125,
+      "P_score": 0.5556
+    },
+    "dark_bright_ratio": 0.5
+  },
+  "style": {
+    "total_chars": 688,
+    "heroic_score": 0.1333,
+    "style_label": "婉约",
+    "allusion_density": 0.7267,
+    "realistic_score": 0.3333,
+    "romantic_score": 0.6667,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 13,
+      "allusions": 5,
+      "realistic": 4,
+      "romantic": 8
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4512,
+    "N_vs_S": 0.4912,
+    "F_vs_T": 0.4445,
+    "P_vs_J": 0.5556,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

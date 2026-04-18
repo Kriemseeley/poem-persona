@@ -1,0 +1,148 @@
+{
+  "poet_id": "牟巘",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5307,
+    "sentiment_distribution": {
+      "positive": 0.5,
+      "neutral": 0.06,
+      "negative": 0.44
+    },
+    "emotional_volatility": 0.4336,
+    "darkest_poems": [
+      "文本心參政約游西山分韻得頂字",
+      "和無逸子敬獨姥山",
+      "真隠詩"
+    ],
+    "brightest_poems": [
+      "寄閻靜齋徐容齋二學士",
+      "送陳正德長慈湖",
+      "和孟能靜總管西莊閒居九日見招"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 204,
+      "solitary": 80,
+      "abstract": 209,
+      "nature_concrete": 333,
+      "emotion": 112,
+      "rational": 116,
+      "action_driven": 75,
+      "wandering": 161,
+      "dark": 155,
+      "bright": 297
+    },
+    "imagery_ratios": {
+      "social": 0.1171,
+      "solitary": 0.0459,
+      "abstract": 0.12,
+      "nature_concrete": 0.1912,
+      "emotion": 0.0643,
+      "rational": 0.0666,
+      "action_driven": 0.0431,
+      "wandering": 0.0924,
+      "dark": 0.089,
+      "bright": 0.1705
+    },
+    "top_imagery_words": [
+      {
+        "word": "生",
+        "count": 72
+      },
+      {
+        "word": "笑",
+        "count": 68
+      },
+      {
+        "word": "山",
+        "count": 58
+      },
+      {
+        "word": "苦",
+        "count": 56
+      },
+      {
+        "word": "心",
+        "count": 52
+      },
+      {
+        "word": "客",
+        "count": 48
+      },
+      {
+        "word": "日",
+        "count": 45
+      },
+      {
+        "word": "事",
+        "count": 45
+      },
+      {
+        "word": "空",
+        "count": 36
+      },
+      {
+        "word": "真",
+        "count": 35
+      },
+      {
+        "word": "行",
+        "count": 33
+      },
+      {
+        "word": "去",
+        "count": 30
+      },
+      {
+        "word": "好",
+        "count": 29
+      },
+      {
+        "word": "水",
+        "count": 26
+      },
+      {
+        "word": "同",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7183,
+      "N_score": 0.3856,
+      "F_score": 0.4912,
+      "P_score": 0.6822
+    },
+    "dark_bright_ratio": 0.6571
+  },
+  "style": {
+    "total_chars": 15971,
+    "heroic_score": 0.3937,
+    "style_label": "婉约",
+    "allusion_density": 0.3757,
+    "realistic_score": 0.4365,
+    "romantic_score": 0.5635,
+    "raw_counts": {
+      "heroic": 50,
+      "gentle": 77,
+      "allusions": 60,
+      "realistic": 55,
+      "romantic": 71
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.556,
+    "N_vs_S": 0.4746,
+    "F_vs_T": 0.6792,
+    "P_vs_J": 0.6822,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

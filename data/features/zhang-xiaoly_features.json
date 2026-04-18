@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-xiaoly",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8687,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2981,
+    "darkest_poems": [
+      "西江月·阻风山峰下",
+      "西江月·丹阳湖",
+      "浣溪沙·洞庭"
+    ],
+    "brightest_poems": [
+      "水调歌头·和庞佑父",
+      "水调歌头·金山观月",
+      "水调歌头·过岳阳楼作"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 14,
+      "solitary": 23,
+      "abstract": 15,
+      "nature_concrete": 70,
+      "emotion": 13,
+      "rational": 5,
+      "action_driven": 10,
+      "wandering": 22,
+      "dark": 29,
+      "bright": 24
+    },
+    "imagery_ratios": {
+      "social": 0.0622,
+      "solitary": 0.1022,
+      "abstract": 0.0667,
+      "nature_concrete": 0.3111,
+      "emotion": 0.0578,
+      "rational": 0.0222,
+      "action_driven": 0.0444,
+      "wandering": 0.0978,
+      "dark": 0.1289,
+      "bright": 0.1067
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 9
+      },
+      {
+        "word": "雪",
+        "count": 7
+      },
+      {
+        "word": "月",
+        "count": 7
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "明",
+        "count": 6
+      },
+      {
+        "word": "山",
+        "count": 5
+      },
+      {
+        "word": "湖",
+        "count": 5
+      },
+      {
+        "word": "海",
+        "count": 5
+      },
+      {
+        "word": "浪",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "冷",
+        "count": 4
+      },
+      {
+        "word": "梅",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "水",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3784,
+      "N_score": 0.1765,
+      "F_score": 0.7222,
+      "P_score": 0.6875
+    },
+    "dark_bright_ratio": 0.4528
+  },
+  "style": {
+    "total_chars": 1023,
+    "heroic_score": 0.48,
+    "style_label": "兼融",
+    "allusion_density": 0.4888,
+    "realistic_score": 0.087,
+    "romantic_score": 0.913,
+    "raw_counts": {
+      "heroic": 12,
+      "gentle": 13,
+      "allusions": 5,
+      "realistic": 2,
+      "romantic": 21
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4292,
+    "N_vs_S": 0.5448,
+    "F_vs_T": 0.6592,
+    "P_vs_J": 0.6875,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

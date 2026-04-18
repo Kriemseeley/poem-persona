@@ -1,0 +1,148 @@
+{
+  "poet_id": "chen-shidao",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7325,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.1,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3178,
+    "darkest_poems": [
+      "春怀示邻里",
+      "十七日观潮",
+      "示三子"
+    ],
+    "brightest_poems": [
+      "绝句·书当快意读易尽",
+      "九日寄秦觏",
+      "妾薄命·为曾南丰作"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 16,
+      "solitary": 5,
+      "abstract": 15,
+      "nature_concrete": 33,
+      "emotion": 10,
+      "rational": 4,
+      "action_driven": 3,
+      "wandering": 18,
+      "dark": 14,
+      "bright": 20
+    },
+    "imagery_ratios": {
+      "social": 0.1159,
+      "solitary": 0.0362,
+      "abstract": 0.1087,
+      "nature_concrete": 0.2391,
+      "emotion": 0.0725,
+      "rational": 0.029,
+      "action_driven": 0.0217,
+      "wandering": 0.1304,
+      "dark": 0.1014,
+      "bright": 0.1449
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 8
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "山",
+        "count": 5
+      },
+      {
+        "word": "寿",
+        "count": 5
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "雨",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "泪",
+        "count": 4
+      },
+      {
+        "word": "事",
+        "count": 4
+      },
+      {
+        "word": "舞",
+        "count": 3
+      },
+      {
+        "word": "清",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7619,
+      "N_score": 0.3125,
+      "F_score": 0.7143,
+      "P_score": 0.8571
+    },
+    "dark_bright_ratio": 0.5882
+  },
+  "style": {
+    "total_chars": 646,
+    "heroic_score": 0.1429,
+    "style_label": "婉约",
+    "allusion_density": 0.1548,
+    "realistic_score": 0.1667,
+    "romantic_score": 0.8333,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 12,
+      "allusions": 1,
+      "realistic": 1,
+      "romantic": 5
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4524,
+    "N_vs_S": 0.5729,
+    "F_vs_T": 0.675,
+    "P_vs_J": 0.8571,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

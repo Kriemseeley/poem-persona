@@ -1,0 +1,148 @@
+{
+  "poet_id": "liqingzhao",
+  "poem_count": 87,
+  "sentiment": {
+    "poem_count_analyzed": 87,
+    "avg_sentiment": 0.7876,
+    "sentiment_distribution": {
+      "positive": 0.7816,
+      "neutral": 0.069,
+      "negative": 0.1494
+    },
+    "emotional_volatility": 0.3206,
+    "darkest_poems": [
+      "南歌子·天上星河转",
+      "渔家傲·雪里已知春信至",
+      "孤雁儿·藤床纸帐朝眠起"
+    ],
+    "brightest_poems": [
+      "上枢密韩肖胄诗二首·其一",
+      "词论",
+      "上韩公枢密 其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 87,
+    "total_imagery_counts": {
+      "social": 140,
+      "solitary": 116,
+      "abstract": 199,
+      "nature_concrete": 401,
+      "emotion": 209,
+      "rational": 101,
+      "action_driven": 128,
+      "wandering": 184,
+      "dark": 213,
+      "bright": 250
+    },
+    "imagery_ratios": {
+      "social": 0.0721,
+      "solitary": 0.0598,
+      "abstract": 0.1025,
+      "nature_concrete": 0.2066,
+      "emotion": 0.1077,
+      "rational": 0.052,
+      "action_driven": 0.0659,
+      "wandering": 0.0948,
+      "dark": 0.1097,
+      "bright": 0.1288
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "春",
+        "count": 50
+      },
+      {
+        "word": "风",
+        "count": 49
+      },
+      {
+        "word": "花",
+        "count": 49
+      },
+      {
+        "word": "日",
+        "count": 47
+      },
+      {
+        "word": "来",
+        "count": 47
+      },
+      {
+        "word": "无",
+        "count": 41
+      },
+      {
+        "word": "月",
+        "count": 39
+      },
+      {
+        "word": "香",
+        "count": 36
+      },
+      {
+        "word": "生",
+        "count": 31
+      },
+      {
+        "word": "去",
+        "count": 29
+      },
+      {
+        "word": "云",
+        "count": 28
+      },
+      {
+        "word": "情",
+        "count": 27
+      },
+      {
+        "word": "水",
+        "count": 25
+      },
+      {
+        "word": "雨",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5469,
+      "N_score": 0.3317,
+      "F_score": 0.6742,
+      "P_score": 0.5897
+    },
+    "dark_bright_ratio": 0.54
+  },
+  "style": {
+    "total_chars": 11144,
+    "heroic_score": 0.1777,
+    "style_label": "婉约",
+    "allusion_density": 0.5384,
+    "realistic_score": 0.4895,
+    "romantic_score": 0.5105,
+    "raw_counts": {
+      "heroic": 51,
+      "gentle": 236,
+      "allusions": 60,
+      "realistic": 93,
+      "romantic": 97
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3623,
+    "N_vs_S": 0.4211,
+    "F_vs_T": 0.6577,
+    "P_vs_J": 0.5897,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

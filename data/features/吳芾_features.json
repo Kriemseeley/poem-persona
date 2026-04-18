@@ -1,0 +1,148 @@
+{
+  "poet_id": "吳芾",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6784,
+    "sentiment_distribution": {
+      "positive": 0.68,
+      "neutral": 0.08,
+      "negative": 0.24
+    },
+    "emotional_volatility": 0.3708,
+    "darkest_poems": [
+      "和陶始作鎮軍參軍經曲阿韵哭陳能之",
+      "機簡堂余里人也在方外三十年未識其面乾道己丑余帥豫章乃自圓通來謁與之款語連日忘疲不謂末法中有此龍象且喜余里之有人因其歸作詩以送之",
+      "有感"
+    ],
+    "brightest_poems": [
+      "夏日同官會飲白鶴寺雙瀑亭李道濟作詩紀事因次其韵",
+      "再和",
+      "和胡經仲中秋"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 117,
+      "solitary": 63,
+      "abstract": 147,
+      "nature_concrete": 227,
+      "emotion": 108,
+      "rational": 61,
+      "action_driven": 62,
+      "wandering": 102,
+      "dark": 102,
+      "bright": 163
+    },
+    "imagery_ratios": {
+      "social": 0.1016,
+      "solitary": 0.0547,
+      "abstract": 0.1276,
+      "nature_concrete": 0.197,
+      "emotion": 0.0938,
+      "rational": 0.053,
+      "action_driven": 0.0538,
+      "wandering": 0.0885,
+      "dark": 0.0885,
+      "bright": 0.1415
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 56
+      },
+      {
+        "word": "生",
+        "count": 44
+      },
+      {
+        "word": "山",
+        "count": 37
+      },
+      {
+        "word": "日",
+        "count": 37
+      },
+      {
+        "word": "空",
+        "count": 30
+      },
+      {
+        "word": "去",
+        "count": 30
+      },
+      {
+        "word": "清",
+        "count": 27
+      },
+      {
+        "word": "酒",
+        "count": 26
+      },
+      {
+        "word": "苦",
+        "count": 26
+      },
+      {
+        "word": "月",
+        "count": 24
+      },
+      {
+        "word": "明",
+        "count": 24
+      },
+      {
+        "word": "事",
+        "count": 23
+      },
+      {
+        "word": "行",
+        "count": 23
+      },
+      {
+        "word": "花",
+        "count": 22
+      },
+      {
+        "word": "笑",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.65,
+      "N_score": 0.393,
+      "F_score": 0.6391,
+      "P_score": 0.622
+    },
+    "dark_bright_ratio": 0.6151
+  },
+  "style": {
+    "total_chars": 10558,
+    "heroic_score": 0.2927,
+    "style_label": "婉约",
+    "allusion_density": 0.4357,
+    "realistic_score": 0.5833,
+    "romantic_score": 0.4167,
+    "raw_counts": {
+      "heroic": 24,
+      "gentle": 58,
+      "allusions": 46,
+      "realistic": 49,
+      "romantic": 35
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4714,
+    "N_vs_S": 0.4049,
+    "F_vs_T": 0.6904,
+    "P_vs_J": 0.622,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

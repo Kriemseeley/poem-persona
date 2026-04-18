@@ -1,0 +1,148 @@
+{
+  "poet_id": "huangtingjian",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.847,
+    "sentiment_distribution": {
+      "positive": 0.83,
+      "neutral": 0.07,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2743,
+    "darkest_poems": [
+      "次韵中玉水仙花二首",
+      "十二月十九日夜中发鄂渚晓泊汉阳亲旧携酒追送聊为短句",
+      "谒金门·示知命弟"
+    ],
+    "brightest_poems": [
+      "寄题安福李令爱竹堂",
+      "赠送张叔和",
+      "梦中和觞字韵"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 199,
+      "solitary": 111,
+      "abstract": 165,
+      "nature_concrete": 474,
+      "emotion": 116,
+      "rational": 69,
+      "action_driven": 74,
+      "wandering": 160,
+      "dark": 149,
+      "bright": 209
+    },
+    "imagery_ratios": {
+      "social": 0.1153,
+      "solitary": 0.0643,
+      "abstract": 0.0956,
+      "nature_concrete": 0.2746,
+      "emotion": 0.0672,
+      "rational": 0.04,
+      "action_driven": 0.0429,
+      "wandering": 0.0927,
+      "dark": 0.0863,
+      "bright": 0.1211
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 62
+      },
+      {
+        "word": "无",
+        "count": 54
+      },
+      {
+        "word": "山",
+        "count": 50
+      },
+      {
+        "word": "心",
+        "count": 46
+      },
+      {
+        "word": "雨",
+        "count": 39
+      },
+      {
+        "word": "花",
+        "count": 39
+      },
+      {
+        "word": "生",
+        "count": 38
+      },
+      {
+        "word": "水",
+        "count": 37
+      },
+      {
+        "word": "春",
+        "count": 37
+      },
+      {
+        "word": "日",
+        "count": 32
+      },
+      {
+        "word": "客",
+        "count": 30
+      },
+      {
+        "word": "酒",
+        "count": 29
+      },
+      {
+        "word": "来",
+        "count": 29
+      },
+      {
+        "word": "笑",
+        "count": 26
+      },
+      {
+        "word": "月",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6419,
+      "N_score": 0.2582,
+      "F_score": 0.627,
+      "P_score": 0.6838
+    },
+    "dark_bright_ratio": 0.5838
+  },
+  "style": {
+    "total_chars": 8754,
+    "heroic_score": 0.2597,
+    "style_label": "婉约",
+    "allusion_density": 0.4455,
+    "realistic_score": 0.4688,
+    "romantic_score": 0.5312,
+    "raw_counts": {
+      "heroic": 40,
+      "gentle": 114,
+      "allusions": 39,
+      "realistic": 60,
+      "romantic": 68
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4508,
+    "N_vs_S": 0.3947,
+    "F_vs_T": 0.5878,
+    "P_vs_J": 0.6838,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

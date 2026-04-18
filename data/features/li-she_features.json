@@ -1,0 +1,148 @@
+{
+  "poet_id": "li-she",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7616,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.275,
+    "darkest_poems": [
+      "重登滕王阁",
+      "柳枝词",
+      "再宿武关"
+    ],
+    "brightest_poems": [
+      "岳阳别张祜",
+      "牧童词",
+      "题鹤林寺僧舍"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 11,
+      "abstract": 9,
+      "nature_concrete": 41,
+      "emotion": 8,
+      "rational": 3,
+      "action_driven": 1,
+      "wandering": 10,
+      "dark": 9,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0855,
+      "solitary": 0.094,
+      "abstract": 0.0769,
+      "nature_concrete": 0.3504,
+      "emotion": 0.0684,
+      "rational": 0.0256,
+      "action_driven": 0.0085,
+      "wandering": 0.0855,
+      "dark": 0.0769,
+      "bright": 0.1282
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 6
+      },
+      {
+        "word": "生",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "虚",
+        "count": 4
+      },
+      {
+        "word": "日",
+        "count": 4
+      },
+      {
+        "word": "牛",
+        "count": 4
+      },
+      {
+        "word": "夜",
+        "count": 4
+      },
+      {
+        "word": "春",
+        "count": 4
+      },
+      {
+        "word": "竹",
+        "count": 3
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "村",
+        "count": 3
+      },
+      {
+        "word": "城",
+        "count": 2
+      },
+      {
+        "word": "笑",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4762,
+      "N_score": 0.18,
+      "F_score": 0.7273,
+      "P_score": 0.9091
+    },
+    "dark_bright_ratio": 0.625
+  },
+  "style": {
+    "total_chars": 552,
+    "heroic_score": 0.3846,
+    "style_label": "婉约",
+    "allusion_density": 0.1812,
+    "realistic_score": 0.4444,
+    "romantic_score": 0.5556,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 8,
+      "allusions": 1,
+      "realistic": 4,
+      "romantic": 5
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4304,
+    "N_vs_S": 0.3678,
+    "F_vs_T": 0.6386,
+    "P_vs_J": 0.9091,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "賀鑄",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6842,
+    "sentiment_distribution": {
+      "positive": 0.68,
+      "neutral": 0.03,
+      "negative": 0.29
+    },
+    "emotional_volatility": 0.3972,
+    "darkest_poems": [
+      "老鶴嘆",
+      "送鄂州刑獄掾王懋元功罷官還海陵兼簡金陵和上人",
+      "故鄴"
+    ],
+    "brightest_poems": [
+      "和杜仲觀青字詩二首  其一",
+      "和杜仲觀青字詩二首  其二",
+      "東畿舟居阻雪懷寄二三知舊三首  其三"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 184,
+      "solitary": 81,
+      "abstract": 121,
+      "nature_concrete": 337,
+      "emotion": 125,
+      "rational": 55,
+      "action_driven": 62,
+      "wandering": 163,
+      "dark": 133,
+      "bright": 190
+    },
+    "imagery_ratios": {
+      "social": 0.1268,
+      "solitary": 0.0558,
+      "abstract": 0.0834,
+      "nature_concrete": 0.2323,
+      "emotion": 0.0861,
+      "rational": 0.0379,
+      "action_driven": 0.0427,
+      "wandering": 0.1123,
+      "dark": 0.0917,
+      "bright": 0.1309
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 54
+      },
+      {
+        "word": "日",
+        "count": 54
+      },
+      {
+        "word": "客",
+        "count": 50
+      },
+      {
+        "word": "行",
+        "count": 46
+      },
+      {
+        "word": "生",
+        "count": 46
+      },
+      {
+        "word": "山",
+        "count": 38
+      },
+      {
+        "word": "清",
+        "count": 35
+      },
+      {
+        "word": "春",
+        "count": 34
+      },
+      {
+        "word": "月",
+        "count": 33
+      },
+      {
+        "word": "去",
+        "count": 31
+      },
+      {
+        "word": "明",
+        "count": 29
+      },
+      {
+        "word": "酒",
+        "count": 28
+      },
+      {
+        "word": "水",
+        "count": 28
+      },
+      {
+        "word": "流",
+        "count": 28
+      },
+      {
+        "word": "歌",
+        "count": 24
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6943,
+      "N_score": 0.2642,
+      "F_score": 0.6944,
+      "P_score": 0.7244
+    },
+    "dark_bright_ratio": 0.5882
+  },
+  "style": {
+    "total_chars": 13505,
+    "heroic_score": 0.2895,
+    "style_label": "婉约",
+    "allusion_density": 0.3628,
+    "realistic_score": 0.6475,
+    "romantic_score": 0.3525,
+    "raw_counts": {
+      "heroic": 44,
+      "gentle": 108,
+      "allusions": 49,
+      "realistic": 79,
+      "romantic": 43
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4919,
+    "N_vs_S": 0.3084,
+    "F_vs_T": 0.7444,
+    "P_vs_J": 0.7244,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

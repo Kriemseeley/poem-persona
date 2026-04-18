@@ -1,0 +1,148 @@
+{
+  "poet_id": "孫覿",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5094,
+    "sentiment_distribution": {
+      "positive": 0.46,
+      "neutral": 0.06,
+      "negative": 0.48
+    },
+    "emotional_volatility": 0.4166,
+    "darkest_poems": [
+      "余南遷次臨川奏廬陵道属聞盜掠高安新淦之間少留仙遊山道祠是時庭下木犀花盛開漫山皆大松一峰蒼然終日遊愒其下各賦詩一篇  其二",
+      "癸丑寒食曹山飯僧荐章淑人不勝悼往之懷書二詩於方丈屋壁  其一",
+      "置酒"
+    ],
+    "brightest_poems": [
+      "仙遊山九日歎逝二首  其一",
+      "遊東塔雨中夜歸二首  其一",
+      "癸丑寒食曹山飯僧荐章淑人不勝悼往之懷書二詩於方丈屋壁  其二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 120,
+      "solitary": 77,
+      "abstract": 105,
+      "nature_concrete": 215,
+      "emotion": 69,
+      "rational": 24,
+      "action_driven": 42,
+      "wandering": 94,
+      "dark": 116,
+      "bright": 122
+    },
+    "imagery_ratios": {
+      "social": 0.122,
+      "solitary": 0.0783,
+      "abstract": 0.1067,
+      "nature_concrete": 0.2185,
+      "emotion": 0.0701,
+      "rational": 0.0244,
+      "action_driven": 0.0427,
+      "wandering": 0.0955,
+      "dark": 0.1179,
+      "bright": 0.124
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 60
+      },
+      {
+        "word": "心",
+        "count": 46
+      },
+      {
+        "word": "客",
+        "count": 42
+      },
+      {
+        "word": "笑",
+        "count": 34
+      },
+      {
+        "word": "山",
+        "count": 32
+      },
+      {
+        "word": "生",
+        "count": 29
+      },
+      {
+        "word": "雨",
+        "count": 25
+      },
+      {
+        "word": "春",
+        "count": 25
+      },
+      {
+        "word": "夜",
+        "count": 23
+      },
+      {
+        "word": "日",
+        "count": 22
+      },
+      {
+        "word": "花",
+        "count": 21
+      },
+      {
+        "word": "行",
+        "count": 21
+      },
+      {
+        "word": "酒",
+        "count": 20
+      },
+      {
+        "word": "水",
+        "count": 17
+      },
+      {
+        "word": "去",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6091,
+      "N_score": 0.3281,
+      "F_score": 0.7419,
+      "P_score": 0.6912
+    },
+    "dark_bright_ratio": 0.5126
+  },
+  "style": {
+    "total_chars": 7077,
+    "heroic_score": 0.3529,
+    "style_label": "婉约",
+    "allusion_density": 0.1272,
+    "realistic_score": 0.5122,
+    "romantic_score": 0.4878,
+    "raw_counts": {
+      "heroic": 24,
+      "gentle": 44,
+      "allusions": 9,
+      "realistic": 42,
+      "romantic": 40
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.481,
+    "N_vs_S": 0.408,
+    "F_vs_T": 0.7875,
+    "P_vs_J": 0.6912,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

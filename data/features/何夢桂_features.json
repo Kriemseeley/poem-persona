@@ -1,0 +1,148 @@
+{
+  "poet_id": "何夢桂",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6203,
+    "sentiment_distribution": {
+      "positive": 0.61,
+      "neutral": 0.04,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.4249,
+    "darkest_poems": [
+      "和耜岩讚易傳來韻",
+      "飯牛歌爲胡子徽作",
+      "次山房韻古意四首  其一"
+    ],
+    "brightest_poems": [
+      "芸窗集畫圖",
+      "觀慈烏反哺",
+      "有客曰孤梅訪予於易庵孤山之下與之坐夜未半孤月在天笑謂孤梅曰維此山與月與子是三孤者爲不孤矣因相與釃酒更誦逋仙疏影暗香之句聲滿天地酒酣又從而歌之歌曰"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 105,
+      "solitary": 92,
+      "abstract": 294,
+      "nature_concrete": 355,
+      "emotion": 109,
+      "rational": 64,
+      "action_driven": 73,
+      "wandering": 117,
+      "dark": 221,
+      "bright": 160
+    },
+    "imagery_ratios": {
+      "social": 0.066,
+      "solitary": 0.0579,
+      "abstract": 0.1849,
+      "nature_concrete": 0.2233,
+      "emotion": 0.0686,
+      "rational": 0.0403,
+      "action_driven": 0.0459,
+      "wandering": 0.0736,
+      "dark": 0.139,
+      "bright": 0.1006
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 108
+      },
+      {
+        "word": "山",
+        "count": 70
+      },
+      {
+        "word": "空",
+        "count": 62
+      },
+      {
+        "word": "生",
+        "count": 61
+      },
+      {
+        "word": "水",
+        "count": 37
+      },
+      {
+        "word": "成",
+        "count": 37
+      },
+      {
+        "word": "化",
+        "count": 36
+      },
+      {
+        "word": "道",
+        "count": 35
+      },
+      {
+        "word": "石",
+        "count": 35
+      },
+      {
+        "word": "去",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 32
+      },
+      {
+        "word": "夜",
+        "count": 32
+      },
+      {
+        "word": "行",
+        "count": 31
+      },
+      {
+        "word": "苦",
+        "count": 28
+      },
+      {
+        "word": "落",
+        "count": 25
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.533,
+      "N_score": 0.453,
+      "F_score": 0.6301,
+      "P_score": 0.6158
+    },
+    "dark_bright_ratio": 0.4199
+  },
+  "style": {
+    "total_chars": 13432,
+    "heroic_score": 0.359,
+    "style_label": "婉约",
+    "allusion_density": 0.3648,
+    "realistic_score": 0.4254,
+    "romantic_score": 0.5746,
+    "raw_counts": {
+      "heroic": 28,
+      "gentle": 50,
+      "allusions": 49,
+      "realistic": 77,
+      "romantic": 104
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.446,
+    "N_vs_S": 0.5138,
+    "F_vs_T": 0.7399,
+    "P_vs_J": 0.6158,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "王庭珪",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5401,
+    "sentiment_distribution": {
+      "positive": 0.53,
+      "neutral": 0.04,
+      "negative": 0.43
+    },
+    "emotional_volatility": 0.4507,
+    "darkest_poems": [
+      "觀駱元直經進江南形勢圖",
+      "秋夜西園獨步",
+      "劉晞揚貧甚爨烟不屬而讀書不輟作詩遺之以激其志因敘其貧之所以然冀當塗有聞之者"
+    ],
+    "brightest_poems": [
+      "觀徐明叔畫湘西磨崖圖",
+      "江虞仲生日",
+      "送趙敏卿"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 126,
+      "solitary": 86,
+      "abstract": 115,
+      "nature_concrete": 321,
+      "emotion": 61,
+      "rational": 120,
+      "action_driven": 86,
+      "wandering": 87,
+      "dark": 130,
+      "bright": 204
+    },
+    "imagery_ratios": {
+      "social": 0.0943,
+      "solitary": 0.0644,
+      "abstract": 0.0861,
+      "nature_concrete": 0.2403,
+      "emotion": 0.0457,
+      "rational": 0.0898,
+      "action_driven": 0.0644,
+      "wandering": 0.0651,
+      "dark": 0.0973,
+      "bright": 0.1527
+    },
+    "top_imagery_words": [
+      {
+        "word": "生",
+        "count": 50
+      },
+      {
+        "word": "山",
+        "count": 46
+      },
+      {
+        "word": "空",
+        "count": 38
+      },
+      {
+        "word": "日",
+        "count": 34
+      },
+      {
+        "word": "笑",
+        "count": 30
+      },
+      {
+        "word": "夜",
+        "count": 29
+      },
+      {
+        "word": "落",
+        "count": 28
+      },
+      {
+        "word": "事",
+        "count": 27
+      },
+      {
+        "word": "清",
+        "count": 25
+      },
+      {
+        "word": "花",
+        "count": 25
+      },
+      {
+        "word": "明",
+        "count": 25
+      },
+      {
+        "word": "月",
+        "count": 24
+      },
+      {
+        "word": "名",
+        "count": 24
+      },
+      {
+        "word": "春",
+        "count": 24
+      },
+      {
+        "word": "行",
+        "count": 23
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5943,
+      "N_score": 0.2638,
+      "F_score": 0.337,
+      "P_score": 0.5029
+    },
+    "dark_bright_ratio": 0.6108
+  },
+  "style": {
+    "total_chars": 12646,
+    "heroic_score": 0.626,
+    "style_label": "豪放",
+    "allusion_density": 0.2926,
+    "realistic_score": 0.4161,
+    "romantic_score": 0.5839,
+    "raw_counts": {
+      "heroic": 77,
+      "gentle": 46,
+      "allusions": 37,
+      "realistic": 57,
+      "romantic": 80
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6101,
+    "N_vs_S": 0.4238,
+    "F_vs_T": 0.6192,
+    "P_vs_J": 0.5029,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

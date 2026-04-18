@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-hua",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 1.0,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0,
+    "darkest_poems": [
+      "情诗五首·其五",
+      "壮士篇",
+      "永怀赋"
+    ],
+    "brightest_poems": [
+      "情诗五首·其一",
+      "情诗五首·其三",
+      "博陵王宫侠曲二首 其二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 33,
+      "solitary": 25,
+      "abstract": 50,
+      "nature_concrete": 44,
+      "emotion": 31,
+      "rational": 15,
+      "action_driven": 30,
+      "wandering": 36,
+      "dark": 18,
+      "bright": 39
+    },
+    "imagery_ratios": {
+      "social": 0.1028,
+      "solitary": 0.0779,
+      "abstract": 0.1558,
+      "nature_concrete": 0.1371,
+      "emotion": 0.0966,
+      "rational": 0.0467,
+      "action_driven": 0.0935,
+      "wandering": 0.1121,
+      "dark": 0.0561,
+      "bright": 0.1215
+    },
+    "top_imagery_words": [
+      {
+        "word": "游",
+        "count": 18
+      },
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "无",
+        "count": 9
+      },
+      {
+        "word": "欢",
+        "count": 8
+      },
+      {
+        "word": "日",
+        "count": 8
+      },
+      {
+        "word": "生",
+        "count": 8
+      },
+      {
+        "word": "幽",
+        "count": 6
+      },
+      {
+        "word": "志",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "成",
+        "count": 6
+      },
+      {
+        "word": "清",
+        "count": 5
+      },
+      {
+        "word": "素",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "义",
+        "count": 4
+      },
+      {
+        "word": "虚",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.569,
+      "N_score": 0.5319,
+      "F_score": 0.6739,
+      "P_score": 0.5455
+    },
+    "dark_bright_ratio": 0.6842
+  },
+  "style": {
+    "total_chars": 2186,
+    "heroic_score": 0.4091,
+    "style_label": "兼融",
+    "allusion_density": 0.2287,
+    "realistic_score": 0.4545,
+    "romantic_score": 0.5455,
+    "raw_counts": {
+      "heroic": 18,
+      "gentle": 26,
+      "allusions": 5,
+      "realistic": 10,
+      "romantic": 12
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.489,
+    "N_vs_S": 0.5387,
+    "F_vs_T": 0.337,
+    "P_vs_J": 0.5455,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

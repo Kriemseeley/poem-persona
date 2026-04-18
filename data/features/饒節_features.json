@@ -1,0 +1,148 @@
+{
+  "poet_id": "饒節",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5797,
+    "sentiment_distribution": {
+      "positive": 0.54,
+      "neutral": 0.09,
+      "negative": 0.37
+    },
+    "emotional_volatility": 0.4266,
+    "darkest_poems": [
+      "阿智歌",
+      "次韵呂居仁送李商老兼簡李去言兄弟諸同參五首  其三",
+      "汪信民約諸人遊城南陳氏園不果"
+    ],
+    "brightest_poems": [
+      "元輝上人喜賦詩作東坡字蕭然有出塵之姿渠亦用韵有作且乞詩爲別因再次韵贈之",
+      "王信玉生日",
+      "題滄浪亭"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 132,
+      "solitary": 81,
+      "abstract": 187,
+      "nature_concrete": 297,
+      "emotion": 88,
+      "rational": 108,
+      "action_driven": 68,
+      "wandering": 133,
+      "dark": 164,
+      "bright": 180
+    },
+    "imagery_ratios": {
+      "social": 0.0918,
+      "solitary": 0.0563,
+      "abstract": 0.13,
+      "nature_concrete": 0.2065,
+      "emotion": 0.0612,
+      "rational": 0.0751,
+      "action_driven": 0.0473,
+      "wandering": 0.0925,
+      "dark": 0.114,
+      "bright": 0.1252
+    },
+    "top_imagery_words": [
+      {
+        "word": "生",
+        "count": 64
+      },
+      {
+        "word": "道",
+        "count": 58
+      },
+      {
+        "word": "山",
+        "count": 57
+      },
+      {
+        "word": "客",
+        "count": 50
+      },
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "苦",
+        "count": 38
+      },
+      {
+        "word": "行",
+        "count": 35
+      },
+      {
+        "word": "事",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 32
+      },
+      {
+        "word": "月",
+        "count": 32
+      },
+      {
+        "word": "夜",
+        "count": 26
+      },
+      {
+        "word": "落",
+        "count": 25
+      },
+      {
+        "word": "同",
+        "count": 22
+      },
+      {
+        "word": "笑",
+        "count": 22
+      },
+      {
+        "word": "流",
+        "count": 22
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6197,
+      "N_score": 0.3864,
+      "F_score": 0.449,
+      "P_score": 0.6617
+    },
+    "dark_bright_ratio": 0.5233
+  },
+  "style": {
+    "total_chars": 12617,
+    "heroic_score": 0.4421,
+    "style_label": "兼融",
+    "allusion_density": 0.4835,
+    "realistic_score": 0.521,
+    "romantic_score": 0.479,
+    "raw_counts": {
+      "heroic": 42,
+      "gentle": 53,
+      "allusions": 61,
+      "realistic": 62,
+      "romantic": 57
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5309,
+    "N_vs_S": 0.4327,
+    "F_vs_T": 0.6511,
+    "P_vs_J": 0.6617,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

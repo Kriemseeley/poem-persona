@@ -1,0 +1,148 @@
+{
+  "poet_id": "gaoshipian",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.9027,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.05,
+      "negative": 0.05
+    },
+    "emotional_volatility": 0.2248,
+    "darkest_poems": [
+      "送兵到蓟北",
+      "金城北楼",
+      "送魏八"
+    ],
+    "brightest_poems": [
+      "同群公秋登琴台",
+      "陪窦侍御灵云南亭宴诗得雷字",
+      "留别郑三、韦九兼洛下诸公"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 204,
+      "solitary": 135,
+      "abstract": 252,
+      "nature_concrete": 568,
+      "emotion": 217,
+      "rational": 159,
+      "action_driven": 158,
+      "wandering": 256,
+      "dark": 168,
+      "bright": 150
+    },
+    "imagery_ratios": {
+      "social": 0.09,
+      "solitary": 0.0596,
+      "abstract": 0.1112,
+      "nature_concrete": 0.2506,
+      "emotion": 0.0957,
+      "rational": 0.0701,
+      "action_driven": 0.0697,
+      "wandering": 0.1129,
+      "dark": 0.0741,
+      "bright": 0.0662
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 76
+      },
+      {
+        "word": "无",
+        "count": 69
+      },
+      {
+        "word": "山",
+        "count": 69
+      },
+      {
+        "word": "日",
+        "count": 62
+      },
+      {
+        "word": "空",
+        "count": 60
+      },
+      {
+        "word": "云",
+        "count": 59
+      },
+      {
+        "word": "风",
+        "count": 53
+      },
+      {
+        "word": "行",
+        "count": 42
+      },
+      {
+        "word": "客",
+        "count": 40
+      },
+      {
+        "word": "马",
+        "count": 37
+      },
+      {
+        "word": "战",
+        "count": 36
+      },
+      {
+        "word": "来",
+        "count": 36
+      },
+      {
+        "word": "事",
+        "count": 35
+      },
+      {
+        "word": "归",
+        "count": 35
+      },
+      {
+        "word": "道",
+        "count": 31
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6018,
+      "N_score": 0.3073,
+      "F_score": 0.5771,
+      "P_score": 0.6184
+    },
+    "dark_bright_ratio": 0.4717
+  },
+  "style": {
+    "total_chars": 11817,
+    "heroic_score": 0.4859,
+    "style_label": "兼融",
+    "allusion_density": 0.5416,
+    "realistic_score": 0.5556,
+    "romantic_score": 0.4444,
+    "raw_counts": {
+      "heroic": 138,
+      "gentle": 146,
+      "allusions": 64,
+      "realistic": 65,
+      "romantic": 52
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5438,
+    "N_vs_S": 0.3759,
+    "F_vs_T": 0.5133,
+    "P_vs_J": 0.6184,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "yuanzhen",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8763,
+    "sentiment_distribution": {
+      "positive": 0.88,
+      "neutral": 0.05,
+      "negative": 0.07
+    },
+    "emotional_volatility": 0.2535,
+    "darkest_poems": [
+      "岳阳楼",
+      "咏廿四气诗·大寒十二月中",
+      "使东川·江花落"
+    ],
+    "brightest_poems": [
+      "咏廿四气诗·立冬十月节",
+      "酬乐天江楼夜吟稹诗，因成三十韵",
+      "酬乐天寄蕲州簟"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 187,
+      "solitary": 95,
+      "abstract": 259,
+      "nature_concrete": 487,
+      "emotion": 215,
+      "rational": 103,
+      "action_driven": 113,
+      "wandering": 202,
+      "dark": 227,
+      "bright": 235
+    },
+    "imagery_ratios": {
+      "social": 0.0881,
+      "solitary": 0.0447,
+      "abstract": 0.122,
+      "nature_concrete": 0.2294,
+      "emotion": 0.1013,
+      "rational": 0.0485,
+      "action_driven": 0.0532,
+      "wandering": 0.0951,
+      "dark": 0.1069,
+      "bright": 0.1107
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 68
+      },
+      {
+        "word": "无",
+        "count": 55
+      },
+      {
+        "word": "日",
+        "count": 55
+      },
+      {
+        "word": "风",
+        "count": 48
+      },
+      {
+        "word": "花",
+        "count": 47
+      },
+      {
+        "word": "生",
+        "count": 39
+      },
+      {
+        "word": "来",
+        "count": 37
+      },
+      {
+        "word": "山",
+        "count": 36
+      },
+      {
+        "word": "云",
+        "count": 36
+      },
+      {
+        "word": "春",
+        "count": 33
+      },
+      {
+        "word": "月",
+        "count": 32
+      },
+      {
+        "word": "事",
+        "count": 32
+      },
+      {
+        "word": "行",
+        "count": 32
+      },
+      {
+        "word": "道",
+        "count": 30
+      },
+      {
+        "word": "魂",
+        "count": 30
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6631,
+      "N_score": 0.3472,
+      "F_score": 0.6761,
+      "P_score": 0.6413
+    },
+    "dark_bright_ratio": 0.5087
+  },
+  "style": {
+    "total_chars": 12343,
+    "heroic_score": 0.2756,
+    "style_label": "婉约",
+    "allusion_density": 0.478,
+    "realistic_score": 0.431,
+    "romantic_score": 0.569,
+    "raw_counts": {
+      "heroic": 62,
+      "gentle": 163,
+      "allusions": 59,
+      "realistic": 100,
+      "romantic": 132
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4694,
+    "N_vs_S": 0.4581,
+    "F_vs_T": 0.5916,
+    "P_vs_J": 0.6413,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

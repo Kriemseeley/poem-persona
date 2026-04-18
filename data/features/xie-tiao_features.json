@@ -1,0 +1,148 @@
+{
+  "poet_id": "xie-tiao",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9067,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.1,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1494,
+    "darkest_poems": [
+      "玉阶怨·夕殿下珠帘",
+      "观朝雨",
+      "入朝曲"
+    ],
+    "brightest_poems": [
+      "之宣城郡出新林浦向板桥",
+      "暂使下都夜发新林至京邑赠西府同僚",
+      "咏落梅"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 12,
+      "solitary": 3,
+      "abstract": 13,
+      "nature_concrete": 31,
+      "emotion": 11,
+      "rational": 6,
+      "action_driven": 11,
+      "wandering": 22,
+      "dark": 11,
+      "bright": 13
+    },
+    "imagery_ratios": {
+      "social": 0.0902,
+      "solitary": 0.0226,
+      "abstract": 0.0977,
+      "nature_concrete": 0.2331,
+      "emotion": 0.0827,
+      "rational": 0.0451,
+      "action_driven": 0.0827,
+      "wandering": 0.1654,
+      "dark": 0.0827,
+      "bright": 0.0977
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "归",
+        "count": 6
+      },
+      {
+        "word": "山",
+        "count": 5
+      },
+      {
+        "word": "云",
+        "count": 5
+      },
+      {
+        "word": "流",
+        "count": 5
+      },
+      {
+        "word": "欢",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "树",
+        "count": 3
+      },
+      {
+        "word": "鸟",
+        "count": 3
+      },
+      {
+        "word": "思",
+        "count": 3
+      },
+      {
+        "word": "复",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      },
+      {
+        "word": "新",
+        "count": 3
+      },
+      {
+        "word": "客",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8,
+      "N_score": 0.2955,
+      "F_score": 0.6471,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.5417
+  },
+  "style": {
+    "total_chars": 675,
+    "heroic_score": 0.2308,
+    "style_label": "婉约",
+    "allusion_density": 0.5926,
+    "realistic_score": 0.2,
+    "romantic_score": 0.8,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 20,
+      "allusions": 4,
+      "realistic": 1,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5154,
+    "N_vs_S": 0.5477,
+    "F_vs_T": 0.4729,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ENTP"
+    }
+  }
+}

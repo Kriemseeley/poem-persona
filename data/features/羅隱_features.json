@@ -1,0 +1,148 @@
+{
+  "poet_id": "羅隱",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5813,
+    "sentiment_distribution": {
+      "positive": 0.52,
+      "neutral": 0.11,
+      "negative": 0.37
+    },
+    "emotional_volatility": 0.4039,
+    "darkest_poems": [
+      "得宣州竇尚書書因投寄二首 一",
+      "鍾陵見楊秀才",
+      "鄭州獻盧舍人"
+    ],
+    "brightest_poems": [
+      "和淮南李司空同轉運員外",
+      "春中湘中題岳麓寺僧舍",
+      "籌筆驛"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 102,
+      "solitary": 40,
+      "abstract": 73,
+      "nature_concrete": 182,
+      "emotion": 107,
+      "rational": 59,
+      "action_driven": 35,
+      "wandering": 78,
+      "dark": 84,
+      "bright": 113
+    },
+    "imagery_ratios": {
+      "social": 0.1168,
+      "solitary": 0.0458,
+      "abstract": 0.0836,
+      "nature_concrete": 0.2085,
+      "emotion": 0.1226,
+      "rational": 0.0676,
+      "action_driven": 0.0401,
+      "wandering": 0.0893,
+      "dark": 0.0962,
+      "bright": 0.1294
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 40
+      },
+      {
+        "word": "事",
+        "count": 27
+      },
+      {
+        "word": "水",
+        "count": 26
+      },
+      {
+        "word": "山",
+        "count": 25
+      },
+      {
+        "word": "空",
+        "count": 24
+      },
+      {
+        "word": "日",
+        "count": 22
+      },
+      {
+        "word": "暖",
+        "count": 22
+      },
+      {
+        "word": "酒",
+        "count": 21
+      },
+      {
+        "word": "花",
+        "count": 19
+      },
+      {
+        "word": "愁",
+        "count": 19
+      },
+      {
+        "word": "去",
+        "count": 19
+      },
+      {
+        "word": "春",
+        "count": 19
+      },
+      {
+        "word": "生",
+        "count": 18
+      },
+      {
+        "word": "行",
+        "count": 17
+      },
+      {
+        "word": "流",
+        "count": 16
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7183,
+      "N_score": 0.2863,
+      "F_score": 0.6446,
+      "P_score": 0.6903
+    },
+    "dark_bright_ratio": 0.5736
+  },
+  "style": {
+    "total_chars": 6393,
+    "heroic_score": 0.217,
+    "style_label": "婉约",
+    "allusion_density": 0.219,
+    "realistic_score": 0.5333,
+    "romantic_score": 0.4667,
+    "raw_counts": {
+      "heroic": 23,
+      "gentle": 83,
+      "allusions": 14,
+      "realistic": 40,
+      "romantic": 35
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4677,
+    "N_vs_S": 0.3765,
+    "F_vs_T": 0.7262,
+    "P_vs_J": 0.6903,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

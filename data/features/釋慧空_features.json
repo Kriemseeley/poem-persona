@@ -1,0 +1,148 @@
+{
+  "poet_id": "釋慧空",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.4015,
+    "sentiment_distribution": {
+      "positive": 0.36,
+      "neutral": 0.04,
+      "negative": 0.6
+    },
+    "emotional_volatility": 0.3956,
+    "darkest_poems": [
+      "造橋道者並諸化土寫求  其三",
+      "病起",
+      "又用前韻送僧"
+    ],
+    "brightest_poems": [
+      "禪人求偈",
+      "寄支提禪師",
+      "圓悟禪師入滅說偈燒香"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 33,
+      "solitary": 21,
+      "abstract": 93,
+      "nature_concrete": 175,
+      "emotion": 25,
+      "rational": 20,
+      "action_driven": 34,
+      "wandering": 50,
+      "dark": 61,
+      "bright": 69
+    },
+    "imagery_ratios": {
+      "social": 0.0568,
+      "solitary": 0.0361,
+      "abstract": 0.1601,
+      "nature_concrete": 0.3012,
+      "emotion": 0.043,
+      "rational": 0.0344,
+      "action_driven": 0.0585,
+      "wandering": 0.0861,
+      "dark": 0.105,
+      "bright": 0.1188
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 50
+      },
+      {
+        "word": "空",
+        "count": 36
+      },
+      {
+        "word": "生",
+        "count": 23
+      },
+      {
+        "word": "法",
+        "count": 20
+      },
+      {
+        "word": "行",
+        "count": 19
+      },
+      {
+        "word": "心",
+        "count": 18
+      },
+      {
+        "word": "月",
+        "count": 15
+      },
+      {
+        "word": "笑",
+        "count": 14
+      },
+      {
+        "word": "落",
+        "count": 14
+      },
+      {
+        "word": "佛",
+        "count": 13
+      },
+      {
+        "word": "水",
+        "count": 13
+      },
+      {
+        "word": "海",
+        "count": 13
+      },
+      {
+        "word": "道",
+        "count": 12
+      },
+      {
+        "word": "同",
+        "count": 11
+      },
+      {
+        "word": "日",
+        "count": 11
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6111,
+      "N_score": 0.347,
+      "F_score": 0.5556,
+      "P_score": 0.5952
+    },
+    "dark_bright_ratio": 0.5308
+  },
+  "style": {
+    "total_chars": 4901,
+    "heroic_score": 0.5714,
+    "style_label": "兼融",
+    "allusion_density": 0.2448,
+    "realistic_score": 0.6122,
+    "romantic_score": 0.3878,
+    "raw_counts": {
+      "heroic": 16,
+      "gentle": 12,
+      "allusions": 12,
+      "realistic": 30,
+      "romantic": 19
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5913,
+    "N_vs_S": 0.3674,
+    "F_vs_T": 0.6734,
+    "P_vs_J": 0.5952,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

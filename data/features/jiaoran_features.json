@@ -1,0 +1,148 @@
+{
+  "poet_id": "jiaoran",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8413,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2755,
+    "darkest_poems": [
+      "答李季兰",
+      "九日与陆处士羽饮茶",
+      "秋晚宿破山寺"
+    ],
+    "brightest_poems": [
+      "送灵澈",
+      "饮茶歌诮崔石使君",
+      "寻陆鸿渐不遇"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 13,
+      "solitary": 13,
+      "abstract": 26,
+      "nature_concrete": 41,
+      "emotion": 15,
+      "rational": 2,
+      "action_driven": 4,
+      "wandering": 21,
+      "dark": 14,
+      "bright": 14
+    },
+    "imagery_ratios": {
+      "social": 0.0798,
+      "solitary": 0.0798,
+      "abstract": 0.1595,
+      "nature_concrete": 0.2515,
+      "emotion": 0.092,
+      "rational": 0.0123,
+      "action_driven": 0.0245,
+      "wandering": 0.1288,
+      "dark": 0.0859,
+      "bright": 0.0859
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "山",
+        "count": 7
+      },
+      {
+        "word": "无",
+        "count": 5
+      },
+      {
+        "word": "归",
+        "count": 5
+      },
+      {
+        "word": "饮",
+        "count": 4
+      },
+      {
+        "word": "道",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "雨",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "云",
+        "count": 4
+      },
+      {
+        "word": "苦",
+        "count": 4
+      },
+      {
+        "word": "去",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      },
+      {
+        "word": "清",
+        "count": 3
+      },
+      {
+        "word": "仙",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5,
+      "N_score": 0.3881,
+      "F_score": 0.8824,
+      "P_score": 0.84
+    },
+    "dark_bright_ratio": 0.5
+  },
+  "style": {
+    "total_chars": 535,
+    "heroic_score": 0.125,
+    "style_label": "婉约",
+    "allusion_density": 0.7477,
+    "realistic_score": 0.5714,
+    "romantic_score": 0.4286,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 7,
+      "allusions": 4,
+      "realistic": 8,
+      "romantic": 6
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3125,
+    "N_vs_S": 0.4083,
+    "F_vs_T": 0.7167,
+    "P_vs_J": 0.84,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

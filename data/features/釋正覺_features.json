@@ -1,0 +1,148 @@
+{
+  "poet_id": "釋正覺",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.3994,
+    "sentiment_distribution": {
+      "positive": 0.34,
+      "neutral": 0.1,
+      "negative": 0.56
+    },
+    "emotional_volatility": 0.3821,
+    "darkest_poems": [
+      "偈頌七十八首  其三二",
+      "偈頌七十八首  其三九",
+      "偈頌七十八首  其六一"
+    ],
+    "brightest_poems": [
+      "頌古一百則  其三",
+      "偈頌七十八首  其二○",
+      "偈頌七十八首  其五五"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 41,
+      "solitary": 37,
+      "abstract": 127,
+      "nature_concrete": 154,
+      "emotion": 37,
+      "rational": 55,
+      "action_driven": 54,
+      "wandering": 45,
+      "dark": 95,
+      "bright": 113
+    },
+    "imagery_ratios": {
+      "social": 0.0541,
+      "solitary": 0.0488,
+      "abstract": 0.1675,
+      "nature_concrete": 0.2032,
+      "emotion": 0.0488,
+      "rational": 0.0726,
+      "action_driven": 0.0712,
+      "wandering": 0.0594,
+      "dark": 0.1253,
+      "bright": 0.1491
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 44
+      },
+      {
+        "word": "明",
+        "count": 38
+      },
+      {
+        "word": "功",
+        "count": 36
+      },
+      {
+        "word": "空",
+        "count": 30
+      },
+      {
+        "word": "月",
+        "count": 25
+      },
+      {
+        "word": "山",
+        "count": 24
+      },
+      {
+        "word": "生",
+        "count": 23
+      },
+      {
+        "word": "水",
+        "count": 20
+      },
+      {
+        "word": "夜",
+        "count": 19
+      },
+      {
+        "word": "成",
+        "count": 18
+      },
+      {
+        "word": "同",
+        "count": 16
+      },
+      {
+        "word": "法",
+        "count": 16
+      },
+      {
+        "word": "去",
+        "count": 16
+      },
+      {
+        "word": "光",
+        "count": 16
+      },
+      {
+        "word": "道",
+        "count": 15
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5256,
+      "N_score": 0.452,
+      "F_score": 0.4022,
+      "P_score": 0.4545
+    },
+    "dark_bright_ratio": 0.5433
+  },
+  "style": {
+    "total_chars": 5276,
+    "heroic_score": 0.4516,
+    "style_label": "兼融",
+    "allusion_density": 0.2654,
+    "realistic_score": 0.4706,
+    "romantic_score": 0.5294,
+    "raw_counts": {
+      "heroic": 14,
+      "gentle": 17,
+      "allusions": 14,
+      "realistic": 32,
+      "romantic": 36
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4886,
+    "N_vs_S": 0.4907,
+    "F_vs_T": 0.5832,
+    "P_vs_J": 0.4545,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ISFJ"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "wangbo",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9692,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0614,
+    "darkest_poems": [
+      "蜀中九日",
+      "咏风",
+      "送杜少府之任蜀州"
+    ],
+    "brightest_poems": [
+      "别薛华",
+      "秋夜长",
+      "落花落"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 38,
+      "solitary": 15,
+      "abstract": 25,
+      "nature_concrete": 84,
+      "emotion": 23,
+      "rational": 5,
+      "action_driven": 15,
+      "wandering": 25,
+      "dark": 40,
+      "bright": 35
+    },
+    "imagery_ratios": {
+      "social": 0.1246,
+      "solitary": 0.0492,
+      "abstract": 0.082,
+      "nature_concrete": 0.2754,
+      "emotion": 0.0754,
+      "rational": 0.0164,
+      "action_driven": 0.0492,
+      "wandering": 0.082,
+      "dark": 0.1311,
+      "bright": 0.1148
+    },
+    "top_imagery_words": [
+      {
+        "word": "云",
+        "count": 14
+      },
+      {
+        "word": "落",
+        "count": 12
+      },
+      {
+        "word": "山",
+        "count": 11
+      },
+      {
+        "word": "无",
+        "count": 9
+      },
+      {
+        "word": "花",
+        "count": 9
+      },
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "水",
+        "count": 7
+      },
+      {
+        "word": "日",
+        "count": 7
+      },
+      {
+        "word": "欢",
+        "count": 6
+      },
+      {
+        "word": "游",
+        "count": 6
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "清",
+        "count": 5
+      },
+      {
+        "word": "雨",
+        "count": 5
+      },
+      {
+        "word": "月",
+        "count": 5
+      },
+      {
+        "word": "流",
+        "count": 5
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.717,
+      "N_score": 0.2294,
+      "F_score": 0.8214,
+      "P_score": 0.625
+    },
+    "dark_bright_ratio": 0.4667
+  },
+  "style": {
+    "total_chars": 1693,
+    "heroic_score": 0.3056,
+    "style_label": "婉约",
+    "allusion_density": 0.3544,
+    "realistic_score": 0.2414,
+    "romantic_score": 0.7586,
+    "raw_counts": {
+      "heroic": 11,
+      "gentle": 25,
+      "allusions": 6,
+      "realistic": 7,
+      "romantic": 22
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5113,
+    "N_vs_S": 0.494,
+    "F_vs_T": 0.4721,
+    "P_vs_J": 0.625,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ESTP"
+    }
+  }
+}

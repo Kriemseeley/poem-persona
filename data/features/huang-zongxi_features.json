@@ -1,0 +1,148 @@
+{
+  "poet_id": "huang-zongxi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.837,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.2854,
+    "darkest_poems": [
+      "寻张司马墓",
+      "山居杂咏",
+      "卧病旬日未已，闲书所感（二首选一）"
+    ],
+    "brightest_poems": [
+      "过云木冰记",
+      "柳敬亭传",
+      "苍水"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 29,
+      "solitary": 16,
+      "abstract": 83,
+      "nature_concrete": 61,
+      "emotion": 31,
+      "rational": 53,
+      "action_driven": 33,
+      "wandering": 27,
+      "dark": 42,
+      "bright": 40
+    },
+    "imagery_ratios": {
+      "social": 0.0699,
+      "solitary": 0.0386,
+      "abstract": 0.2,
+      "nature_concrete": 0.147,
+      "emotion": 0.0747,
+      "rational": 0.1277,
+      "action_driven": 0.0795,
+      "wandering": 0.0651,
+      "dark": 0.1012,
+      "bright": 0.0964
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 28
+      },
+      {
+        "word": "业",
+        "count": 26
+      },
+      {
+        "word": "生",
+        "count": 13
+      },
+      {
+        "word": "道",
+        "count": 12
+      },
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "利",
+        "count": 11
+      },
+      {
+        "word": "客",
+        "count": 10
+      },
+      {
+        "word": "山",
+        "count": 10
+      },
+      {
+        "word": "空",
+        "count": 8
+      },
+      {
+        "word": "情",
+        "count": 8
+      },
+      {
+        "word": "云",
+        "count": 7
+      },
+      {
+        "word": "来",
+        "count": 6
+      },
+      {
+        "word": "死",
+        "count": 6
+      },
+      {
+        "word": "明",
+        "count": 6
+      },
+      {
+        "word": "石",
+        "count": 5
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6444,
+      "N_score": 0.5764,
+      "F_score": 0.369,
+      "P_score": 0.45
+    },
+    "dark_bright_ratio": 0.4878
+  },
+  "style": {
+    "total_chars": 3139,
+    "heroic_score": 0.4,
+    "style_label": "兼融",
+    "allusion_density": 0.7646,
+    "realistic_score": 0.5714,
+    "romantic_score": 0.4286,
+    "raw_counts": {
+      "heroic": 10,
+      "gentle": 15,
+      "allusions": 24,
+      "realistic": 16,
+      "romantic": 12
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5222,
+    "N_vs_S": 0.5025,
+    "F_vs_T": 0.4699,
+    "P_vs_J": 0.45,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ENTJ"
+    }
+  }
+}

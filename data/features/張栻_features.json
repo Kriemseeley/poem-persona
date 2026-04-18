@@ -1,0 +1,148 @@
+{
+  "poet_id": "張栻",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6581,
+    "sentiment_distribution": {
+      "positive": 0.63,
+      "neutral": 0.07,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.378,
+    "darkest_poems": [
+      "詩送元晦尊兄",
+      "送然姪西歸二首  其二",
+      "路出祝融背仰見上封寺遂登絕頂"
+    ],
+    "brightest_poems": [
+      "過乖崖堂",
+      "湖南參議宋與道奉祠歸崇安里中賦此以別",
+      "嚴慶胄射策南歸迂途相訪六月二十有一日同遊城南書院論文鼓琴煮茶烹鮮徘徊湖上薄莫乃歸明日作別書此爲贈"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 153,
+      "solitary": 101,
+      "abstract": 136,
+      "nature_concrete": 249,
+      "emotion": 93,
+      "rational": 83,
+      "action_driven": 73,
+      "wandering": 109,
+      "dark": 82,
+      "bright": 131
+    },
+    "imagery_ratios": {
+      "social": 0.1264,
+      "solitary": 0.0835,
+      "abstract": 0.1124,
+      "nature_concrete": 0.2058,
+      "emotion": 0.0769,
+      "rational": 0.0686,
+      "action_driven": 0.0603,
+      "wandering": 0.0901,
+      "dark": 0.0678,
+      "bright": 0.1083
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "山",
+        "count": 48
+      },
+      {
+        "word": "日",
+        "count": 36
+      },
+      {
+        "word": "空",
+        "count": 30
+      },
+      {
+        "word": "行",
+        "count": 28
+      },
+      {
+        "word": "清",
+        "count": 25
+      },
+      {
+        "word": "客",
+        "count": 24
+      },
+      {
+        "word": "功",
+        "count": 24
+      },
+      {
+        "word": "笑",
+        "count": 22
+      },
+      {
+        "word": "事",
+        "count": 22
+      },
+      {
+        "word": "新",
+        "count": 22
+      },
+      {
+        "word": "同",
+        "count": 20
+      },
+      {
+        "word": "水",
+        "count": 20
+      },
+      {
+        "word": "苦",
+        "count": 20
+      },
+      {
+        "word": "生",
+        "count": 19
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6024,
+      "N_score": 0.3532,
+      "F_score": 0.5284,
+      "P_score": 0.5989
+    },
+    "dark_bright_ratio": 0.615
+  },
+  "style": {
+    "total_chars": 10635,
+    "heroic_score": 0.2474,
+    "style_label": "婉约",
+    "allusion_density": 0.4984,
+    "realistic_score": 0.56,
+    "romantic_score": 0.44,
+    "raw_counts": {
+      "heroic": 24,
+      "gentle": 73,
+      "allusions": 53,
+      "realistic": 42,
+      "romantic": 33
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4249,
+    "N_vs_S": 0.3966,
+    "F_vs_T": 0.6422,
+    "P_vs_J": 0.5989,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

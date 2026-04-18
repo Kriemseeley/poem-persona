@@ -1,0 +1,148 @@
+{
+  "poet_id": "kong-rong",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9285,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.1919,
+    "darkest_poems": [
+      "诗",
+      "临终诗",
+      "六言诗"
+    ],
+    "brightest_poems": [
+      "离合郡姓名字诗",
+      "杂诗",
+      "六言诗"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 18,
+      "solitary": 15,
+      "abstract": 33,
+      "nature_concrete": 25,
+      "emotion": 34,
+      "rational": 22,
+      "action_driven": 17,
+      "wandering": 34,
+      "dark": 22,
+      "bright": 32
+    },
+    "imagery_ratios": {
+      "social": 0.0714,
+      "solitary": 0.0595,
+      "abstract": 0.131,
+      "nature_concrete": 0.0992,
+      "emotion": 0.1349,
+      "rational": 0.0873,
+      "action_driven": 0.0675,
+      "wandering": 0.1349,
+      "dark": 0.0873,
+      "bright": 0.127
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 14
+      },
+      {
+        "word": "生",
+        "count": 10
+      },
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "苦",
+        "count": 8
+      },
+      {
+        "word": "日",
+        "count": 7
+      },
+      {
+        "word": "客",
+        "count": 6
+      },
+      {
+        "word": "魂",
+        "count": 6
+      },
+      {
+        "word": "归",
+        "count": 6
+      },
+      {
+        "word": "孤",
+        "count": 5
+      },
+      {
+        "word": "孝",
+        "count": 5
+      },
+      {
+        "word": "来",
+        "count": 5
+      },
+      {
+        "word": "行",
+        "count": 5
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "岩",
+        "count": 4
+      },
+      {
+        "word": "道",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5455,
+      "N_score": 0.569,
+      "F_score": 0.6071,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.5926
+  },
+  "style": {
+    "total_chars": 1659,
+    "heroic_score": 0.25,
+    "style_label": "婉约",
+    "allusion_density": 0.6028,
+    "realistic_score": 0.2632,
+    "romantic_score": 0.7368,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 15,
+      "allusions": 10,
+      "realistic": 5,
+      "romantic": 14
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3977,
+    "N_vs_S": 0.6529,
+    "F_vs_T": 0.4954,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhangji",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8346,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.2848,
+    "darkest_poems": [
+      "成都曲",
+      "蓟北旅思",
+      "秋思"
+    ],
+    "brightest_poems": [
+      "征妇怨",
+      "没蕃故人",
+      "节妇吟寄东平李司空师道"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 18,
+      "solitary": 5,
+      "abstract": 14,
+      "nature_concrete": 24,
+      "emotion": 13,
+      "rational": 2,
+      "action_driven": 3,
+      "wandering": 14,
+      "dark": 10,
+      "bright": 13
+    },
+    "imagery_ratios": {
+      "social": 0.1552,
+      "solitary": 0.0431,
+      "abstract": 0.1207,
+      "nature_concrete": 0.2069,
+      "emotion": 0.1121,
+      "rational": 0.0172,
+      "action_driven": 0.0259,
+      "wandering": 0.1207,
+      "dark": 0.0862,
+      "bright": 0.1121
+    },
+    "top_imagery_words": [
+      {
+        "word": "城",
+        "count": 7
+      },
+      {
+        "word": "客",
+        "count": 6
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 5
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "明",
+        "count": 4
+      },
+      {
+        "word": "无人",
+        "count": 3
+      },
+      {
+        "word": "魂",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "行",
+        "count": 3
+      },
+      {
+        "word": "死",
+        "count": 3
+      },
+      {
+        "word": "生",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7826,
+      "N_score": 0.3684,
+      "F_score": 0.8667,
+      "P_score": 0.8235
+    },
+    "dark_bright_ratio": 0.5652
+  },
+  "style": {
+    "total_chars": 599,
+    "heroic_score": 0.4545,
+    "style_label": "兼融",
+    "allusion_density": 0.6678,
+    "realistic_score": 0.5714,
+    "romantic_score": 0.4286,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 6,
+      "allusions": 4,
+      "realistic": 8,
+      "romantic": 6
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6185,
+    "N_vs_S": 0.3985,
+    "F_vs_T": 0.7182,
+    "P_vs_J": 0.8235,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

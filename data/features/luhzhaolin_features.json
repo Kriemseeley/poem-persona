@@ -1,0 +1,148 @@
+{
+  "poet_id": "luhzhaolin",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8744,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2449,
+    "darkest_poems": [
+      "梅花落",
+      "曲池荷",
+      "赤谷安禅师塔"
+    ],
+    "brightest_poems": [
+      "元日述怀",
+      "长安古意",
+      "行路难"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 39,
+      "solitary": 15,
+      "abstract": 17,
+      "nature_concrete": 81,
+      "emotion": 11,
+      "rational": 5,
+      "action_driven": 6,
+      "wandering": 37,
+      "dark": 19,
+      "bright": 29
+    },
+    "imagery_ratios": {
+      "social": 0.1506,
+      "solitary": 0.0579,
+      "abstract": 0.0656,
+      "nature_concrete": 0.3127,
+      "emotion": 0.0425,
+      "rational": 0.0193,
+      "action_driven": 0.0232,
+      "wandering": 0.1429,
+      "dark": 0.0734,
+      "bright": 0.112
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 11
+      },
+      {
+        "word": "来",
+        "count": 9
+      },
+      {
+        "word": "客",
+        "count": 8
+      },
+      {
+        "word": "游",
+        "count": 8
+      },
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "山",
+        "count": 7
+      },
+      {
+        "word": "日",
+        "count": 7
+      },
+      {
+        "word": "云",
+        "count": 6
+      },
+      {
+        "word": "春",
+        "count": 6
+      },
+      {
+        "word": "舞",
+        "count": 5
+      },
+      {
+        "word": "无",
+        "count": 5
+      },
+      {
+        "word": "月",
+        "count": 5
+      },
+      {
+        "word": "去",
+        "count": 5
+      },
+      {
+        "word": "生",
+        "count": 5
+      },
+      {
+        "word": "酒",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7222,
+      "N_score": 0.1735,
+      "F_score": 0.6875,
+      "P_score": 0.8605
+    },
+    "dark_bright_ratio": 0.6042
+  },
+  "style": {
+    "total_chars": 1348,
+    "heroic_score": 0.2979,
+    "style_label": "婉约",
+    "allusion_density": 0.5935,
+    "realistic_score": 0.0741,
+    "romantic_score": 0.9259,
+    "raw_counts": {
+      "heroic": 14,
+      "gentle": 33,
+      "allusions": 8,
+      "realistic": 2,
+      "romantic": 25
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5101,
+    "N_vs_S": 0.5497,
+    "F_vs_T": 0.5887,
+    "P_vs_J": 0.8605,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ENFP"
+    }
+  }
+}

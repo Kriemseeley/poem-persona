@@ -1,0 +1,2272 @@
+{
+  "metadata": {
+    "description": "诗人分层配置：Tier1=核心深度分析，Tier2=标准分析，Tier3=浅层标注",
+    "tier1_count": 50,
+    "tier2_count": 150,
+    "tier3_note": "其余诗人从古诗文网动态爬取"
+  },
+  "tier1": [
+    {
+      "id": "libai",
+      "name": "李白",
+      "dynasty": "唐",
+      "style": "浪漫主义",
+      "note": "诗仙，豪放飘逸"
+    },
+    {
+      "id": "dufu",
+      "name": "杜甫",
+      "dynasty": "唐",
+      "style": "现实主义",
+      "note": "诗圣，忧国忧民"
+    },
+    {
+      "id": "sushi",
+      "name": "苏轼",
+      "dynasty": "宋",
+      "style": "豪放词",
+      "note": "豪放派代表，旷达自适"
+    },
+    {
+      "id": "liqingzhao",
+      "name": "李清照",
+      "dynasty": "宋",
+      "style": "婉约词",
+      "note": "词中婉约第一"
+    },
+    {
+      "id": "taoyuanming",
+      "name": "陶渊明",
+      "dynasty": "晋",
+      "style": "田园诗",
+      "note": "隐逸田园，躬耕自足"
+    },
+    {
+      "id": "xinjiqji",
+      "name": "辛弃疾",
+      "dynasty": "宋",
+      "style": "豪放词",
+      "note": "豪放悲壮，壮志难酬"
+    },
+    {
+      "id": "wangwei",
+      "name": "王维",
+      "dynasty": "唐",
+      "style": "山水田园",
+      "note": "诗佛，禅意山水"
+    },
+    {
+      "id": "baijuyi",
+      "name": "白居易",
+      "dynasty": "唐",
+      "style": "现实主义",
+      "note": "平易近人，关注民生"
+    },
+    {
+      "id": "hanyu",
+      "name": "韩愈",
+      "dynasty": "唐",
+      "style": "散文化诗",
+      "note": "文起八代之衰"
+    },
+    {
+      "id": "liuzonggyuan",
+      "name": "柳宗元",
+      "dynasty": "唐",
+      "style": "山水散文",
+      "note": "贬谪诗人，寄情山水"
+    },
+    {
+      "id": "menghaoran",
+      "name": "孟浩然",
+      "dynasty": "唐",
+      "style": "山水田园",
+      "note": "隐逸不仕，山水清逸"
+    },
+    {
+      "id": "wangchangling",
+      "name": "王昌龄",
+      "dynasty": "唐",
+      "style": "边塞诗",
+      "note": "七绝圣手，边塞豪迈"
+    },
+    {
+      "id": "gaoshipian",
+      "name": "高适",
+      "dynasty": "唐",
+      "style": "边塞诗",
+      "note": "边塞功名，悲慨豪放"
+    },
+    {
+      "id": "censheng",
+      "name": "岑参",
+      "dynasty": "唐",
+      "style": "边塞诗",
+      "note": "奇丽浪漫，边塞奇景"
+    },
+    {
+      "id": "wangzhihuan",
+      "name": "王之涣",
+      "dynasty": "唐",
+      "style": "边塞诗",
+      "note": "登颧雀楼，气象开阔"
+    },
+    {
+      "id": "lidu",
+      "name": "李贺",
+      "dynasty": "唐",
+      "style": "浪漫主义",
+      "note": "诗鬼，奇幻诡谲"
+    },
+    {
+      "id": "dumumu",
+      "name": "杜牧",
+      "dynasty": "唐",
+      "style": "晚唐风格",
+      "note": "小杜，俊爽豪健"
+    },
+    {
+      "id": "lishangyin",
+      "name": "李商隐",
+      "dynasty": "唐",
+      "style": "晚唐风格",
+      "note": "朦胧缠绵，无题诗"
+    },
+    {
+      "id": "yuanzhen",
+      "name": "元稹",
+      "dynasty": "唐",
+      "style": "现实主义",
+      "note": "悼亡诗，与白居易并称"
+    },
+    {
+      "id": "weizhangwu",
+      "name": "韦应物",
+      "dynasty": "唐",
+      "style": "山水田园",
+      "note": "清淡闲适，韦苏州"
+    },
+    {
+      "id": "liyuwang",
+      "name": "李煜",
+      "dynasty": "五代",
+      "style": "婉约词",
+      "note": "亡国之君，词中绝唱"
+    },
+    {
+      "id": "yangshu",
+      "name": "晏殊",
+      "dynasty": "宋",
+      "style": "婉约词",
+      "note": "富贵词人，闲雅清丽"
+    },
+    {
+      "id": "ouyanxiu",
+      "name": "欧阳修",
+      "dynasty": "宋",
+      "style": "婉约+豪放",
+      "note": "醉翁，北宋文宗"
+    },
+    {
+      "id": "yangjidao",
+      "name": "晏几道",
+      "dynasty": "宋",
+      "style": "婉约词",
+      "note": "小晏，情真意切"
+    },
+    {
+      "id": "liuyong",
+      "name": "柳永",
+      "dynasty": "宋",
+      "style": "婉约词",
+      "note": "慢词大家，市井风情"
+    },
+    {
+      "id": "zhoubangyuan",
+      "name": "周邦彦",
+      "dynasty": "宋",
+      "style": "格律词",
+      "note": "词中老杜，音律精工"
+    },
+    {
+      "id": "qinjuan",
+      "name": "秦观",
+      "dynasty": "宋",
+      "style": "婉约词",
+      "note": "苏门四学士，哀婉清丽"
+    },
+    {
+      "id": "huangtingjian",
+      "name": "黄庭坚",
+      "dynasty": "宋",
+      "style": "江西诗派",
+      "note": "苏门四学士，奇峭生拗"
+    },
+    {
+      "id": "luyou",
+      "name": "陆游",
+      "dynasty": "宋",
+      "style": "豪放+爱国",
+      "note": "南宋爱国诗人第一"
+    },
+    {
+      "id": "zhupuqia",
+      "name": "朱淑真",
+      "dynasty": "宋",
+      "style": "婉约词",
+      "note": "女词人，情感细腻"
+    },
+    {
+      "id": "wuwen",
+      "name": "吴文英",
+      "dynasty": "宋",
+      "style": "格律词",
+      "note": "梦窗，密丽典雅"
+    },
+    {
+      "id": "jiangkui",
+      "name": "姜夔",
+      "dynasty": "宋",
+      "style": "清雅词",
+      "note": "白石，清虚骚雅"
+    },
+    {
+      "id": "liubingzhong",
+      "name": "刘过",
+      "dynasty": "宋",
+      "style": "豪放词",
+      "note": "辛派词人，豪放悲慨"
+    },
+    {
+      "id": "wanganshi",
+      "name": "王安石",
+      "dynasty": "宋",
+      "style": "政治诗",
+      "note": "改革家，诗文兼工"
+    },
+    {
+      "id": "zhuxi",
+      "name": "朱熹",
+      "dynasty": "宋",
+      "style": "理学诗",
+      "note": "道学家，诗寓理趣"
+    },
+    {
+      "id": "yuefei",
+      "name": "岳飞",
+      "dynasty": "宋",
+      "style": "爱国词",
+      "note": "精忠报国，悲壮激越"
+    },
+    {
+      "id": "wentianxiang",
+      "name": "文天祥",
+      "dynasty": "宋",
+      "style": "爱国诗",
+      "note": "铁骨铮铮，浩然正气"
+    },
+    {
+      "id": "masezuan",
+      "name": "马致远",
+      "dynasty": "元",
+      "style": "散曲",
+      "note": "秋思之祖，天净沙"
+    },
+    {
+      "id": "guan-hanqing",
+      "name": "关汉卿",
+      "dynasty": "元",
+      "style": "杂剧",
+      "note": "元曲四大家之首"
+    },
+    {
+      "id": "zhang-yanghao",
+      "name": "张养浩",
+      "dynasty": "元",
+      "style": "散曲",
+      "note": "兴亡感慨，山坡羊"
+    },
+    {
+      "id": "gaohong",
+      "name": "高启",
+      "dynasty": "明",
+      "style": "复古诗",
+      "note": "明初诗坛领袖"
+    },
+    {
+      "id": "yangmingwang",
+      "name": "王阳明",
+      "dynasty": "明",
+      "style": "理学诗",
+      "note": "心学大家，知行合一"
+    },
+    {
+      "id": "tangyinhuajia",
+      "name": "唐寅",
+      "dynasty": "明",
+      "style": "吴门诗派",
+      "note": "风流才子，仕途坎坷"
+    },
+    {
+      "id": "xuweidao",
+      "name": "徐渭",
+      "dynasty": "明",
+      "style": "奇崛诗",
+      "note": "狂人诗画，奇崛险怪"
+    },
+    {
+      "id": "yuanchonghuan",
+      "name": "袁崇焕",
+      "dynasty": "明",
+      "style": "悲壮诗",
+      "note": "武将之诗，慷慨悲壮"
+    },
+    {
+      "id": "nacilan",
+      "name": "纳兰性德",
+      "dynasty": "清",
+      "style": "婉约词",
+      "note": "清词第一，哀感顽艳"
+    },
+    {
+      "id": "zhengbanqiao",
+      "name": "郑燮",
+      "dynasty": "清",
+      "style": "写实诗",
+      "note": "郑板桥，难得糊涂"
+    },
+    {
+      "id": "yuanmei",
+      "name": "袁枚",
+      "dynasty": "清",
+      "style": "性灵诗",
+      "note": "性灵派，随性洒脱"
+    },
+    {
+      "id": "gonghzzhen",
+      "name": "龚自珍",
+      "dynasty": "清",
+      "style": "批判诗",
+      "note": "维新先驱，落红护花"
+    },
+    {
+      "id": "caozhijun",
+      "name": "曹植",
+      "dynasty": "魏",
+      "style": "建安风骨",
+      "note": "才高八斗，建安第一"
+    },
+    {
+      "id": "jiangjie",
+      "name": "蒋捷",
+      "dynasty": "宋",
+      "style": "婉约/豪放词",
+      "note": "竹山词，樱桃红了芭蕉绿了"
+    },
+    {
+      "id": "liukezhuang",
+      "name": "刘克庄",
+      "dynasty": "宋",
+      "style": "豪放词",
+      "note": "辛派词人，后村先生"
+    }
+  ],
+  "tier2": [
+    {
+      "id": "wangjian",
+      "name": "王建",
+      "dynasty": "唐"
+    },
+    {
+      "id": "zhangji",
+      "name": "张籍",
+      "dynasty": "唐"
+    },
+    {
+      "id": "liuzhenwei",
+      "name": "刘禹锡",
+      "dynasty": "唐"
+    },
+    {
+      "id": "jiaodao",
+      "name": "贾岛",
+      "dynasty": "唐"
+    },
+    {
+      "id": "mengjiayo",
+      "name": "孟郊",
+      "dynasty": "唐"
+    },
+    {
+      "id": "luguimeng",
+      "name": "陆龟蒙",
+      "dynasty": "唐"
+    },
+    {
+      "id": "pirixiu",
+      "name": "皮日休",
+      "dynasty": "唐"
+    },
+    {
+      "id": "sikongtushu",
+      "name": "司空图",
+      "dynasty": "唐"
+    },
+    {
+      "id": "wengjiang",
+      "name": "温庭筠",
+      "dynasty": "唐"
+    },
+    {
+      "id": "weizhuang",
+      "name": "韦庄",
+      "dynasty": "唐"
+    },
+    {
+      "id": "wangbo",
+      "name": "王勃",
+      "dynasty": "唐"
+    },
+    {
+      "id": "luhzhaolin",
+      "name": "卢照邻",
+      "dynasty": "唐"
+    },
+    {
+      "id": "luobinwang",
+      "name": "骆宾王",
+      "dynasty": "唐"
+    },
+    {
+      "id": "yangjiong",
+      "name": "杨炯",
+      "dynasty": "唐"
+    },
+    {
+      "id": "zhangjiuling",
+      "name": "张九龄",
+      "dynasty": "唐"
+    },
+    {
+      "id": "heszhijang",
+      "name": "贺知章",
+      "dynasty": "唐"
+    },
+    {
+      "id": "wangshuai",
+      "name": "王翰",
+      "dynasty": "唐"
+    },
+    {
+      "id": "zhangshuomingfang",
+      "name": "张说",
+      "dynasty": "唐"
+    },
+    {
+      "id": "sengqiuran",
+      "name": "僧皎然",
+      "dynasty": "唐"
+    },
+    {
+      "id": "jiaoran",
+      "name": "皎然",
+      "dynasty": "唐"
+    },
+    {
+      "id": "tufu",
+      "name": "徒伟",
+      "dynasty": "唐"
+    },
+    {
+      "id": "zhangxue",
+      "name": "张旭",
+      "dynasty": "唐"
+    },
+    {
+      "id": "huaisu",
+      "name": "怀素",
+      "dynasty": "唐"
+    },
+    {
+      "id": "wangshen",
+      "name": "王绩",
+      "dynasty": "唐"
+    },
+    {
+      "id": "hanchan",
+      "name": "寒山",
+      "dynasty": "唐"
+    },
+    {
+      "id": "wangjianshu",
+      "name": "王鉴",
+      "dynasty": "五代"
+    },
+    {
+      "id": "feng-yansi",
+      "name": "冯延巳",
+      "dynasty": "五代"
+    },
+    {
+      "id": "li-jing",
+      "name": "李璟",
+      "dynasty": "五代"
+    },
+    {
+      "id": "fanshu",
+      "name": "范仲淹",
+      "dynasty": "宋"
+    },
+    {
+      "id": "mei-yaochen",
+      "name": "梅尧臣",
+      "dynasty": "宋"
+    },
+    {
+      "id": "su-shunqin",
+      "name": "苏舜钦",
+      "dynasty": "宋"
+    },
+    {
+      "id": "wang-linggong",
+      "name": "王令",
+      "dynasty": "宋"
+    },
+    {
+      "id": "liu-kai",
+      "name": "刘攽",
+      "dynasty": "宋"
+    },
+    {
+      "id": "zeng-gong",
+      "name": "曾巩",
+      "dynasty": "宋"
+    },
+    {
+      "id": "su-zhe",
+      "name": "苏辙",
+      "dynasty": "宋"
+    },
+    {
+      "id": "su-xun",
+      "name": "苏洵",
+      "dynasty": "宋"
+    },
+    {
+      "id": "zhang-lei",
+      "name": "张耒",
+      "dynasty": "宋"
+    },
+    {
+      "id": "chao-buzhi",
+      "name": "晁补之",
+      "dynasty": "宋"
+    },
+    {
+      "id": "chen-shidao",
+      "name": "陈师道",
+      "dynasty": "宋"
+    },
+    {
+      "id": "chen-yuyi",
+      "name": "陈与义",
+      "dynasty": "宋"
+    },
+    {
+      "id": "li-gang",
+      "name": "李纲",
+      "dynasty": "宋"
+    },
+    {
+      "id": "zhang-jun",
+      "name": "张浚",
+      "dynasty": "宋"
+    },
+    {
+      "id": "zheng-gang",
+      "name": "郑刚中",
+      "dynasty": "宋"
+    },
+    {
+      "id": "fan-chengda",
+      "name": "范成大",
+      "dynasty": "宋"
+    },
+    {
+      "id": "yang-wanli",
+      "name": "杨万里",
+      "dynasty": "宋"
+    },
+    {
+      "id": "zhang-xiaoly",
+      "name": "张孝祥",
+      "dynasty": "宋"
+    },
+    {
+      "id": "xin-like",
+      "name": "朱敦儒",
+      "dynasty": "宋"
+    },
+    {
+      "id": "li-zhiyi",
+      "name": "李之仪",
+      "dynasty": "宋"
+    },
+    {
+      "id": "he-zhu",
+      "name": "贺铸",
+      "dynasty": "宋"
+    },
+    {
+      "id": "lv-benzhong",
+      "name": "吕本中",
+      "dynasty": "宋"
+    },
+    {
+      "id": "cao-cao",
+      "name": "曹操",
+      "dynasty": "汉魏"
+    },
+    {
+      "id": "cao-pi",
+      "name": "曹丕",
+      "dynasty": "汉魏"
+    },
+    {
+      "id": "ruan-ji",
+      "name": "阮籍",
+      "dynasty": "魏晋"
+    },
+    {
+      "id": "ji-kang",
+      "name": "嵇康",
+      "dynasty": "魏晋"
+    },
+    {
+      "id": "liu-ling",
+      "name": "刘伶",
+      "dynasty": "魏晋"
+    },
+    {
+      "id": "xie-lingyun",
+      "name": "谢灵运",
+      "dynasty": "南朝"
+    },
+    {
+      "id": "xie-tiao",
+      "name": "谢朓",
+      "dynasty": "南朝"
+    },
+    {
+      "id": "bao-zhao",
+      "name": "鲍照",
+      "dynasty": "南朝"
+    },
+    {
+      "id": "tao-hongjing",
+      "name": "陶弘景",
+      "dynasty": "南朝"
+    },
+    {
+      "id": "yu-xin",
+      "name": "庾信",
+      "dynasty": "南朝"
+    },
+    {
+      "id": "liu-che",
+      "name": "刘彻（汉武帝）",
+      "dynasty": "汉"
+    },
+    {
+      "id": "ban-jieyu",
+      "name": "班婕妤",
+      "dynasty": "汉"
+    },
+    {
+      "id": "zhuo-wenjun",
+      "name": "卓文君",
+      "dynasty": "汉"
+    },
+    {
+      "id": "cai-wenji",
+      "name": "蔡文姬",
+      "dynasty": "汉魏"
+    },
+    {
+      "id": "zuo-fen",
+      "name": "左芬",
+      "dynasty": "魏晋"
+    },
+    {
+      "id": "xie-daoyun",
+      "name": "谢道韫",
+      "dynasty": "东晋"
+    },
+    {
+      "id": "wang-zhaojun",
+      "name": "王昭君",
+      "dynasty": "汉"
+    },
+    {
+      "id": "hua-rui",
+      "name": "花蕊夫人",
+      "dynasty": "五代"
+    },
+    {
+      "id": "he-shuangqing",
+      "name": "贺双卿",
+      "dynasty": "清"
+    },
+    {
+      "id": "wu-zao",
+      "name": "吴藻",
+      "dynasty": "清"
+    },
+    {
+      "id": "xu-can",
+      "name": "徐灿",
+      "dynasty": "清"
+    },
+    {
+      "id": "liang-qichao",
+      "name": "梁启超",
+      "dynasty": "近代"
+    },
+    {
+      "id": "qiu-jin",
+      "name": "秋瑾",
+      "dynasty": "近代"
+    },
+    {
+      "id": "su-manshu",
+      "name": "苏曼殊",
+      "dynasty": "近代"
+    },
+    {
+      "id": "huang-zunxian",
+      "name": "黄遵宪",
+      "dynasty": "近代"
+    },
+    {
+      "id": "ma-jun",
+      "name": "谭嗣同",
+      "dynasty": "近代"
+    },
+    {
+      "id": "zhang-binglin",
+      "name": "章炳麟",
+      "dynasty": "近代"
+    },
+    {
+      "id": "chen-sanli",
+      "name": "陈三立",
+      "dynasty": "近代"
+    },
+    {
+      "id": "zheng-zhen",
+      "name": "郑珍",
+      "dynasty": "清"
+    },
+    {
+      "id": "duan-yucai",
+      "name": "段玉裁",
+      "dynasty": "清"
+    },
+    {
+      "id": "wang-fuzhi",
+      "name": "王夫之",
+      "dynasty": "清"
+    },
+    {
+      "id": "gu-yanwu",
+      "name": "顾炎武",
+      "dynasty": "清"
+    },
+    {
+      "id": "huang-zongxi",
+      "name": "黄宗羲",
+      "dynasty": "清"
+    },
+    {
+      "id": "wu-wei-ye",
+      "name": "吴伟业",
+      "dynasty": "清"
+    },
+    {
+      "id": "qian-qianyi",
+      "name": "钱谦益",
+      "dynasty": "清"
+    },
+    {
+      "id": "ji-yun",
+      "name": "纪昀",
+      "dynasty": "清"
+    },
+    {
+      "id": "zhang-wentao",
+      "name": "张问陶",
+      "dynasty": "清"
+    },
+    {
+      "id": "zhao-yi",
+      "name": "赵翼",
+      "dynasty": "清"
+    },
+    {
+      "id": "jiang-shiquan",
+      "name": "蒋士铨",
+      "dynasty": "清"
+    },
+    {
+      "id": "shen-deqian",
+      "name": "沈德潜",
+      "dynasty": "清"
+    },
+    {
+      "id": "wang-shizhen-qing",
+      "name": "王士禛",
+      "dynasty": "清"
+    },
+    {
+      "id": "wu-qizhun",
+      "name": "吴其浚",
+      "dynasty": "清"
+    },
+    {
+      "id": "xu-zhimo",
+      "name": "徐志摩",
+      "dynasty": "近代"
+    },
+    {
+      "id": "wen-yiduo",
+      "name": "闻一多",
+      "dynasty": "近代"
+    },
+    {
+      "id": "liu-bannong",
+      "name": "刘半农",
+      "dynasty": "近代"
+    },
+    {
+      "id": "bing-xin",
+      "name": "冰心",
+      "dynasty": "近代"
+    },
+    {
+      "id": "feng-zhi",
+      "name": "冯至",
+      "dynasty": "近代"
+    },
+    {
+      "id": "li-jinfa",
+      "name": "李金发",
+      "dynasty": "近代"
+    },
+    {
+      "id": "dai-wangshu",
+      "name": "戴望舒",
+      "dynasty": "近代"
+    },
+    {
+      "id": "ai-qing",
+      "name": "艾青",
+      "dynasty": "近代"
+    },
+    {
+      "id": "he-qifang",
+      "name": "何其芳",
+      "dynasty": "近代"
+    },
+    {
+      "id": "bian-zhilin",
+      "name": "卞之琳",
+      "dynasty": "近代"
+    },
+    {
+      "id": "mi-heng",
+      "name": "祢衡",
+      "dynasty": "汉末"
+    },
+    {
+      "id": "kong-rong",
+      "name": "孔融",
+      "dynasty": "汉末"
+    },
+    {
+      "id": "wang-can",
+      "name": "王粲",
+      "dynasty": "建安"
+    },
+    {
+      "id": "xu-gan",
+      "name": "徐干",
+      "dynasty": "建安"
+    },
+    {
+      "id": "chen-lin",
+      "name": "陈琳",
+      "dynasty": "建安"
+    },
+    {
+      "id": "ying-chang",
+      "name": "应玚",
+      "dynasty": "建安"
+    },
+    {
+      "id": "liu-zhen",
+      "name": "刘桢",
+      "dynasty": "建安"
+    },
+    {
+      "id": "fu-xuan",
+      "name": "傅玄",
+      "dynasty": "西晋"
+    },
+    {
+      "id": "zhang-hua",
+      "name": "张华",
+      "dynasty": "西晋"
+    },
+    {
+      "id": "pan-yue",
+      "name": "潘岳",
+      "dynasty": "西晋"
+    },
+    {
+      "id": "lu-ji",
+      "name": "陆机",
+      "dynasty": "西晋"
+    },
+    {
+      "id": "wang-xizhi",
+      "name": "王羲之",
+      "dynasty": "东晋"
+    },
+    {
+      "id": "sun-chuo",
+      "name": "孙绰",
+      "dynasty": "东晋"
+    },
+    {
+      "id": "xu-xun",
+      "name": "许询",
+      "dynasty": "东晋"
+    },
+    {
+      "id": "yuan-hong",
+      "name": "袁宏",
+      "dynasty": "东晋"
+    },
+    {
+      "id": "zhang-ruoxu",
+      "name": "张若虚",
+      "dynasty": "唐"
+    },
+    {
+      "id": "liu-fangping",
+      "name": "刘方平",
+      "dynasty": "唐"
+    },
+    {
+      "id": "zhang-zhihe",
+      "name": "张志和",
+      "dynasty": "唐"
+    },
+    {
+      "id": "wang-jian-tang",
+      "name": "王建（唐）",
+      "dynasty": "唐"
+    },
+    {
+      "id": "li-yi",
+      "name": "李益",
+      "dynasty": "唐"
+    },
+    {
+      "id": "lv-yan",
+      "name": "吕岩",
+      "dynasty": "唐"
+    },
+    {
+      "id": "cao-tang",
+      "name": "曹唐",
+      "dynasty": "唐"
+    },
+    {
+      "id": "li-she",
+      "name": "李涉",
+      "dynasty": "唐"
+    },
+    {
+      "id": "zhang-hu",
+      "name": "张祜",
+      "dynasty": "唐"
+    },
+    {
+      "id": "xu-hun",
+      "name": "许浑",
+      "dynasty": "唐"
+    },
+    {
+      "id": "ma-dai",
+      "name": "马戴",
+      "dynasty": "唐"
+    },
+    {
+      "id": "liu-cang",
+      "name": "刘沧",
+      "dynasty": "唐"
+    },
+    {
+      "id": "zhao-gu",
+      "name": "赵嘏",
+      "dynasty": "唐"
+    },
+    {
+      "id": "zheng-gu",
+      "name": "郑谷",
+      "dynasty": "唐"
+    },
+    {
+      "id": "luo-yin",
+      "name": "罗隐",
+      "dynasty": "唐"
+    },
+    {
+      "id": "du-xunhe",
+      "name": "杜荀鹤",
+      "dynasty": "唐"
+    },
+    {
+      "id": "li-xun",
+      "name": "李珣",
+      "dynasty": "五代"
+    },
+    {
+      "id": "lu-gui",
+      "name": "欧阳炯",
+      "dynasty": "五代"
+    },
+    {
+      "id": "zhong-yi",
+      "name": "仲殊",
+      "dynasty": "宋"
+    },
+    {
+      "id": "zhang-xian",
+      "name": "张先",
+      "dynasty": "宋"
+    },
+    {
+      "id": "song-qi",
+      "name": "宋祁",
+      "dynasty": "宋"
+    },
+    {
+      "id": "yan-shu-er",
+      "name": "阎选",
+      "dynasty": "宋"
+    },
+    {
+      "id": "mao-pang",
+      "name": "毛滂",
+      "dynasty": "宋"
+    }
+  ],
+  "tier3": [
+    {
+      "id": "陸游",
+      "name": "陸游",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (9271首)"
+    },
+    {
+      "id": "劉克莊",
+      "name": "劉克莊",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (4557首)"
+    },
+    {
+      "id": "楊萬里",
+      "name": "楊萬里",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (4284首)"
+    },
+    {
+      "id": "趙蕃",
+      "name": "趙蕃",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (3737首)"
+    },
+    {
+      "id": "梅堯臣",
+      "name": "梅堯臣",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2933首)"
+    },
+    {
+      "id": "方回",
+      "name": "方回",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2859首)"
+    },
+    {
+      "id": "蘇軾",
+      "name": "蘇軾",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2824首)"
+    },
+    {
+      "id": "韓淲",
+      "name": "韓淲",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2624首)"
+    },
+    {
+      "id": "張耒",
+      "name": "張耒",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2269首)"
+    },
+    {
+      "id": "王十朋",
+      "name": "王十朋",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2207首)"
+    },
+    {
+      "id": "黄庭堅",
+      "name": "黄庭堅",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2204首)"
+    },
+    {
+      "id": "周紫芝",
+      "name": "周紫芝",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2060首)"
+    },
+    {
+      "id": "陳造",
+      "name": "陳造",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (2039首)"
+    },
+    {
+      "id": "蘇轍",
+      "name": "蘇轍",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1854首)"
+    },
+    {
+      "id": "釋德洪",
+      "name": "釋德洪",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1816首)"
+    },
+    {
+      "id": "劉敞",
+      "name": "劉敞",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1728首)"
+    },
+    {
+      "id": "釋居簡",
+      "name": "釋居簡",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1660首)"
+    },
+    {
+      "id": "李綱",
+      "name": "李綱",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1608首)"
+   },
+    {
+      "id": "无名氏",
+      "name": "无名氏",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1569首)"
+    },
+    {
+      "id": "邵雍",
+      "name": "邵雍",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1555首)"
+    },
+    {
+      "id": "項安世",
+      "name": "項安世",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1510首)"
+    },
+    {
+      "id": "方岳",
+      "name": "方岳",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1505首)"
+    },
+    {
+      "id": "郭祥正",
+      "name": "郭祥正",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1442首)"
+    },
+    {
+      "id": "呂本中",
+      "name": "呂本中",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1344首)"
+    },
+    {
+      "id": "曹勛",
+      "name": "曹勛",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1326首)"
+    },
+    {
+      "id": "釋正覺",
+      "name": "釋正覺",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1299首)"
+    },
+    {
+      "id": "劉攽",
+      "name": "劉攽",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1278首)"
+    },
+    {
+      "id": "司馬光",
+      "name": "司馬光",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1262首)"
+    },
+    {
+      "id": "陳著",
+      "name": "陳著",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1248首)"
+    },
+    {
+      "id": "樓鑰",
+      "name": "樓鑰",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1243首)"
+    },
+    {
+      "id": "白玉蟾",
+      "name": "白玉蟾",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1205首)"
+    },
+    {
+      "id": "彭汝礪",
+      "name": "彭汝礪",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1177首)"
+    },
+    {
+      "id": "韋驤",
+      "name": "韋驤",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1164首)"
+    },
+    {
+      "id": "吳芾",
+      "name": "吳芾",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1149首)"
+    },
+    {
+      "id": "許及之",
+      "name": "許及之",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1091首)"
+    },
+    {
+      "id": "魏了翁",
+      "name": "魏了翁",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1080首)"
+    },
+    {
+      "id": "釋印肅",
+      "name": "釋印肅",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1078首)"
+    },
+    {
+      "id": "王之道",
+      "name": "王之道",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1055首)"
+    },
+    {
+      "id": "張鎡",
+      "name": "張鎡",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1055首)"
+    },
+    {
+      "id": "洪咨夔",
+      "name": "洪咨夔",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1047首)"
+    },
+    {
+      "id": "釋文珦",
+      "name": "釋文珦",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1045首)"
+    },
+    {
+      "id": "韓維",
+      "name": "韓維",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (1018首)"
+    },
+    {
+      "id": "鄒浩",
+      "name": "鄒浩",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (979首)"
+    },
+    {
+      "id": "歐陽修",
+      "name": "歐陽修",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (954首)"
+    },
+    {
+      "id": "戴復古",
+      "name": "戴復古",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (953首)"
+    },
+    {
+      "id": "曾丰",
+      "name": "曾丰",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (940首)"
+    },
+    {
+      "id": "洪适",
+      "name": "洪适",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (931首)"
+    },
+    {
+      "id": "晁說之",
+      "name": "晁說之",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (923首)"
+    },
+    {
+      "id": "姜特立",
+      "name": "姜特立",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (897首)"
+    },
+    {
+      "id": "釋紹曇",
+      "name": "釋紹曇",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (896首)"
+    },
+    {
+      "id": "劉禹錫",
+      "name": "劉禹錫",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (888首)"
+    },
+    {
+      "id": "周必大",
+      "name": "周必大",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (886首)"
+    },
+    {
+      "id": "蘇泂",
+      "name": "蘇泂",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (881首)"
+    },
+    {
+      "id": "無名氏",
+      "name": "無名氏",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (875首)"
+    },
+    {
+      "id": "虞儔",
+      "name": "虞儔",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (869首)"
+    },
+    {
+      "id": "文同",
+      "name": "文同",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (868首)"
+    },
+    {
+      "id": "喻良能",
+      "name": "喻良能",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (867首)"
+    },
+    {
+      "id": "孔平仲",
+      "name": "孔平仲",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (867首)"
+    },
+    {
+      "id": "王庭珪",
+      "name": "王庭珪",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (857首)"
+    },
+    {
+      "id": "舒岳祥",
+      "name": "舒岳祥",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (850首)"
+    },
+    {
+      "id": "宋庠",
+      "name": "宋庠",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (842首)"
+    },
+    {
+      "id": "强至",
+      "name": "强至",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (836首)"
+    },
+    {
+      "id": "齊己",
+      "name": "齊己",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (826首)"
+    },
+    {
+      "id": "王炎",
+      "name": "王炎",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (825首)"
+    },
+    {
+      "id": "林希逸",
+      "name": "林希逸",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (813首)"
+    },
+    {
+      "id": "程公許",
+      "name": "程公許",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (809首)"
+    },
+    {
+      "id": "李曾伯",
+      "name": "李曾伯",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (792首)"
+    },
+    {
+      "id": "岳珂",
+      "name": "岳珂",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (772首)"
+    },
+    {
+      "id": "李彭",
+      "name": "李彭",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (769首)"
+    },
+    {
+      "id": "陳普",
+      "name": "陳普",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (763首)"
+    },
+    {
+      "id": "陳宓",
+      "name": "陳宓",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (759首)"
+    },
+    {
+      "id": "李之儀",
+      "name": "李之儀",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (754首)"
+    },
+    {
+      "id": "徐積",
+      "name": "徐積",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (744首)"
+    },
+    {
+      "id": "貫休",
+      "name": "貫休",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (743首)"
+    },
+    {
+      "id": "徐鉉",
+      "name": "徐鉉",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (739首)"
+    },
+    {
+      "id": "韓琦",
+      "name": "韓琦",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (736首)"
+    },
+    {
+      "id": "趙抃",
+      "name": "趙抃",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (735首)"
+    },
+    {
+      "id": "黄裳",
+      "name": "黄裳",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (726首)"
+    },
+    {
+      "id": "孫覿",
+      "name": "孫覿",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (722首)"
+    },
+    {
+      "id": "易靜",
+      "name": "易靜",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (721首)"
+    },
+    {
+      "id": "王洋",
+      "name": "王洋",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (717首)"
+    },
+    {
+      "id": "陳師道",
+      "name": "陳師道",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (711首)"
+    },
+    {
+      "id": "郭印",
+      "name": "郭印",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (703首)"
+    },
+    {
+      "id": "程俱",
+      "name": "程俱",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (698首)"
+    },
+    {
+      "id": "李彌遜",
+      "name": "李彌遜",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (693首)"
+    },
+    {
+      "id": "胡仲弓",
+      "name": "胡仲弓",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (687首)"
+    },
+    {
+      "id": "董嗣杲",
+      "name": "董嗣杲",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (685首)"
+    },
+    {
+      "id": "鄭剛中",
+      "name": "鄭剛中",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (680首)"
+    },
+    {
+      "id": "劉子翬",
+      "name": "劉子翬",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (670首)"
+    },
+    {
+      "id": "史浩",
+      "name": "史浩",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (670首)"
+    },
+    {
+      "id": "張嵲",
+      "name": "張嵲",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (669首)"
+    },
+    {
+      "id": "王禹偁",
+      "name": "王禹偁",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (668首)"
+    },
+    {
+      "id": "袁說友",
+      "name": "袁說友",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (666首)"
+    },
+    {
+      "id": "仇遠",
+      "name": "仇遠",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (659首)"
+    },
+    {
+      "id": "晁補之",
+      "name": "晁補之",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (651首)"
+    },
+    {
+      "id": "陳與義",
+      "name": "陳與義",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (644首)"
+    },
+    {
+      "id": "葛勝仲",
+      "name": "葛勝仲",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (644首)"
+    },
+    {
+      "id": "胡寅",
+      "name": "胡寅",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (636首)"
+    },
+    {
+      "id": "陸龜蒙",
+      "name": "陸龜蒙",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (634首)"
+    },
+    {
+      "id": "李流謙",
+      "name": "李流謙",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (633首)"
+    },
+    {
+      "id": "孔武仲",
+      "name": "孔武仲",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (633首)"
+    },
+    {
+      "id": "孫應時",
+      "name": "孫應時",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (631首)"
+    },
+    {
+      "id": "蘇頌",
+      "name": "蘇頌",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (629首)"
+    },
+    {
+      "id": "曾幾",
+      "name": "曾幾",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (622首)"
+    },
+    {
+      "id": "李商隱",
+      "name": "李商隱",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (616首)"
+    },
+    {
+      "id": "韓元吉",
+      "name": "韓元吉",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (606首)"
+    },
+    {
+      "id": "釋道潜",
+      "name": "釋道潜",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (603首)"
+    },
+    {
+      "id": "賀鑄",
+      "name": "賀鑄",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (603首)"
+    },
+    {
+      "id": "釋懷深",
+      "name": "釋懷深",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (602首)"
+    },
+    {
+      "id": "陸文圭",
+      "name": "陸文圭",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (596首)"
+    },
+    {
+      "id": "周密",
+      "name": "周密",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (594首)"
+    },
+    {
+      "id": "韋應物",
+      "name": "韋應物",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (585首)"
+    },
+    {
+      "id": "張栻",
+      "name": "張栻",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (575首)"
+    },
+    {
+      "id": "張祜",
+      "name": "張祜",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (564首)"
+    },
+    {
+      "id": "李龏",
+      "name": "李龏",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (557首)"
+    },
+    {
+      "id": "宋太宗",
+      "name": "宋太宗",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (551首)"
+    },
+    {
+      "id": "釋智愚",
+      "name": "釋智愚",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (548首)"
+    },
+    {
+      "id": "汪元量",
+      "name": "汪元量",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (546首)"
+    },
+    {
+      "id": "李新",
+      "name": "李新",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (544首)"
+    },
+    {
+      "id": "姚勉",
+      "name": "姚勉",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (542首)"
+    },
+    {
+      "id": "錢起",
+      "name": "錢起",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (541首)"
+    },
+    {
+      "id": "劉宰",
+      "name": "劉宰",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (540首)"
+    },
+    {
+      "id": "釋慧空",
+      "name": "釋慧空",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (538首)"
+    },
+    {
+      "id": "許渾",
+      "name": "許渾",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (537首)"
+    },
+    {
+      "id": "姚合",
+      "name": "姚合",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (534首)"
+    },
+    {
+      "id": "劉長卿",
+      "name": "劉長卿",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (531首)"
+    },
+    {
+      "id": "李光",
+      "name": "李光",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (523首)"
+    },
+    {
+      "id": "陳傅良",
+      "name": "陳傅良",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (520首)"
+    },
+    {
+      "id": "李石",
+      "name": "李石",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (519首)"
+    },
+    {
+      "id": "羅隱",
+      "name": "羅隱",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (515首)"
+    },
+    {
+      "id": "楊億",
+      "name": "楊億",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (510首)"
+    },
+    {
+      "id": "薛季宣",
+      "name": "薛季宣",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (505首)"
+    },
+    {
+      "id": "張籍",
+      "name": "張籍",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (489首)"
+    },
+    {
+      "id": "方一夔",
+      "name": "方一夔",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (486首)"
+    },
+    {
+      "id": "戴表元",
+      "name": "戴表元",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (485首)"
+    },
+    {
+      "id": "何夢桂",
+      "name": "何夢桂",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (482首)"
+    },
+    {
+      "id": "許景衡",
+      "name": "許景衡",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (481首)"
+    },
+    {
+      "id": "王柏",
+      "name": "王柏",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (477首)"
+    },
+    {
+      "id": "王邁",
+      "name": "王邁",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (475首)"
+    },
+    {
+      "id": "秦觀",
+      "name": "秦觀",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (468首)"
+    },
+    {
+      "id": "李復",
+      "name": "李復",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (460首)"
+    },
+    {
+      "id": "曾鞏",
+      "name": "曾鞏",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (457首)"
+    },
+    {
+      "id": "楊公遠",
+      "name": "楊公遠",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (455首)"
+    },
+    {
+      "id": "廖行之",
+      "name": "廖行之",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (453首)"
+    },
+    {
+      "id": "文彥博",
+      "name": "文彥博",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (451首)"
+    },
+    {
+      "id": "晁公遡",
+      "name": "晁公遡",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (449首)"
+    },
+    {
+      "id": "胡宿",
+      "name": "胡宿",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (446首)"
+    },
+    {
+      "id": "劉弇",
+      "name": "劉弇",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (439首)"
+    },
+    {
+      "id": "韓愈",
+      "name": "韓愈",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (438首)"
+    },
+    {
+      "id": "黄庚",
+      "name": "黄庚",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (438首)"
+    },
+    {
+      "id": "鄭獬",
+      "name": "鄭獬",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (438首)"
+    },
+    {
+      "id": "王質",
+      "name": "王質",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (436首)"
+    },
+    {
+      "id": "李廌",
+      "name": "李廌",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (436首)"
+    },
+    {
+      "id": "宋徽宗",
+      "name": "宋徽宗",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (435首)"
+    },
+    {
+      "id": "王珪",
+      "name": "王珪",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (433首)"
+    },
+    {
+      "id": "溫庭筠",
+      "name": "溫庭筠",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (430首)"
+    },
+    {
+      "id": "釋宗杲",
+      "name": "釋宗杲",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (430首)"
+    },
+    {
+      "id": "韓駒",
+      "name": "韓駒",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (428首)"
+    },
+    {
+      "id": "朱松",
+      "name": "朱松",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (426首)"
+    },
+    {
+      "id": "沈遼",
+      "name": "沈遼",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (425首)"
+    },
+    {
+      "id": "張孝祥",
+      "name": "張孝祥",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (423首)"
+    },
+    {
+      "id": "賈島",
+      "name": "賈島",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (421首)"
+    },
+    {
+      "id": "蔡襄",
+      "name": "蔡襄",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (421首)"
+    },
+    {
+      "id": "張說",
+      "name": "張說",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (420首)"
+    },
+    {
+      "id": "釋師範",
+      "name": "釋師範",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (420首)"
+    },
+    {
+      "id": "司空圖",
+      "name": "司空圖",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (414首)"
+    },
+    {
+      "id": "張侃",
+      "name": "張侃",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (414首)"
+    },
+    {
+      "id": "釋智圓",
+      "name": "釋智圓",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (413首)"
+    },
+    {
+      "id": "岑參",
+      "name": "岑參",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (411首)"
+    },
+    {
+      "id": "牟巘",
+      "name": "牟巘",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (411首)"
+    },
+    {
+      "id": "呂陶",
+      "name": "呂陶",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (411首)"
+    },
+    {
+      "id": "釋重顯",
+      "name": "釋重顯",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (411首)"
+    },
+    {
+      "id": "王維",
+      "name": "王維",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (403首)"
+    },
+    {
+      "id": "鄭思肖",
+      "name": "鄭思肖",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (403首)"
+    },
+    {
+      "id": "李洪",
+      "name": "李洪",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (402首)"
+    },
+    {
+      "id": "魏野",
+      "name": "魏野",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (400首)"
+    },
+    {
+      "id": "范純仁",
+      "name": "范純仁",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (400首)"
+    },
+    {
+      "id": "華鎮",
+      "name": "華鎮",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (400首)"
+    },
+    {
+      "id": "蕭立之",
+      "name": "蕭立之",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (399首)"
+    },
+    {
+      "id": "葉適",
+      "name": "葉適",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (395首)"
+    },
+    {
+      "id": "周孚",
+      "name": "周孚",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (394首)"
+    },
+    {
+      "id": "衛宗武",
+      "name": "衛宗武",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (394首)"
+    },
+    {
+      "id": "華岳",
+      "name": "華岳",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (391首)"
+    },
+    {
+      "id": "曹彥約",
+      "name": "曹彥約",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (388首)"
+    },
+    {
+      "id": "釋元肇",
+      "name": "釋元肇",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (387首)"
+    },
+    {
+      "id": "饒節",
+      "name": "饒節",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (384首)"
+    },
+    {
+      "id": "釋心月",
+      "name": "釋心月",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (382首)"
+    },
+    {
+      "id": "俞德鄰",
+      "name": "俞德鄰",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (382首)"
+    },
+    {
+      "id": "韋莊",
+      "name": "韋莊",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (380首)"
+    },
+    {
+      "id": "釋紹嵩",
+      "name": "釋紹嵩",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (377首)"
+    },
+    {
+      "id": "劉過",
+      "name": "劉過",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (372首)"
+    },
+    {
+      "id": "朱翌",
+      "name": "朱翌",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (366首)"
+    },
+    {
+      "id": "薛能",
+      "name": "薛能",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (363首)"
+    },
+    {
+      "id": "徐瑞",
+      "name": "徐瑞",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (363首)"
+    },
+    {
+      "id": "方干",
+      "name": "方干",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (359首)"
+    },
+    {
+      "id": "呂南公",
+      "name": "呂南公",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (359首)"
+    },
+    {
+      "id": "鄭清之",
+      "name": "鄭清之",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (356首)"
+    },
+    {
+      "id": "刘辰翁",
+      "name": "刘辰翁",
+      "dynasty": "宋",
+      "note": "作品数量 Top100补充 (354首)"
+    },
+    {
+      "id": "盧綸",
+      "name": "盧綸",
+      "dynasty": "唐",
+      "note": "作品数量 Top100补充 (353首)"
+    }
+  ]
+}

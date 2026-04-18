@@ -1,0 +1,148 @@
+{
+  "poet_id": "wangchangling",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8377,
+    "sentiment_distribution": {
+      "positive": 0.85,
+      "neutral": 0.03,
+      "negative": 0.12
+    },
+    "emotional_volatility": 0.2617,
+    "darkest_poems": [
+      "就道士问周易参同契",
+      "送任五之桂林",
+      "答武陵太守"
+    ],
+    "brightest_poems": [
+      "听弹风入松阕赠杨补阙",
+      "箜篌引",
+      "悲哉行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 146,
+      "solitary": 121,
+      "abstract": 142,
+      "nature_concrete": 445,
+      "emotion": 138,
+      "rational": 71,
+      "action_driven": 73,
+      "wandering": 134,
+      "dark": 168,
+      "bright": 107
+    },
+    "imagery_ratios": {
+      "social": 0.0945,
+      "solitary": 0.0783,
+      "abstract": 0.0919,
+      "nature_concrete": 0.288,
+      "emotion": 0.0893,
+      "rational": 0.046,
+      "action_driven": 0.0472,
+      "wandering": 0.0867,
+      "dark": 0.1087,
+      "bright": 0.0693
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 54
+      },
+      {
+        "word": "客",
+        "count": 50
+      },
+      {
+        "word": "月",
+        "count": 50
+      },
+      {
+        "word": "心",
+        "count": 46
+      },
+      {
+        "word": "风",
+        "count": 39
+      },
+      {
+        "word": "水",
+        "count": 34
+      },
+      {
+        "word": "战",
+        "count": 34
+      },
+      {
+        "word": "夜",
+        "count": 33
+      },
+      {
+        "word": "空",
+        "count": 32
+      },
+      {
+        "word": "寒",
+        "count": 32
+      },
+      {
+        "word": "日",
+        "count": 31
+      },
+      {
+        "word": "明",
+        "count": 31
+      },
+      {
+        "word": "城",
+        "count": 30
+      },
+      {
+        "word": "云",
+        "count": 29
+      },
+      {
+        "word": "马",
+        "count": 26
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5468,
+      "N_score": 0.2419,
+      "F_score": 0.6603,
+      "P_score": 0.6473
+    },
+    "dark_bright_ratio": 0.3891
+  },
+  "style": {
+    "total_chars": 7036,
+    "heroic_score": 0.4239,
+    "style_label": "兼融",
+    "allusion_density": 0.5685,
+    "realistic_score": 0.4909,
+    "romantic_score": 0.5091,
+    "raw_counts": {
+      "heroic": 78,
+      "gentle": 106,
+      "allusions": 40,
+      "realistic": 54,
+      "romantic": 56
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4853,
+    "N_vs_S": 0.3755,
+    "F_vs_T": 0.5918,
+    "P_vs_J": 0.6473,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

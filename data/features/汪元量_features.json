@@ -1,0 +1,148 @@
+{
+  "poet_id": "汪元量",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5746,
+    "sentiment_distribution": {
+      "positive": 0.54,
+      "neutral": 0.06,
+      "negative": 0.4
+    },
+    "emotional_volatility": 0.4093,
+    "darkest_poems": [
+      "平原郡公夜宴月下待瀛國公歸寓府",
+      "吳山曉望",
+      "畫溪酒邊"
+    ],
+    "brightest_poems": [
+      "兵後登大內芙蓉閣宮人梳洗處",
+      "杭州雜詩和林石田  其三",
+      "惠山值雨"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 131,
+      "solitary": 29,
+      "abstract": 62,
+      "nature_concrete": 248,
+      "emotion": 66,
+      "rational": 40,
+      "action_driven": 35,
+      "wandering": 109,
+      "dark": 94,
+      "bright": 89
+    },
+    "imagery_ratios": {
+      "social": 0.1451,
+      "solitary": 0.0321,
+      "abstract": 0.0687,
+      "nature_concrete": 0.2746,
+      "emotion": 0.0731,
+      "rational": 0.0443,
+      "action_driven": 0.0388,
+      "wandering": 0.1207,
+      "dark": 0.1041,
+      "bright": 0.0986
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 42
+      },
+      {
+        "word": "空",
+        "count": 32
+      },
+      {
+        "word": "山",
+        "count": 32
+      },
+      {
+        "word": "花",
+        "count": 29
+      },
+      {
+        "word": "行",
+        "count": 29
+      },
+      {
+        "word": "心",
+        "count": 28
+      },
+      {
+        "word": "去",
+        "count": 27
+      },
+      {
+        "word": "雨",
+        "count": 25
+      },
+      {
+        "word": "日",
+        "count": 24
+      },
+      {
+        "word": "水",
+        "count": 23
+      },
+      {
+        "word": "生",
+        "count": 23
+      },
+      {
+        "word": "酒",
+        "count": 21
+      },
+      {
+        "word": "愁",
+        "count": 20
+      },
+      {
+        "word": "游",
+        "count": 18
+      },
+      {
+        "word": "事",
+        "count": 18
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8187,
+      "N_score": 0.2,
+      "F_score": 0.6226,
+      "P_score": 0.7569
+    },
+    "dark_bright_ratio": 0.4863
+  },
+  "style": {
+    "total_chars": 5740,
+    "heroic_score": 0.35,
+    "style_label": "婉约",
+    "allusion_density": 0.2787,
+    "realistic_score": 0.549,
+    "romantic_score": 0.451,
+    "raw_counts": {
+      "heroic": 28,
+      "gentle": 52,
+      "allusions": 16,
+      "realistic": 28,
+      "romantic": 23
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5843,
+    "N_vs_S": 0.3255,
+    "F_vs_T": 0.7206,
+    "P_vs_J": 0.7569,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

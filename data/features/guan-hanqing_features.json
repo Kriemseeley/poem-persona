@@ -1,0 +1,148 @@
+{
+  "poet_id": "guan-hanqing",
+  "poem_count": 91,
+  "sentiment": {
+    "poem_count_analyzed": 91,
+    "avg_sentiment": 0.8846,
+    "sentiment_distribution": {
+      "positive": 0.8681,
+      "neutral": 0.044,
+      "negative": 0.0879
+    },
+    "emotional_volatility": 0.2637,
+    "darkest_poems": [
+      "仙吕·一半儿·题情",
+      "【中吕】普天乐 其十五",
+      "【双调】沉醉东风"
+    ],
+    "brightest_poems": [
+      "【中吕】普天乐 崔张十六事",
+      "【中吕】普天乐 其四",
+      "【双调】新水令_闲争夺鼎沸"
+    ]
+  },
+  "imagery": {
+    "total_poems": 91,
+    "total_imagery_counts": {
+      "social": 3051,
+      "solitary": 902,
+      "abstract": 3416,
+      "nature_concrete": 7390,
+      "emotion": 2096,
+      "rational": 2256,
+      "action_driven": 2082,
+      "wandering": 4037,
+      "dark": 1777,
+      "bright": 2866
+    },
+    "imagery_ratios": {
+      "social": 0.1021,
+      "solitary": 0.0302,
+      "abstract": 0.1144,
+      "nature_concrete": 0.2474,
+      "emotion": 0.0702,
+      "rational": 0.0755,
+      "action_driven": 0.0697,
+      "wandering": 0.1351,
+      "dark": 0.0595,
+      "bright": 0.0959
+    },
+    "top_imagery_words": [
+      {
+        "word": "云",
+        "count": 3979
+      },
+      {
+        "word": "来",
+        "count": 1786
+      },
+      {
+        "word": "去",
+        "count": 1099
+      },
+      {
+        "word": "心",
+        "count": 972
+      },
+      {
+        "word": "唱",
+        "count": 821
+      },
+      {
+        "word": "日",
+        "count": 745
+      },
+      {
+        "word": "生",
+        "count": 646
+      },
+      {
+        "word": "道",
+        "count": 635
+      },
+      {
+        "word": "无",
+        "count": 618
+      },
+      {
+        "word": "好",
+        "count": 529
+      },
+      {
+        "word": "事",
+        "count": 410
+      },
+      {
+        "word": "马",
+        "count": 379
+      },
+      {
+        "word": "酒",
+        "count": 353
+      },
+      {
+        "word": "行",
+        "count": 348
+      },
+      {
+        "word": "花",
+        "count": 340
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7718,
+      "N_score": 0.3161,
+      "F_score": 0.4816,
+      "P_score": 0.6597
+    },
+    "dark_bright_ratio": 0.6173
+  },
+  "style": {
+    "total_chars": 213929,
+    "heroic_score": 0.4133,
+    "style_label": "兼融",
+    "allusion_density": 0.6582,
+    "realistic_score": 0.4962,
+    "romantic_score": 0.5038,
+    "raw_counts": {
+      "heroic": 1223,
+      "gentle": 1736,
+      "allusions": 1408,
+      "realistic": 775,
+      "romantic": 787
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5926,
+    "N_vs_S": 0.41,
+    "F_vs_T": 0.5045,
+    "P_vs_J": 0.6597,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

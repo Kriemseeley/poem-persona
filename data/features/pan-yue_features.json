@@ -1,0 +1,148 @@
+{
+  "poet_id": "pan-yue",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 1.0,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0,
+    "darkest_poems": [
+      "悼亡诗三首",
+      "悼亡诗三首·其一",
+      "秋兴赋"
+    ],
+    "brightest_poems": [
+      "杨氏七哀诗",
+      "金谷集作诗",
+      "内顾诗二首·其二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 85,
+      "solitary": 103,
+      "abstract": 169,
+      "nature_concrete": 184,
+      "emotion": 93,
+      "rational": 125,
+      "action_driven": 90,
+      "wandering": 131,
+      "dark": 119,
+      "bright": 122
+    },
+    "imagery_ratios": {
+      "social": 0.0696,
+      "solitary": 0.0844,
+      "abstract": 0.1384,
+      "nature_concrete": 0.1507,
+      "emotion": 0.0762,
+      "rational": 0.1024,
+      "action_driven": 0.0737,
+      "wandering": 0.1073,
+      "dark": 0.0975,
+      "bright": 0.0999
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 36
+      },
+      {
+        "word": "游",
+        "count": 32
+      },
+      {
+        "word": "心",
+        "count": 28
+      },
+      {
+        "word": "义",
+        "count": 24
+      },
+      {
+        "word": "明",
+        "count": 22
+      },
+      {
+        "word": "生",
+        "count": 20
+      },
+      {
+        "word": "山",
+        "count": 19
+      },
+      {
+        "word": "风",
+        "count": 18
+      },
+      {
+        "word": "流",
+        "count": 18
+      },
+      {
+        "word": "思",
+        "count": 17
+      },
+      {
+        "word": "清",
+        "count": 16
+      },
+      {
+        "word": "虚",
+        "count": 16
+      },
+      {
+        "word": "日",
+        "count": 16
+      },
+      {
+        "word": "归",
+        "count": 16
+      },
+      {
+        "word": "来",
+        "count": 16
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4521,
+      "N_score": 0.4788,
+      "F_score": 0.4266,
+      "P_score": 0.5928
+    },
+    "dark_bright_ratio": 0.5062
+  },
+  "style": {
+    "total_chars": 9753,
+    "heroic_score": 0.3937,
+    "style_label": "婉约",
+    "allusion_density": 0.3794,
+    "realistic_score": 0.5056,
+    "romantic_score": 0.4944,
+    "raw_counts": {
+      "heroic": 50,
+      "gentle": 77,
+      "allusions": 37,
+      "realistic": 45,
+      "romantic": 44
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4229,
+    "N_vs_S": 0.4866,
+    "F_vs_T": 0.2133,
+    "P_vs_J": 0.5928,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

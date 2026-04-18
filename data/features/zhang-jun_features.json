@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-jun",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8664,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2035,
+    "darkest_poems": [
+      "赠罗赤脚",
+      "李伯纪丞相挽诗二首 其二",
+      "偈"
+    ],
+    "brightest_poems": [
+      "赞喻弥陀掩遗骸",
+      "南乡子",
+      "南乡子·迟日惠风柔"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 11,
+      "solitary": 5,
+      "abstract": 15,
+      "nature_concrete": 28,
+      "emotion": 6,
+      "rational": 7,
+      "action_driven": 10,
+      "wandering": 9,
+      "dark": 9,
+      "bright": 12
+    },
+    "imagery_ratios": {
+      "social": 0.0982,
+      "solitary": 0.0446,
+      "abstract": 0.1339,
+      "nature_concrete": 0.25,
+      "emotion": 0.0536,
+      "rational": 0.0625,
+      "action_driven": 0.0893,
+      "wandering": 0.0804,
+      "dark": 0.0804,
+      "bright": 0.1071
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "功",
+        "count": 6
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "湖",
+        "count": 4
+      },
+      {
+        "word": "业",
+        "count": 4
+      },
+      {
+        "word": "盛",
+        "count": 4
+      },
+      {
+        "word": "隐",
+        "count": 3
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "酒",
+        "count": 2
+      },
+      {
+        "word": "歌",
+        "count": 2
+      },
+      {
+        "word": "客",
+        "count": 2
+      },
+      {
+        "word": "同",
+        "count": 2
+      },
+      {
+        "word": "樽",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6875,
+      "N_score": 0.3488,
+      "F_score": 0.4615,
+      "P_score": 0.4737
+    },
+    "dark_bright_ratio": 0.5714
+  },
+  "style": {
+    "total_chars": 457,
+    "heroic_score": 0.375,
+    "style_label": "婉约",
+    "allusion_density": 1.7505,
+    "realistic_score": 0.6,
+    "romantic_score": 0.4,
+    "raw_counts": {
+      "heroic": 3,
+      "gentle": 5,
+      "allusions": 8,
+      "realistic": 6,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5312,
+    "N_vs_S": 0.3744,
+    "F_vs_T": 0.4343,
+    "P_vs_J": 0.4737,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ESTJ"
+    }
+  }
+}

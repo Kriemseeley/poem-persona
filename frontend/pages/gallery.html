@@ -1,0 +1,23 @@
+<div  class="w-full">
+                <div class="flex justify-between items-center mb-8 border-b border-gray-100 pb-4">
+                    <h2 class="text-2xl font-serif font-bold text-gray-900">灵魂图鉴 ({{ unlockedPoets.length }} / {{ poetsDB.length }})</h2>
+                    <button @click="state = 'start'" class="text-gray-500 hover:text-gray-900 flex items-center space-x-1 text-sm font-medium">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                        <span>返回前庭</span>
+                    </button>
+                </div>
+                <!-- Gallery Grid -->
+                <div class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 overflow-y-auto max-h-[60vh] pr-2 custom-scrollbar">
+                    <div v-for="p in poetsDB" :key="p.id" 
+                         class="flex flex-col items-center p-3 rounded-xl border transition-all duration-300"
+                         :class="unlockedPoets.includes(p.id) ? 'bg-white border-blue-100 shadow-sm hover:shadow-md' : 'bg-gray-50 border-gray-100 opacity-60'">
+                        <div class="w-14 h-14 rounded-full flex items-center justify-center mb-2"
+                             :class="unlockedPoets.includes(p.id) ? 'bg-blue-50 text-exaBlue font-bold text-xl font-serif' : 'bg-gray-200 text-gray-400 font-medium'">
+                             {{ unlockedPoets.includes(p.id) ? p.name.charAt(0) : '?' }}
+                        </div>
+                        <div class="text-xs font-semibold" :class="unlockedPoets.includes(p.id) ? 'text-gray-800' : 'text-gray-400'">
+                             {{ unlockedPoets.includes(p.id) ? p.name : '未唤醒' }}
+                        </div>
+                        <div v-if="unlockedPoets.includes(p.id)" class="text-[10px] text-exaBlue mt-0.5 font-mono">{{ p.mbti_type }}</div>
+                    </div>
+                </div>

@@ -1,0 +1,148 @@
+{
+  "poet_id": "朱翌",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.4884,
+    "sentiment_distribution": {
+      "positive": 0.46,
+      "neutral": 0.04,
+      "negative": 0.5
+    },
+    "emotional_volatility": 0.4384,
+    "darkest_poems": [
+      "送山芥與徐稚山",
+      "十月旦讀子美北風吹瘴癘羸老思散策之句初寮嘗作十詩因次其韻  其一○",
+      "羣玉亭"
+    ],
+    "brightest_poems": [
+      "簡宗人利賓",
+      "題校書圖",
+      "過秀野亭觀趙昌花"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 95,
+      "solitary": 80,
+      "abstract": 130,
+      "nature_concrete": 311,
+      "emotion": 67,
+      "rational": 85,
+      "action_driven": 74,
+      "wandering": 95,
+      "dark": 100,
+      "bright": 174
+    },
+    "imagery_ratios": {
+      "social": 0.0784,
+      "solitary": 0.0661,
+      "abstract": 0.1073,
+      "nature_concrete": 0.2568,
+      "emotion": 0.0553,
+      "rational": 0.0702,
+      "action_driven": 0.0611,
+      "wandering": 0.0784,
+      "dark": 0.0826,
+      "bright": 0.1437
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 65
+      },
+      {
+        "word": "日",
+        "count": 39
+      },
+      {
+        "word": "生",
+        "count": 38
+      },
+      {
+        "word": "客",
+        "count": 28
+      },
+      {
+        "word": "笑",
+        "count": 28
+      },
+      {
+        "word": "花",
+        "count": 28
+      },
+      {
+        "word": "月",
+        "count": 27
+      },
+      {
+        "word": "行",
+        "count": 26
+      },
+      {
+        "word": "空",
+        "count": 24
+      },
+      {
+        "word": "清",
+        "count": 22
+      },
+      {
+        "word": "心",
+        "count": 22
+      },
+      {
+        "word": "事",
+        "count": 22
+      },
+      {
+        "word": "去",
+        "count": 22
+      },
+      {
+        "word": "水",
+        "count": 20
+      },
+      {
+        "word": "苦",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5429,
+      "N_score": 0.2948,
+      "F_score": 0.4408,
+      "P_score": 0.5621
+    },
+    "dark_bright_ratio": 0.635
+  },
+  "style": {
+    "total_chars": 11582,
+    "heroic_score": 0.3398,
+    "style_label": "婉约",
+    "allusion_density": 0.2418,
+    "realistic_score": 0.4513,
+    "romantic_score": 0.5487,
+    "raw_counts": {
+      "heroic": 35,
+      "gentle": 68,
+      "allusions": 28,
+      "realistic": 51,
+      "romantic": 62
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4414,
+    "N_vs_S": 0.4217,
+    "F_vs_T": 0.6588,
+    "P_vs_J": 0.5621,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

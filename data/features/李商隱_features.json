@@ -1,0 +1,148 @@
+{
+  "poet_id": "李商隱",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.552,
+    "sentiment_distribution": {
+      "positive": 0.56,
+      "neutral": 0.02,
+      "negative": 0.42
+    },
+    "emotional_volatility": 0.4068,
+    "darkest_poems": [
+      "七月二十八日夜與王鄭二秀才聽雨後夢作",
+      "重過聖女祠",
+      "少年"
+    ],
+    "brightest_poems": [
+      "蠅蜨雞麝鷥鳳等成篇",
+      "相和歌辭 江南曲",
+      "送崔珏往西川"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 86,
+      "solitary": 41,
+      "abstract": 55,
+      "nature_concrete": 169,
+      "emotion": 52,
+      "rational": 23,
+      "action_driven": 29,
+      "wandering": 44,
+      "dark": 74,
+      "bright": 105
+    },
+    "imagery_ratios": {
+      "social": 0.1268,
+      "solitary": 0.0605,
+      "abstract": 0.0811,
+      "nature_concrete": 0.2493,
+      "emotion": 0.0767,
+      "rational": 0.0339,
+      "action_driven": 0.0428,
+      "wandering": 0.0649,
+      "dark": 0.1091,
+      "bright": 0.1549
+    },
+    "top_imagery_words": [
+      {
+        "word": "夜",
+        "count": 20
+      },
+      {
+        "word": "客",
+        "count": 18
+      },
+      {
+        "word": "雨",
+        "count": 17
+      },
+      {
+        "word": "花",
+        "count": 17
+      },
+      {
+        "word": "香",
+        "count": 17
+      },
+      {
+        "word": "笑",
+        "count": 16
+      },
+      {
+        "word": "春",
+        "count": 16
+      },
+      {
+        "word": "清",
+        "count": 15
+      },
+      {
+        "word": "空",
+        "count": 14
+      },
+      {
+        "word": "生",
+        "count": 14
+      },
+      {
+        "word": "城",
+        "count": 13
+      },
+      {
+        "word": "日",
+        "count": 13
+      },
+      {
+        "word": "好",
+        "count": 13
+      },
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "魂",
+        "count": 12
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6772,
+      "N_score": 0.2455,
+      "F_score": 0.6933,
+      "P_score": 0.6027
+    },
+    "dark_bright_ratio": 0.5866
+  },
+  "style": {
+    "total_chars": 5600,
+    "heroic_score": 0.1772,
+    "style_label": "婉约",
+    "allusion_density": 0.1964,
+    "realistic_score": 0.2973,
+    "romantic_score": 0.7027,
+    "raw_counts": {
+      "heroic": 14,
+      "gentle": 65,
+      "allusions": 11,
+      "realistic": 22,
+      "romantic": 52
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4272,
+    "N_vs_S": 0.4741,
+    "F_vs_T": 0.7534,
+    "P_vs_J": 0.6027,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

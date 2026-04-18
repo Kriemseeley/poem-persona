@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Poet Persona | 诗词人格测试</title>
+    <!-- Vue 3 -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- HTML2Canvas -->
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <!-- QRCode.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+                        serif: ['"Noto Serif SC"', '"Songti TC"', 'serif'],
+                    },
+                    colors: {
+                        exaBlue: '#2563eb', // A sophisticated blue
+                        exaDark: '#0f172a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #0f172a;
+            -webkit-font-smoothing: antialiased;
+            background-image: radial-gradient(circle at 15% 50%, rgba(37, 99, 235, 0.03), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(37, 99, 235, 0.04), transparent 25%);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .fade-enter-active,
+        .fade-leave-active {
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        .fade-enter-from,
+        .fade-leave-to {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        /* Custom scrollbar for minimal look */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #e2e8f0;
+            border-radius: 10px;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+
+        .option-btn {
+            transition: all 0.2s ease;
+        }
+
+        .option-btn:hover {
+            border-color: #2563eb;
+            background-color: #eff6ff;
+            transform: translateY(-1px);
+        }
+
+        /* The decorative brush elements similar to the abstract map in the image */
+        .abstract-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            opacity: 0.4;
+            pointer-events: none;
+            background-image: url('data:image/svg+xml;utf8,<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="%2394a3b8" opacity="0.4"/></pattern></defs><rect width="100%" height="100%" fill="url(%23dots)"/></svg>');
+            mask-image: radial-gradient(ellipse at center, transparent 30%, black 100%);
+            -webkit-mask-image: radial-gradient(ellipse at center, transparent 20%, black 100%);
+        }
+
+        /* The floating poetry quotes background effect */
+        .floating-quote-bg {
+            position: fixed;
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            font-family: '华文行楷', 'STXingkai', 'Xingkai SC', '行楷-简', 'FZXingKai-S04S', '方正行楷简体', 'Noto Serif SC', 'Songti TC', serif;
+            color:  #64748b;
+            pointer-events: none;
+            user-select: none;
+            line-height: 2.0;
+            letter-spacing: 0.15em;
+            max-height: 450px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        @keyframes floatInOut {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            15% {
+                opacity: var(--base-opacity);
+                transform: translateY(0px);
+            }
+
+            85% {
+                opacity: var(--base-opacity);
+                transform: translateY(-15px);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(-40px);
+            }
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col items-center justify-center relative overflow-x-hidden">
+    <!-- Background Pattern -->
+    <div class="abstract-bg"></div>
+
+    <div id="app" class="w-full max-w-2xl px-4 pt-20 pb-10 flex-1 flex flex-col justify-center">
+        <!-- Exa-like Navbar -->
+        <nav class="fixed top-0 w-full bg-exaBlue text-white h-1 absolute top-0 left-0 z-50"></nav>
+        <div class="fixed top-1 left-0 w-full bg-white/90 backdrop-blur-md z-50 px-6 py-4 flex justify-between items-center border-b border-gray-100">
+            <div @click="state = 'start'; loadData()" class="flex items-center space-x-2 cursor-pointer">
+                <svg class="text-exaBlue w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                <span class="font-semibold text-lg tracking-tight text-gray-900">Poet Persona</span>
+            </div>
+            <div class="flex items-center space-x-6">
+                <div @click="state = 'gallery'" class="text-sm font-medium text-gray-500 hover:text-gray-900 cursor-pointer flex items-center space-x-1 group">
+                    <svg class="w-4 h-4 group-hover:text-exaBlue transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    <span>灵魂图鉴</span>
+                </div>
+                <div class="text-sm font-medium text-gray-500 hover:text-gray-900 cursor-pointer">关于</div>
+            </div>
+        </div>
+
+        <!-- Start Page -->
+        <!-- Start Page Layout Component -->
+        <transition name="fade" mode="out-in">
+            <component :is="currentComponent" :key="state"></component>
+        </transition>
+    </div>
+
+    <script>
+        const { createApp, ref, reactive, computed, onMounted, defineAsyncComponent, watch } = Vue
+
+        const loadHtml = (name) => defineAsyncComponent(async () => {
+            const template = await (await fetch(`pages/${name}.html`)).text();
+            return {
+                template,
+                setup() { return window.__appState; }
+            };
+        });
+
+        createApp({
+            components: {
+                'page-start': loadHtml('start'),
+                'page-mode': loadHtml('mode'),
+                'page-question': loadHtml('question'),
+                'page-ask_bonus': loadHtml('ask_bonus'),
+                'page-bonus_question': loadHtml('bonus_question'),
+                'page-gallery': loadHtml('gallery'),
+                'page-loading': loadHtml('loading'),
+                'page-result': loadHtml('result')
+            },
+            setup() {
+                const validStates = ['start', 'mode', 'question', 'ask_bonus', 'bonus_question', 'loading', 'result', 'gallery'];
+                const getInitialState = () => {
+                    const hash = window.location.hash.slice(1);
+                    return validStates.includes(hash) ? hash : 'start';
+                };
+                
+                const state = ref(getInitialState()) // Auto-resolved default page
+                
+                watch(state, (newState) => {
+                    if (window.location.hash !== `#${newState}`) {
+                        window.history.pushState(null, '', `#${newState}`);
+                    }
+                });
+                const allQuestions = ref([])
+                const activeQuestions = ref([])
+                const currentIndex = ref(0)
+                const scores = reactive({ E_I: 50, N_S: 50, F_T: 50, P_J: 50 })
+                const poetsDB = ref([])
+                const resultPoet = ref(null)
+                const unlockedPoets = ref([])
+                let floatingInterval = null;
+
+                // --- Audio System ---
+                const bgmAudio = new Audio('assets/audio/bgm_guqin.mp3');
+                bgmAudio.loop = true;
+                
+                const sfxMap = {
+                    I: new Audio('assets/audio/sfx_I_water.mp3'),
+                    E: new Audio('assets/audio/sfx_E_market.mp3'),
+                    T: new Audio('assets/audio/sfx_T_chess.mp3'),
+                    F: new Audio('assets/audio/sfx_F_chime.mp3'),
+                    default: new Audio('assets/audio/sfx_default.mp3')
+                };
+
+                const playSfx = (type) => {
+                    const audio = sfxMap[type] || sfxMap.default;
+                    if (audio) {
+                        const clone = audio.cloneNode(true);
+                        clone.volume = 0.5;
+                        clone.play().catch(e => console.log('SFX play blocked:', e));
+                    }
+                }
+
+                // Bonus tracking
+                const bonusQuestions = ref([]);
+                const currentBonusIndex = ref(0);
+                const likedPoets = ref([]);
+
+                // 欧式距离计算
+                const calculateDistance = (u, p) => {
+                    let sum = 0;
+                    ['E_I', 'N_S', 'F_T', 'P_J'].forEach(dim => {
+                        const uVal = Number(u[dim]) || 50;
+                        const pVal = Number(p[dim]) || 50;
+                        sum += Math.pow(uVal - pVal, 2);
+                    });
+                    return Math.sqrt(sum);
+                }
+
+                // 从分数推导 MBTI 类型字符串（每维以 50 为阈值）
+                const scoresToMBTI = (s) =>
+                    (s.E_I >= 50 ? 'E' : 'I') +
+                    (s.N_S >= 50 ? 'S' : 'N') +
+                    (s.F_T >= 50 ? 'F' : 'T') +
+                    (s.P_J >= 50 ? 'P' : 'J');
+
+                const loadData = async () => {
+                    try {
+                        const [qRes, pRes] = await Promise.all([
+                            fetch('questions.json'),
+                            fetch('frontend_poets_db.json')
+                        ]);
+                        allQuestions.value = await qRes.json();
+                        poetsDB.value = await pRes.json();
+
+                        // Load unlocked poets
+                        const saved = localStorage.getItem('poet_gallery');
+                        if (saved) unlockedPoets.value = JSON.parse(saved);
+
+                        startFloatingQuotes(); // 启动动态文字背景
+
+                        // Listen to URL backward/forward
+                        window.addEventListener('hashchange', () => {
+                            const hash = window.location.hash.slice(1);
+                            if (validStates.includes(hash) && state.value !== hash) {
+                                state.value = hash;
+                            }
+                        });
+                    } catch (e) {
+                        console.error('Failed to load DB:', e);
+                    }
+                }
+                // 浮现诗句效果配置：深度分层系统
+                // ===================================================
+                const SPAWN_INTERVAL = 900;
+                const PREFILL_COUNT = 15;
+                const DEPTH_LAYERS = [
+                    { z: -2, opacity: 0.6, size: '1.7rem', duration: 8000,  blur: '0px' },   // 近景
+                    { z: -3, opacity: 0.35, size: '1.2rem', duration: 12000, blur: '0.5px' }, // 中景
+                    { z: -4, opacity: 0.15, size: '0.9rem', duration: 18000, blur: '1px' }    // 远景
+                ];
+
+                // 槽位系统升级：采用更细密的 12x4 网格
+                const COLS_COUNT = 12;
+                const ROWS_COUNT = 4;
+                const occupiedSlots = new Set();
+
+                let availableSigs = [];
+                const spawnQuote = (container, sigs) => {
+                    const free = [];
+                    for (let c = 0; c < COLS_COUNT; c++)
+                        for (let r = 0; r < ROWS_COUNT; r++)
+                            if (!occupiedSlots.has(`${c}-${r}`)) free.push([c, r]);
+                    
+                    if (free.length === 0) return;
+
+                    // 挑选位置
+                    const [c, r] = free[Math.floor(Math.random() * free.length)];
+                    const key = `${c}-${r}`;
+                    occupiedSlots.add(key);
+
+                    // 随机分配深度层级
+                    const layer = DEPTH_LAYERS[Math.floor(Math.random() * DEPTH_LAYERS.length)];
+
+                    const el = document.createElement('div');
+                    el.className = 'floating-quote-bg';
+                    
+                    // 动态注入分层样式
+                    el.style.setProperty('--base-opacity', layer.opacity);
+                    el.style.zIndex = layer.z;
+                    el.style.fontSize = layer.size;
+                    el.style.filter = `blur(${layer.blur})`;
+                    el.style.animation = `floatInOut ${layer.duration}ms ease-in-out forwards`;
+                    
+                    // 绝对排重内容抽取
+                    if (availableSigs.length === 0) {
+                        availableSigs = [...new Set(sigs)];
+                        for (let i = availableSigs.length - 1; i > 0; i--) {
+                            const j = Math.floor(Math.random() * (i + 1));
+                            [availableSigs[i], availableSigs[j]] = [availableSigs[j], availableSigs[i]];
+                        }
+                    }
+                    el.innerText = availableSigs.pop();
+                    
+                    // 计算位置：网格 + 随机偏移
+                    const leftPos = (c * (100 / COLS_COUNT)) + (Math.random() * 5);
+                    const topPos = (r * (100 / ROWS_COUNT)) + (Math.random() * 8);
+                    
+                    el.style.left = `${leftPos}%`;
+                    el.style.top = `${topPos}%`;
+
+                    container.appendChild(el);
+                    
+                    // 销毁监听：与动画时长挂钩
+                    setTimeout(() => {
+                        occupiedSlots.delete(key);
+                        if (el.parentNode) el.parentNode.removeChild(el);
+                    }, layer.duration + 500);
+                };
+
+                const startFloatingQuotes = () => {
+                    if (floatingInterval) clearInterval(floatingInterval);
+                    const container = document.body;
+
+                    const sigs = poetsDB.value.flatMap(p => {
+                        const sig = p.bonus_quote;
+                        if (!sig || sig === '暂无诗句' || sig.includes('（') || sig.includes('(') ||
+                            sig.includes('需') || sig.includes('暂未')) return [];
+                        return sig.split('。')
+                            .map(s => s.trim())
+                            .filter(s => s.length >= 4 && s.length <= 22);
+                    });
+                    if (sigs.length === 0) return;
+                    
+                    availableSigs = []; 
+
+                    for (let i = 0; i < PREFILL_COUNT; i++)
+                        setTimeout(() => spawnQuote(container, sigs), i * 600); 
+
+                    floatingInterval = setInterval(() => spawnQuote(container, sigs), SPAWN_INTERVAL);
+                };
+
+
+                onMounted(() => {
+                    loadData();
+                });
+
+                const currentQuestion = computed(() => activeQuestions.value[currentIndex.value] || {})
+
+                const startTest = () => {
+                    if (allQuestions.value.length === 0) {
+                        alert("数据还在加载，请稍等...");
+                        return;
+                    }
+                    // Start immersive BGM
+                    if (bgmAudio.paused) {
+                        bgmAudio.volume = 0.3; // Soft background ambient
+                        bgmAudio.play().catch(e => console.log('BGM play blocked:', e));
+                    }
+                    state.value = 'mode';
+                }
+
+                const selectMode = (count) => {
+                    // 洗牌并截取
+                    let shuffled = [...allQuestions.value];
+                    for (let i = shuffled.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+                    }
+                    // 防御性：题库如果不够，取全部
+                    const finalCount = Math.min(count, shuffled.length);
+                    activeQuestions.value = shuffled.slice(0, finalCount);
+                    currentIndex.value = 0;
+                    state.value = 'question';
+                }
+
+                const selectOption = (option) => {
+                    // Update scores
+                    let primaryDim = null;
+                    let primaryVal = 0;
+                    if (option.impact) {
+                        for (const [dim, val] of Object.entries(option.impact)) {
+                            scores[dim] += val
+                            if (Math.abs(val) > Math.abs(primaryVal)) {
+                                primaryDim = dim;
+                                primaryVal = val;
+                            }
+                        }
+                    }
+                    
+                    // Trigger Audio Immersion based on MBTI dimension shifted
+                    if (primaryDim === 'E_I' && primaryVal < 0) playSfx('I');
+                    else if (primaryDim === 'E_I' && primaryVal > 0) playSfx('E');
+                    else if (primaryDim === 'F_T' && primaryVal < 0) playSfx('T');
+                    else if (primaryDim === 'F_T' && primaryVal > 0) playSfx('F');
+                    else playSfx('default');
+
+                    if (currentIndex.value < activeQuestions.value.length - 1) {
+                        currentIndex.value++
+                    } else {
+                        state.value = 'ask_bonus';
+                    }
+                }
+
+                const startBonus = () => {
+                    const userMBTI = scoresToMBTI(scores);
+                    const matchingPoets = poetsDB.value.filter(p => p.mbti_type === userMBTI && p.bonus_quote);
+
+                    // Shuffle poets pool
+                    for (let i = matchingPoets.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [matchingPoets[i], matchingPoets[j]] = [matchingPoets[j], matchingPoets[i]];
+                    }
+
+                    let poolList = matchingPoets;
+                    if (poolList.length === 0) {
+                        // Fallback completely to avoid crash if bucket is completely empty
+                        poolList = poetsDB.value.filter(p => p.bonus_quote);
+                        // Shuffle fallback
+                        for (let i = poolList.length - 1; i > 0; i--) {
+                            const j = Math.floor(Math.random() * (i + 1));
+                            [poolList[i], poolList[j]] = [poolList[j], poolList[i]];
+                        }
+                    }
+
+                    const needed = poolList; // We will extract unique up to 16
+                    const questions = [];
+                    const seenSigs = new Set();
+                    const seenPoets = new Set();
+                    let currentQuestionOptions = [];
+
+                    for (const p of needed) {
+                        // Normalize poet name removing punctuation or spaces just in case
+                        const normalizedName = p.name ? p.name.trim() : '';
+
+                        if (!seenSigs.has(p.bonus_quote) && !seenPoets.has(normalizedName) && p.bonus_quote !== '暂无诗句') {
+                            seenSigs.add(p.bonus_quote);
+                            if (normalizedName) seenPoets.add(normalizedName);
+
+                            currentQuestionOptions.push({ poetId: p.id, text: p.bonus_quote });
+
+                            if (currentQuestionOptions.length === 4) {
+                                questions.push({
+                                    title: "以下绝句篇章，哪句或哪些更刺痛你的心脏？",
+                                    options: currentQuestionOptions,
+                                    selected: [],
+                                    noneChecked: false
+                                });
+                                currentQuestionOptions = [];
+                            }
+                        }
+                    }
+
+                    // Push any remaining options as a final question
+                    if (currentQuestionOptions.length > 0) {
+                        questions.push({
+                            title: "以下绝句篇章，哪句或哪些更刺痛你的心脏？",
+                            options: currentQuestionOptions,
+                            selected: [],
+                            noneChecked: false
+                        });
+                    }
+
+                    bonusQuestions.value = questions;
+                    currentBonusIndex.value = 0;
+                    likedPoets.value = [];
+                    state.value = 'bonus_question';
+                }
+
+                const handleBonusNone = (q) => {
+                    if (q.noneChecked) {
+                        q.selected = [];
+                    }
+                }
+                const handleBonusSelect = (q) => {
+                    if (q.selected.length > 0) {
+                        q.noneChecked = false;
+                    }
+                }
+
+                const nextBonus = () => {
+                    const currentQ = bonusQuestions.value[currentBonusIndex.value];
+                    if (currentQ.selected.length > 0) {
+                        likedPoets.value.push(...currentQ.selected);
+                    }
+
+                    if (currentBonusIndex.value < bonusQuestions.value.length - 1) {
+                        currentBonusIndex.value++;
+                    } else {
+                        finishTest(true);
+                    }
+                }
+
+                const earlyExitBonus = () => {
+                    const currentQ = bonusQuestions.value[currentBonusIndex.value];
+                    if (currentQ.selected.length > 0) {
+                        likedPoets.value.push(...currentQ.selected);
+                    }
+                    finishTest(true);
+                }
+
+                const finishTest = (fromBonus = false) => {
+                    state.value = 'loading'
+
+                    // Simulate processing time 1.5s for perceived value
+                    setTimeout(() => {
+                        // Step 1: 从分数推算主轴 MBTI
+                        const userMBTI = scoresToMBTI(scores);
+
+                        // Step 2: 确认收网池
+                        let pool = [];
+                        if (fromBonus && likedPoets.value.length > 0) {
+                            // 若附加题勾选了偏好，则最后的结果只允许从喜欢的对应诗人中浮现
+                            pool = poetsDB.value.filter(p => likedPoets.value.includes(p.id) && p.scores);
+                        } else {
+                            // 原桶匹配降级逻辑
+                            const bucket = poetsDB.value.filter(p => p.mbti_type === userMBTI && p.scores);
+                            pool = bucket.length > 0 ? bucket : poetsDB.value.filter(p => p.scores);
+                        }
+
+                        // Step 3: 在过滤池中算欧氏最近邻
+                        if (pool.length === 0) {
+                            pool = poetsDB.value;
+                        }
+                        resultPoet.value = pool.reduce((prev, curr) => {
+                            const distP = calculateDistance(scores, prev.scores || {});
+                            const distC = calculateDistance(scores, curr.scores || {});
+                            return distC < distP ? curr : prev;
+                        });
+
+                        // Unlock and save to gallery
+                        if (resultPoet.value && !unlockedPoets.value.includes(resultPoet.value.id)) {
+                            unlockedPoets.value.push(resultPoet.value.id);
+                            localStorage.setItem('poet_gallery', JSON.stringify(unlockedPoets.value));
+                        }
+
+                        state.value = 'result';
+
+                        // Render QR Code after DOM updates
+                        setTimeout(() => {
+                            const qrContainer = document.getElementById('qrcode');
+                            if (qrContainer) {
+                                qrContainer.innerHTML = ''; // clear previous
+                                new QRCode(qrContainer, {
+                                    text: window.location.href,
+                                    width: 40,
+                                    height: 40,
+                                    colorDark: "#0f172a",
+                                    colorLight: "#f3f4f6", // match bg-gray-100
+                                    correctLevel: QRCode.CorrectLevel.L
+                                });
+                            }
+                        }, 100);
+                    }, 1200)
+                }
+
+                const restart = () => {
+                    state.value = 'start'
+                    currentIndex.value = 0
+                    scores.E_I = 50
+                    scores.N_S = 50
+                    scores.F_T = 50
+                    scores.P_J = 50
+                }
+
+                const saveImage = async () => {
+                    const card = document.getElementById('result-card')
+                    if (!card) return
+
+                    // Temporary hide blurry aesthetic elements to prevent html2canvas color glitch blocks
+                    const blurs = card.querySelectorAll('.blur-3xl, .blur-2xl');
+                    blurs.forEach(el => el.style.opacity = '0');
+                    const oldBg = card.style.backgroundColor;
+                    card.style.backgroundColor = '#ffffff';
+
+                    try {
+                        const canvas = await html2canvas(card, {
+                            scale: 2,
+                            useCORS: true,
+                            allowTaint: false,
+                            backgroundColor: '#ffffff'
+                        });
+
+                        // Download trigger
+                        const link = document.createElement('a');
+                        link.download = `poet_persona_${resultPoet.value.id || 'result'}.png`;
+                        link.href = canvas.toDataURL('image/png');
+                        link.click();
+                    } catch (e) {
+                        console.error('Canvas generation failed', e);
+                        alert("生成海报失败，请稍后再试。");
+                    } finally {
+                        // Restore aesthetic elements
+                        blurs.forEach(el => el.style.opacity = '');
+                        card.style.backgroundColor = oldBg;
+                    }
+                }
+                const currentComponent = computed(() => `page-${state.value}`);
+
+                // App context exposed to all templates
+                const appState = {
+                    state, allQuestions, activeQuestions, currentIndex, scores, poetsDB, resultPoet, unlockedPoets,
+                    bonusQuestions, currentBonusIndex, likedPoets, currentQuestion,
+                    calculateDistance, scoresToMBTI, loadData, spawnQuote, startFloatingQuotes,
+                    startTest, selectMode, selectOption, startBonus, handleBonusNone, handleBonusSelect,
+                    nextBonus, earlyExitBonus, finishTest, saveImage, restart
+                };
+                window.__appState = appState;
+
+                return {
+                    ...appState,
+                    currentComponent
+                };
+            }
+        }).mount('#app')
+    </script>
+</body>
+
+</html>

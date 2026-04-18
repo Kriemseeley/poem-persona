@@ -1,0 +1,148 @@
+{
+  "poet_id": "蕭立之",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6205,
+    "sentiment_distribution": {
+      "positive": 0.61,
+      "neutral": 0.05,
+      "negative": 0.34
+    },
+    "emotional_volatility": 0.4294,
+    "darkest_poems": [
+      "次韻答廬陵張新恩",
+      "郴旱檄北湖龍",
+      "春寒家"
+    ],
+    "brightest_poems": [
+      "壽何府判易齋",
+      "砥柱亭同寮分韻得雨字",
+      "馬順文裒金買登仕爲漕試計戲題其取青券"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 159,
+      "solitary": 116,
+      "abstract": 140,
+      "nature_concrete": 455,
+      "emotion": 77,
+      "rational": 46,
+      "action_driven": 49,
+      "wandering": 115,
+      "dark": 207,
+      "bright": 212
+    },
+    "imagery_ratios": {
+      "social": 0.1009,
+      "solitary": 0.0736,
+      "abstract": 0.0888,
+      "nature_concrete": 0.2887,
+      "emotion": 0.0489,
+      "rational": 0.0292,
+      "action_driven": 0.0311,
+      "wandering": 0.073,
+      "dark": 0.1313,
+      "bright": 0.1345
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 71
+      },
+      {
+        "word": "客",
+        "count": 58
+      },
+      {
+        "word": "生",
+        "count": 56
+      },
+      {
+        "word": "花",
+        "count": 55
+      },
+      {
+        "word": "日",
+        "count": 44
+      },
+      {
+        "word": "雨",
+        "count": 40
+      },
+      {
+        "word": "寒",
+        "count": 39
+      },
+      {
+        "word": "心",
+        "count": 38
+      },
+      {
+        "word": "空",
+        "count": 38
+      },
+      {
+        "word": "月",
+        "count": 38
+      },
+      {
+        "word": "春",
+        "count": 37
+      },
+      {
+        "word": "水",
+        "count": 32
+      },
+      {
+        "word": "梅",
+        "count": 30
+      },
+      {
+        "word": "落",
+        "count": 30
+      },
+      {
+        "word": "仙",
+        "count": 26
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5782,
+      "N_score": 0.2353,
+      "F_score": 0.626,
+      "P_score": 0.7012
+    },
+    "dark_bright_ratio": 0.506
+  },
+  "style": {
+    "total_chars": 11216,
+    "heroic_score": 0.3438,
+    "style_label": "婉约",
+    "allusion_density": 0.3388,
+    "realistic_score": 0.4952,
+    "romantic_score": 0.5048,
+    "raw_counts": {
+      "heroic": 44,
+      "gentle": 84,
+      "allusions": 38,
+      "realistic": 103,
+      "romantic": 105
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.461,
+    "N_vs_S": 0.37,
+    "F_vs_T": 0.7424,
+    "P_vs_J": 0.7012,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

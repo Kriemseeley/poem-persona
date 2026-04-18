@@ -1,0 +1,148 @@
+{
+  "poet_id": "徐積",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5525,
+    "sentiment_distribution": {
+      "positive": 0.53,
+      "neutral": 0.02,
+      "negative": 0.45
+    },
+    "emotional_volatility": 0.4415,
+    "darkest_poems": [
+      "大河上天章公顧子敦",
+      "送程守",
+      "俊老行送林次中赴都司"
+    ],
+    "brightest_poems": [
+      "贈呂帥",
+      "和李自明",
+      "送王潜聖"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 311,
+      "solitary": 124,
+      "abstract": 219,
+      "nature_concrete": 557,
+      "emotion": 148,
+      "rational": 122,
+      "action_driven": 99,
+      "wandering": 174,
+      "dark": 179,
+      "bright": 288
+    },
+    "imagery_ratios": {
+      "social": 0.14,
+      "solitary": 0.0558,
+      "abstract": 0.0986,
+      "nature_concrete": 0.2508,
+      "emotion": 0.0666,
+      "rational": 0.0549,
+      "action_driven": 0.0446,
+      "wandering": 0.0783,
+      "dark": 0.0806,
+      "bright": 0.1297
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 111
+      },
+      {
+        "word": "心",
+        "count": 100
+      },
+      {
+        "word": "山",
+        "count": 81
+      },
+      {
+        "word": "春",
+        "count": 74
+      },
+      {
+        "word": "酒",
+        "count": 64
+      },
+      {
+        "word": "客",
+        "count": 64
+      },
+      {
+        "word": "水",
+        "count": 57
+      },
+      {
+        "word": "生",
+        "count": 55
+      },
+      {
+        "word": "月",
+        "count": 48
+      },
+      {
+        "word": "吟",
+        "count": 45
+      },
+      {
+        "word": "日",
+        "count": 45
+      },
+      {
+        "word": "笑",
+        "count": 44
+      },
+      {
+        "word": "去",
+        "count": 43
+      },
+      {
+        "word": "清",
+        "count": 40
+      },
+      {
+        "word": "歌",
+        "count": 38
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7149,
+      "N_score": 0.2822,
+      "F_score": 0.5481,
+      "P_score": 0.6374
+    },
+    "dark_bright_ratio": 0.6167
+  },
+  "style": {
+    "total_chars": 19619,
+    "heroic_score": 0.4201,
+    "style_label": "兼融",
+    "allusion_density": 0.3058,
+    "realistic_score": 0.3472,
+    "romantic_score": 0.6528,
+    "raw_counts": {
+      "heroic": 71,
+      "gentle": 98,
+      "allusions": 60,
+      "realistic": 67,
+      "romantic": 126
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5675,
+    "N_vs_S": 0.4675,
+    "F_vs_T": 0.7156,
+    "P_vs_J": 0.6374,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

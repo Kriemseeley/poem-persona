@@ -1,0 +1,148 @@
+{
+  "poet_id": "luobinwang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8582,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2912,
+    "darkest_poems": [
+      "于易水送人",
+      "送郑少府入辽共赋侠客远从戎",
+      "在军登城楼"
+    ],
+    "brightest_poems": [
+      "代李敬业传檄天下文",
+      "帝京篇",
+      "在狱咏蝉·并序"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 40,
+      "solitary": 18,
+      "abstract": 46,
+      "nature_concrete": 62,
+      "emotion": 30,
+      "rational": 24,
+      "action_driven": 26,
+      "wandering": 32,
+      "dark": 34,
+      "bright": 20
+    },
+    "imagery_ratios": {
+      "social": 0.1205,
+      "solitary": 0.0542,
+      "abstract": 0.1386,
+      "nature_concrete": 0.1867,
+      "emotion": 0.0904,
+      "rational": 0.0723,
+      "action_driven": 0.0783,
+      "wandering": 0.0964,
+      "dark": 0.1024,
+      "bright": 0.0602
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 18
+      },
+      {
+        "word": "心",
+        "count": 18
+      },
+      {
+        "word": "风",
+        "count": 9
+      },
+      {
+        "word": "功",
+        "count": 8
+      },
+      {
+        "word": "来",
+        "count": 7
+      },
+      {
+        "word": "水",
+        "count": 6
+      },
+      {
+        "word": "思",
+        "count": 6
+      },
+      {
+        "word": "影",
+        "count": 6
+      },
+      {
+        "word": "城",
+        "count": 5
+      },
+      {
+        "word": "道",
+        "count": 5
+      },
+      {
+        "word": "无",
+        "count": 5
+      },
+      {
+        "word": "山",
+        "count": 5
+      },
+      {
+        "word": "日",
+        "count": 5
+      },
+      {
+        "word": "寒",
+        "count": 5
+      },
+      {
+        "word": "生",
+        "count": 5
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6897,
+      "N_score": 0.4259,
+      "F_score": 0.5556,
+      "P_score": 0.5517
+    },
+    "dark_bright_ratio": 0.3704
+  },
+  "style": {
+    "total_chars": 1963,
+    "heroic_score": 0.4048,
+    "style_label": "兼融",
+    "allusion_density": 0.5094,
+    "realistic_score": 0.3714,
+    "romantic_score": 0.6286,
+    "raw_counts": {
+      "heroic": 17,
+      "gentle": 25,
+      "allusions": 10,
+      "realistic": 13,
+      "romantic": 22
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5473,
+    "N_vs_S": 0.5272,
+    "F_vs_T": 0.569,
+    "P_vs_J": 0.5517,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ENFP"
+    }
+  }
+}

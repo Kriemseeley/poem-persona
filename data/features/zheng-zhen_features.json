@@ -1,0 +1,148 @@
+{
+  "poet_id": "zheng-zhen",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7221,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.0,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.3748,
+    "darkest_poems": [
+      "山中杂诗四首 其三",
+      "山中杂诗四首 其一",
+      "山中杂诗四首 其四"
+    ],
+    "brightest_poems": [
+      "白水瀑布",
+      "武陵烧书叹并序",
+      "文待诏凤兮砚歌并序"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 11,
+      "solitary": 9,
+      "abstract": 22,
+      "nature_concrete": 50,
+      "emotion": 15,
+      "rational": 4,
+      "action_driven": 13,
+      "wandering": 18,
+      "dark": 21,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0618,
+      "solitary": 0.0506,
+      "abstract": 0.1236,
+      "nature_concrete": 0.2809,
+      "emotion": 0.0843,
+      "rational": 0.0225,
+      "action_driven": 0.073,
+      "wandering": 0.1011,
+      "dark": 0.118,
+      "bright": 0.0843
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 10
+      },
+      {
+        "word": "无",
+        "count": 9
+      },
+      {
+        "word": "山",
+        "count": 7
+      },
+      {
+        "word": "云",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "守",
+        "count": 5
+      },
+      {
+        "word": "去",
+        "count": 5
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "石",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      },
+      {
+        "word": "落",
+        "count": 4
+      },
+      {
+        "word": "神",
+        "count": 3
+      },
+      {
+        "word": "雨",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.55,
+      "N_score": 0.3056,
+      "F_score": 0.7895,
+      "P_score": 0.5806
+    },
+    "dark_bright_ratio": 0.4167
+  },
+  "style": {
+    "total_chars": 887,
+    "heroic_score": 0.3333,
+    "style_label": "婉约",
+    "allusion_density": 0.7892,
+    "realistic_score": 0.3333,
+    "romantic_score": 0.6667,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 8,
+      "allusions": 7,
+      "realistic": 10,
+      "romantic": 20
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4416,
+    "N_vs_S": 0.4861,
+    "F_vs_T": 0.7695,
+    "P_vs_J": 0.5806,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

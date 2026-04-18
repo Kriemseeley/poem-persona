@@ -1,0 +1,148 @@
+{
+  "poet_id": "劉過",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6023,
+    "sentiment_distribution": {
+      "positive": 0.59,
+      "neutral": 0.08,
+      "negative": 0.33
+    },
+    "emotional_volatility": 0.4101,
+    "darkest_poems": [
+      "嘉泰開樂日殿岩涇原郭季端邀遊鳳山自來美堂而上湖亭海觀梅坡石林無不歷覽最後登沖天樓下介亭觀騎射歌舞賦詩而歸",
+      "舟中",
+      "寄竹隠先生孫應時"
+    ],
+    "brightest_poems": [
+      "代壽韓平原  其一",
+      "謁京口張守  其二",
+      "贈鄂渚李廣文"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 162,
+      "solitary": 75,
+      "abstract": 112,
+      "nature_concrete": 329,
+      "emotion": 71,
+      "rational": 95,
+      "action_driven": 76,
+      "wandering": 106,
+      "dark": 135,
+      "bright": 132
+    },
+    "imagery_ratios": {
+      "social": 0.1253,
+      "solitary": 0.058,
+      "abstract": 0.0866,
+      "nature_concrete": 0.2544,
+      "emotion": 0.0549,
+      "rational": 0.0735,
+      "action_driven": 0.0588,
+      "wandering": 0.082,
+      "dark": 0.1044,
+      "bright": 0.1021
+    },
+    "top_imagery_words": [
+      {
+        "word": "生",
+        "count": 47
+      },
+      {
+        "word": "山",
+        "count": 46
+      },
+      {
+        "word": "日",
+        "count": 45
+      },
+      {
+        "word": "心",
+        "count": 42
+      },
+      {
+        "word": "客",
+        "count": 32
+      },
+      {
+        "word": "酒",
+        "count": 30
+      },
+      {
+        "word": "事",
+        "count": 28
+      },
+      {
+        "word": "去",
+        "count": 28
+      },
+      {
+        "word": "雨",
+        "count": 24
+      },
+      {
+        "word": "月",
+        "count": 24
+      },
+      {
+        "word": "行",
+        "count": 24
+      },
+      {
+        "word": "水",
+        "count": 23
+      },
+      {
+        "word": "花",
+        "count": 22
+      },
+      {
+        "word": "夜",
+        "count": 21
+      },
+      {
+        "word": "笑",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6835,
+      "N_score": 0.254,
+      "F_score": 0.4277,
+      "P_score": 0.5824
+    },
+    "dark_bright_ratio": 0.4944
+  },
+  "style": {
+    "total_chars": 11038,
+    "heroic_score": 0.5246,
+    "style_label": "兼融",
+    "allusion_density": 0.3171,
+    "realistic_score": 0.4553,
+    "romantic_score": 0.5447,
+    "raw_counts": {
+      "heroic": 64,
+      "gentle": 58,
+      "allusions": 35,
+      "realistic": 56,
+      "romantic": 67
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.604,
+    "N_vs_S": 0.3993,
+    "F_vs_T": 0.624,
+    "P_vs_J": 0.5824,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

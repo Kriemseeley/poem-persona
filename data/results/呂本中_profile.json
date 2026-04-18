@@ -1,0 +1,36 @@
+{
+  "poet_id": "呂本中",
+  "name": "呂本中",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 33,
+      "N_S": 28,
+      "F_T": 80,
+      "P_J": 88
+    },
+    "confidence": "high",
+    "explanation": "NLP数据显示其I（0.467）、S（0.242）、F（0.699）、P（0.737）倾向明确。生平中，他虽为官员，但敢于因反对和议而罢职，体现了内在理想主义（Fi）与原则性。其诗作情感密度高（F倾向强），意象多细腻观察（S倾向），但“似和不似”的哲思又透出直觉（N）对本质的探寻。整体行为随性（高P），不喜僵化体制，是典型的INFP“调停者”：外在温和，内在坚守自己的价值世界。"
+  },
+  "persona": {
+    "title": "诗坛理想家、温柔反骨仔",
+    "description": "人生信条：理想可以碎，但绝不跪着活。",
+    "signature_poem": "雪似梅花，梅花似雪。似和不似都奇绝。",
+    "modern_translation": "像又不像，才是绝绝子"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4669,
+    "N_vs_S": 0.2421,
+    "F_vs_T": 0.6987,
+    "P_vs_J": 0.7368,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

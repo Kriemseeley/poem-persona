@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-wentao",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8589,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2308,
+    "darkest_poems": [
+      "斑竹塘车中",
+      "禅悦二首·其二",
+      "嘉定舟中作"
+    ],
+    "brightest_poems": [
+      "读《桃花扇》传奇偶题八绝句·选—",
+      "阳湖道中",
+      "梅花"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 2,
+      "solitary": 9,
+      "abstract": 12,
+      "nature_concrete": 27,
+      "emotion": 13,
+      "rational": 2,
+      "action_driven": 3,
+      "wandering": 9,
+      "dark": 10,
+      "bright": 17
+    },
+    "imagery_ratios": {
+      "social": 0.0192,
+      "solitary": 0.0865,
+      "abstract": 0.1154,
+      "nature_concrete": 0.2596,
+      "emotion": 0.125,
+      "rational": 0.0192,
+      "action_driven": 0.0288,
+      "wandering": 0.0865,
+      "dark": 0.0962,
+      "bright": 0.1635
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 6
+      },
+      {
+        "word": "香",
+        "count": 5
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "苦",
+        "count": 4
+      },
+      {
+        "word": "清",
+        "count": 3
+      },
+      {
+        "word": "魂",
+        "count": 3
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "别",
+        "count": 3
+      },
+      {
+        "word": "美",
+        "count": 3
+      },
+      {
+        "word": "客",
+        "count": 2
+      },
+      {
+        "word": "梅",
+        "count": 2
+      },
+      {
+        "word": "无",
+        "count": 2
+      },
+      {
+        "word": "梦",
+        "count": 2
+      },
+      {
+        "word": "水",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.1818,
+      "N_score": 0.3077,
+      "F_score": 0.8667,
+      "P_score": 0.75
+    },
+    "dark_bright_ratio": 0.6296
+  },
+  "style": {
+    "total_chars": 459,
+    "heroic_score": 0.2,
+    "style_label": "婉约",
+    "allusion_density": 0.2179,
+    "realistic_score": 0.2222,
+    "romantic_score": 0.7778,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 8,
+      "allusions": 1,
+      "realistic": 2,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.1909,
+    "N_vs_S": 0.5428,
+    "F_vs_T": 0.6642,
+    "P_vs_J": 0.75,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

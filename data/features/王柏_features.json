@@ -1,0 +1,148 @@
+{
+  "poet_id": "王柏",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6014,
+    "sentiment_distribution": {
+      "positive": 0.55,
+      "neutral": 0.09,
+      "negative": 0.36
+    },
+    "emotional_volatility": 0.4085,
+    "darkest_poems": [
+      "贈仙山剛公新創香林",
+      "和伯兄新竹韻",
+      "和立齋宿友韻"
+    ],
+    "brightest_poems": [
+      "赤松即景",
+      "題砥齋",
+      "汪功父聘石友"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 96,
+      "solitary": 104,
+      "abstract": 177,
+      "nature_concrete": 208,
+      "emotion": 91,
+      "rational": 71,
+      "action_driven": 46,
+      "wandering": 65,
+      "dark": 80,
+      "bright": 170
+    },
+    "imagery_ratios": {
+      "social": 0.0866,
+      "solitary": 0.0939,
+      "abstract": 0.1597,
+      "nature_concrete": 0.1877,
+      "emotion": 0.0821,
+      "rational": 0.0641,
+      "action_driven": 0.0415,
+      "wandering": 0.0587,
+      "dark": 0.0722,
+      "bright": 0.1534
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 80
+      },
+      {
+        "word": "生",
+        "count": 38
+      },
+      {
+        "word": "清",
+        "count": 33
+      },
+      {
+        "word": "山",
+        "count": 31
+      },
+      {
+        "word": "日",
+        "count": 29
+      },
+      {
+        "word": "道",
+        "count": 26
+      },
+      {
+        "word": "事",
+        "count": 25
+      },
+      {
+        "word": "月",
+        "count": 24
+      },
+      {
+        "word": "行",
+        "count": 22
+      },
+      {
+        "word": "明",
+        "count": 22
+      },
+      {
+        "word": "春",
+        "count": 20
+      },
+      {
+        "word": "空",
+        "count": 18
+      },
+      {
+        "word": "花",
+        "count": 18
+      },
+      {
+        "word": "香",
+        "count": 17
+      },
+      {
+        "word": "新",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.48,
+      "N_score": 0.4597,
+      "F_score": 0.5617,
+      "P_score": 0.5856
+    },
+    "dark_bright_ratio": 0.68
+  },
+  "style": {
+    "total_chars": 8842,
+    "heroic_score": 0.2021,
+    "style_label": "婉约",
+    "allusion_density": 0.4863,
+    "realistic_score": 0.2581,
+    "romantic_score": 0.7419,
+    "raw_counts": {
+      "heroic": 19,
+      "gentle": 75,
+      "allusions": 43,
+      "realistic": 24,
+      "romantic": 69
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.341,
+    "N_vs_S": 0.6008,
+    "F_vs_T": 0.6893,
+    "P_vs_J": 0.5856,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

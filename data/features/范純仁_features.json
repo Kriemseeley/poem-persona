@@ -1,0 +1,148 @@
+{
+  "poet_id": "范純仁",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6256,
+    "sentiment_distribution": {
+      "positive": 0.59,
+      "neutral": 0.08,
+      "negative": 0.33
+    },
+    "emotional_volatility": 0.4136,
+    "darkest_poems": [
+      "秋意",
+      "自警",
+      "酬羅道濟黄任道見寄"
+    ],
+    "brightest_poems": [
+      "賈文元生日",
+      "和安之喜雨",
+      "和微之湖亭席上見贈"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 174,
+      "solitary": 114,
+      "abstract": 158,
+      "nature_concrete": 223,
+      "emotion": 118,
+      "rational": 91,
+      "action_driven": 59,
+      "wandering": 86,
+      "dark": 97,
+      "bright": 156
+    },
+    "imagery_ratios": {
+      "social": 0.1364,
+      "solitary": 0.0893,
+      "abstract": 0.1238,
+      "nature_concrete": 0.1748,
+      "emotion": 0.0925,
+      "rational": 0.0713,
+      "action_driven": 0.0462,
+      "wandering": 0.0674,
+      "dark": 0.076,
+      "bright": 0.1223
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 70
+      },
+      {
+        "word": "清",
+        "count": 41
+      },
+      {
+        "word": "客",
+        "count": 32
+      },
+      {
+        "word": "空",
+        "count": 30
+      },
+      {
+        "word": "生",
+        "count": 30
+      },
+      {
+        "word": "日",
+        "count": 27
+      },
+      {
+        "word": "酒",
+        "count": 26
+      },
+      {
+        "word": "道",
+        "count": 25
+      },
+      {
+        "word": "明",
+        "count": 25
+      },
+      {
+        "word": "行",
+        "count": 22
+      },
+      {
+        "word": "山",
+        "count": 21
+      },
+      {
+        "word": "游",
+        "count": 20
+      },
+      {
+        "word": "志",
+        "count": 20
+      },
+      {
+        "word": "月",
+        "count": 20
+      },
+      {
+        "word": "花",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6042,
+      "N_score": 0.4147,
+      "F_score": 0.5646,
+      "P_score": 0.5931
+    },
+    "dark_bright_ratio": 0.6166
+  },
+  "style": {
+    "total_chars": 10778,
+    "heroic_score": 0.3077,
+    "style_label": "婉约",
+    "allusion_density": 0.2598,
+    "realistic_score": 0.4309,
+    "romantic_score": 0.5691,
+    "raw_counts": {
+      "heroic": 44,
+      "gentle": 99,
+      "allusions": 28,
+      "realistic": 53,
+      "romantic": 70
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4559,
+    "N_vs_S": 0.4919,
+    "F_vs_T": 0.6959,
+    "P_vs_J": 0.5931,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

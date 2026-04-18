@@ -1,0 +1,36 @@
+{
+  "poet_id": "李廌",
+  "name": "李廌",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 35,
+      "N_S": 42,
+      "F_T": 72,
+      "P_J": 58
+    },
+    "confidence": "medium",
+    "explanation": "李廌的NLP数据显示其内向(I=0.46)、实感(S=0.469)、情感(F=0.615)和感知(P=0.557)倾向。结合生平：他早年受苏轼赏识却科举屡败，最终绝意仕进，体现了INFP典型的理想主义与对体制的疏离。作品情感密度高(F倾向)，但意象相对具象(S倾向)，符合其“太华逸民”的隐士身份。他的人生轨迹——从满怀希望到主动退出——展现了INFP在现实压力下转向内心世界、追求精神自由的典型模式。"
+  },
+  "persona": {
+    "title": "北宋纯爱文青、科举摆烂人",
+    "description": "人生信条：考不上就躺平，主打一个精神自由",
+    "signature_poem": "平生漫说古战场，过眼还迷日五色",
+    "modern_translation": "卷不动就躺，别被世俗标准PUA"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4597,
+    "N_vs_S": 0.4695,
+    "F_vs_T": 0.6146,
+    "P_vs_J": 0.5574,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "洪适",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5885,
+    "sentiment_distribution": {
+      "positive": 0.55,
+      "neutral": 0.1,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.3924,
+    "darkest_poems": [
+      "次韻陳體仁惠詩幷示遊山詩卷",
+      "滴滴泉",
+      "春申君"
+    ],
+    "brightest_poems": [
+      "題信州吳傅朋郎中游絲書",
+      "雪詩用晁無咎韻",
+      "前韻雖險用之未盡掇其餘復成三百言"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 70,
+      "solitary": 77,
+      "abstract": 63,
+      "nature_concrete": 180,
+      "emotion": 68,
+      "rational": 51,
+      "action_driven": 36,
+      "wandering": 73,
+      "dark": 70,
+      "bright": 99
+    },
+    "imagery_ratios": {
+      "social": 0.0889,
+      "solitary": 0.0978,
+      "abstract": 0.0801,
+      "nature_concrete": 0.2287,
+      "emotion": 0.0864,
+      "rational": 0.0648,
+      "action_driven": 0.0457,
+      "wandering": 0.0928,
+      "dark": 0.0889,
+      "bright": 0.1258
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 38
+      },
+      {
+        "word": "山",
+        "count": 25
+      },
+      {
+        "word": "日",
+        "count": 24
+      },
+      {
+        "word": "清",
+        "count": 21
+      },
+      {
+        "word": "游",
+        "count": 20
+      },
+      {
+        "word": "空",
+        "count": 20
+      },
+      {
+        "word": "行",
+        "count": 20
+      },
+      {
+        "word": "花",
+        "count": 19
+      },
+      {
+        "word": "客",
+        "count": 18
+      },
+      {
+        "word": "春",
+        "count": 17
+      },
+      {
+        "word": "月",
+        "count": 15
+      },
+      {
+        "word": "寒",
+        "count": 15
+      },
+      {
+        "word": "光",
+        "count": 15
+      },
+      {
+        "word": "成",
+        "count": 14
+      },
+      {
+        "word": "新",
+        "count": 14
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4762,
+      "N_score": 0.2593,
+      "F_score": 0.5714,
+      "P_score": 0.6697
+    },
+    "dark_bright_ratio": 0.5858
+  },
+  "style": {
+    "total_chars": 6316,
+    "heroic_score": 0.2747,
+    "style_label": "婉约",
+    "allusion_density": 0.2533,
+    "realistic_score": 0.4154,
+    "romantic_score": 0.5846,
+    "raw_counts": {
+      "heroic": 25,
+      "gentle": 66,
+      "allusions": 16,
+      "realistic": 27,
+      "romantic": 38
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3755,
+    "N_vs_S": 0.4219,
+    "F_vs_T": 0.6781,
+    "P_vs_J": 0.6697,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

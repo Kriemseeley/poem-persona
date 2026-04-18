@@ -1,0 +1,148 @@
+{
+  "poet_id": "wu-wei-ye",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7931,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3427,
+    "darkest_poems": [
+      "遇旧友",
+      "满江红·蒜山怀古",
+      "生查子·旅思"
+    ],
+    "brightest_poems": [
+      "圆圆曲",
+      "沁园春·观潮",
+      "过淮阴有感二首·其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 36,
+      "solitary": 13,
+      "abstract": 26,
+      "nature_concrete": 79,
+      "emotion": 33,
+      "rational": 12,
+      "action_driven": 19,
+      "wandering": 34,
+      "dark": 45,
+      "bright": 33
+    },
+    "imagery_ratios": {
+      "social": 0.1091,
+      "solitary": 0.0394,
+      "abstract": 0.0788,
+      "nature_concrete": 0.2394,
+      "emotion": 0.1,
+      "rational": 0.0364,
+      "action_driven": 0.0576,
+      "wandering": 0.103,
+      "dark": 0.1364,
+      "bright": 0.1
+    },
+    "top_imagery_words": [
+      {
+        "word": "笑",
+        "count": 12
+      },
+      {
+        "word": "山",
+        "count": 11
+      },
+      {
+        "word": "生",
+        "count": 10
+      },
+      {
+        "word": "魂",
+        "count": 9
+      },
+      {
+        "word": "客",
+        "count": 8
+      },
+      {
+        "word": "落",
+        "count": 8
+      },
+      {
+        "word": "花",
+        "count": 7
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "云",
+        "count": 6
+      },
+      {
+        "word": "日",
+        "count": 6
+      },
+      {
+        "word": "月",
+        "count": 6
+      },
+      {
+        "word": "泪",
+        "count": 6
+      },
+      {
+        "word": "苦",
+        "count": 6
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7347,
+      "N_score": 0.2476,
+      "F_score": 0.7333,
+      "P_score": 0.6415
+    },
+    "dark_bright_ratio": 0.4231
+  },
+  "style": {
+    "total_chars": 1515,
+    "heroic_score": 0.3393,
+    "style_label": "婉约",
+    "allusion_density": 0.462,
+    "realistic_score": 0.4545,
+    "romantic_score": 0.5455,
+    "raw_counts": {
+      "heroic": 19,
+      "gentle": 37,
+      "allusions": 7,
+      "realistic": 10,
+      "romantic": 12
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.537,
+    "N_vs_S": 0.3965,
+    "F_vs_T": 0.7093,
+    "P_vs_J": 0.6415,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

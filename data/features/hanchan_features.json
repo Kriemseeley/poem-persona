@@ -1,0 +1,148 @@
+{
+  "poet_id": "hanchan",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8782,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.1937,
+    "darkest_poems": [
+      "诗三百三首 其五十一",
+      "众星罗列",
+      "众星罗列夜明深"
+    ],
+    "brightest_poems": [
+      "诗三百三首",
+      "三字诗六首",
+      "诗三百三首 其三○三"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 216,
+      "solitary": 224,
+      "abstract": 606,
+      "nature_concrete": 675,
+      "emotion": 293,
+      "rational": 164,
+      "action_driven": 181,
+      "wandering": 299,
+      "dark": 314,
+      "bright": 321
+    },
+    "imagery_ratios": {
+      "social": 0.0656,
+      "solitary": 0.068,
+      "abstract": 0.184,
+      "nature_concrete": 0.205,
+      "emotion": 0.089,
+      "rational": 0.0498,
+      "action_driven": 0.055,
+      "wandering": 0.0908,
+      "dark": 0.0954,
+      "bright": 0.0975
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 192
+      },
+      {
+        "word": "无",
+        "count": 179
+      },
+      {
+        "word": "山",
+        "count": 91
+      },
+      {
+        "word": "生",
+        "count": 90
+      },
+      {
+        "word": "日",
+        "count": 83
+      },
+      {
+        "word": "岩",
+        "count": 66
+      },
+      {
+        "word": "云",
+        "count": 64
+      },
+      {
+        "word": "来",
+        "count": 62
+      },
+      {
+        "word": "道",
+        "count": 57
+      },
+      {
+        "word": "寒",
+        "count": 55
+      },
+      {
+        "word": "客",
+        "count": 50
+      },
+      {
+        "word": "笑",
+        "count": 50
+      },
+      {
+        "word": "空",
+        "count": 44
+      },
+      {
+        "word": "死",
+        "count": 44
+      },
+      {
+        "word": "月",
+        "count": 43
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4909,
+      "N_score": 0.4731,
+      "F_score": 0.6411,
+      "P_score": 0.6229
+    },
+    "dark_bright_ratio": 0.5055
+  },
+  "style": {
+    "total_chars": 17092,
+    "heroic_score": 0.2947,
+    "style_label": "婉约",
+    "allusion_density": 0.3218,
+    "realistic_score": 0.5762,
+    "romantic_score": 0.4238,
+    "raw_counts": {
+      "heroic": 61,
+      "gentle": 146,
+      "allusions": 55,
+      "realistic": 155,
+      "romantic": 114
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3928,
+    "N_vs_S": 0.4485,
+    "F_vs_T": 0.5142,
+    "P_vs_J": 0.6229,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "poet_id": "宋徽宗",
+  "name": "宋徽宗",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 27,
+      "N_S": 61,
+      "F_T": 64,
+      "P_J": 26
+    },
+    "confidence": "high",
+    "explanation": "NLP数据显示其I（内向）、N（直觉）、F（情感）、P（感知）倾向明确。生平印证了这一点：作为皇帝却极度内向于个人艺术世界（I），痴迷道教、书画等抽象精神领域（N），情感丰富细腻（F），治国毫无规划、随性而为导致亡国（P）。他是典型的INFP“调停者”，内心充满理想主义的艺术图景，却严重脱离现实（S/J短板），最终在残酷现实中凋零。"
+  },
+  "persona": {
+    "title": "艺术至上皇帝、浪漫亡国者",
+    "description": "人生信条：我的世界，诗书画印，金兵来了也得等我画完。",
+    "signature_poem": "彻夜西风撼破扉，萧条孤馆一灯微。",
+    "modern_translation": "家被偷了，心也凉了，只剩一盏灯陪我emo。"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.3634,
+    "N_vs_S": 0.5513,
+    "F_vs_T": 0.5676,
+    "P_vs_J": 0.3667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "INFJ"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "盧綸",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6865,
+    "sentiment_distribution": {
+      "positive": 0.67,
+      "neutral": 0.09,
+      "negative": 0.24
+    },
+    "emotional_volatility": 0.3767,
+    "darkest_poems": [
+      "送餞從叔辭豐州幕歸嵩陽舊居",
+      "奉和戶曹叔夏夜寓直寄呈同曹諸公幷見示",
+      "和太常王卿立秋日即事"
+    ],
+    "brightest_poems": [
+      "秋晚河西縣樓送渾中允赴朝闕",
+      "落第後歸山下舊居留別劉起居昆季",
+      "奉和聖製麟德殿宴百僚"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 100,
+      "solitary": 72,
+      "abstract": 62,
+      "nature_concrete": 279,
+      "emotion": 54,
+      "rational": 40,
+      "action_driven": 51,
+      "wandering": 67,
+      "dark": 101,
+      "bright": 86
+    },
+    "imagery_ratios": {
+      "social": 0.1096,
+      "solitary": 0.0789,
+      "abstract": 0.068,
+      "nature_concrete": 0.3059,
+      "emotion": 0.0592,
+      "rational": 0.0439,
+      "action_driven": 0.0559,
+      "wandering": 0.0735,
+      "dark": 0.1107,
+      "bright": 0.0943
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 51
+      },
+      {
+        "word": "客",
+        "count": 34
+      },
+      {
+        "word": "花",
+        "count": 28
+      },
+      {
+        "word": "雨",
+        "count": 27
+      },
+      {
+        "word": "行",
+        "count": 25
+      },
+      {
+        "word": "心",
+        "count": 24
+      },
+      {
+        "word": "空",
+        "count": 24
+      },
+      {
+        "word": "清",
+        "count": 22
+      },
+      {
+        "word": "日",
+        "count": 22
+      },
+      {
+        "word": "水",
+        "count": 20
+      },
+      {
+        "word": "同",
+        "count": 17
+      },
+      {
+        "word": "雪",
+        "count": 17
+      },
+      {
+        "word": "草",
+        "count": 17
+      },
+      {
+        "word": "夜",
+        "count": 17
+      },
+      {
+        "word": "春",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5814,
+      "N_score": 0.1818,
+      "F_score": 0.5745,
+      "P_score": 0.5678
+    },
+    "dark_bright_ratio": 0.4599
+  },
+  "style": {
+    "total_chars": 6283,
+    "heroic_score": 0.1765,
+    "style_label": "婉约",
+    "allusion_density": 0.2228,
+    "realistic_score": 0.4872,
+    "romantic_score": 0.5128,
+    "raw_counts": {
+      "heroic": 12,
+      "gentle": 56,
+      "allusions": 14,
+      "realistic": 38,
+      "romantic": 40
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.379,
+    "N_vs_S": 0.3473,
+    "F_vs_T": 0.664,
+    "P_vs_J": 0.5678,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "蘇轍",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5447,
+    "sentiment_distribution": {
+      "positive": 0.48,
+      "neutral": 0.07,
+      "negative": 0.45
+    },
+    "emotional_volatility": 0.4343,
+    "darkest_poems": [
+      "江上早起",
+      "息壤",
+      "樓觀"
+    ],
+    "brightest_poems": [
+      "賦園中所有十首  其九",
+      "和子瞻記夢二首  其一",
+      "和子瞻三遊南山九首 樓觀"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 133,
+      "solitary": 123,
+      "abstract": 126,
+      "nature_concrete": 428,
+      "emotion": 78,
+      "rational": 52,
+      "action_driven": 80,
+      "wandering": 152,
+      "dark": 156,
+      "bright": 141
+    },
+    "imagery_ratios": {
+      "social": 0.0905,
+      "solitary": 0.0837,
+      "abstract": 0.0858,
+      "nature_concrete": 0.2914,
+      "emotion": 0.0531,
+      "rational": 0.0354,
+      "action_driven": 0.0545,
+      "wandering": 0.1035,
+      "dark": 0.1062,
+      "bright": 0.096
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 89
+      },
+      {
+        "word": "水",
+        "count": 56
+      },
+      {
+        "word": "客",
+        "count": 54
+      },
+      {
+        "word": "空",
+        "count": 46
+      },
+      {
+        "word": "石",
+        "count": 40
+      },
+      {
+        "word": "生",
+        "count": 39
+      },
+      {
+        "word": "行",
+        "count": 38
+      },
+      {
+        "word": "去",
+        "count": 37
+      },
+      {
+        "word": "心",
+        "count": 36
+      },
+      {
+        "word": "日",
+        "count": 33
+      },
+      {
+        "word": "苦",
+        "count": 32
+      },
+      {
+        "word": "野",
+        "count": 28
+      },
+      {
+        "word": "清",
+        "count": 23
+      },
+      {
+        "word": "溪",
+        "count": 23
+      },
+      {
+        "word": "流",
+        "count": 23
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5195,
+      "N_score": 0.2274,
+      "F_score": 0.6,
+      "P_score": 0.6552
+    },
+    "dark_bright_ratio": 0.4747
+  },
+  "style": {
+    "total_chars": 12475,
+    "heroic_score": 0.5648,
+    "style_label": "兼融",
+    "allusion_density": 0.3848,
+    "realistic_score": 0.6772,
+    "romantic_score": 0.3228,
+    "raw_counts": {
+      "heroic": 61,
+      "gentle": 47,
+      "allusions": 48,
+      "realistic": 86,
+      "romantic": 41
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5421,
+    "N_vs_S": 0.2751,
+    "F_vs_T": 0.7343,
+    "P_vs_J": 0.6552,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

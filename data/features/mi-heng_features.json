@@ -1,0 +1,144 @@
+{
+  "poet_id": "mi-heng",
+  "poem_count": 1,
+  "sentiment": {
+    "poem_count_analyzed": 1,
+    "avg_sentiment": 1.0,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0,
+    "darkest_poems": [
+      "鹦鹉赋"
+    ],
+    "brightest_poems": [
+      "鹦鹉赋"
+    ]
+  },
+  "imagery": {
+    "total_poems": 1,
+    "total_imagery_counts": {
+      "social": 13,
+      "solitary": 2,
+      "abstract": 13,
+      "nature_concrete": 8,
+      "emotion": 15,
+      "rational": 5,
+      "action_driven": 5,
+      "wandering": 11,
+      "dark": 9,
+      "bright": 13
+    },
+    "imagery_ratios": {
+      "social": 0.1383,
+      "solitary": 0.0213,
+      "abstract": 0.1383,
+      "nature_concrete": 0.0851,
+      "emotion": 0.1596,
+      "rational": 0.0532,
+      "action_driven": 0.0532,
+      "wandering": 0.117,
+      "dark": 0.0957,
+      "bright": 0.1383
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "命",
+        "count": 4
+      },
+      {
+        "word": "生",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "鸟",
+        "count": 3
+      },
+      {
+        "word": "明",
+        "count": 3
+      },
+      {
+        "word": "宾",
+        "count": 2
+      },
+      {
+        "word": "客",
+        "count": 2
+      },
+      {
+        "word": "日",
+        "count": 2
+      },
+      {
+        "word": "思",
+        "count": 2
+      },
+      {
+        "word": "泪",
+        "count": 2
+      },
+      {
+        "word": "离",
+        "count": 2
+      },
+      {
+        "word": "伤",
+        "count": 2
+      },
+      {
+        "word": "苦",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8667,
+      "N_score": 0.619,
+      "F_score": 0.75,
+      "P_score": 0.6875
+    },
+    "dark_bright_ratio": 0.5909
+  },
+  "style": {
+    "total_chars": 761,
+    "heroic_score": 0.0,
+    "style_label": "婉约",
+    "allusion_density": 0.3942,
+    "realistic_score": 0.25,
+    "romantic_score": 0.75,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 10,
+      "allusions": 3,
+      "realistic": 1,
+      "romantic": 3
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4334,
+    "N_vs_S": 0.6845,
+    "F_vs_T": 0.375,
+    "P_vs_J": 0.6875,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

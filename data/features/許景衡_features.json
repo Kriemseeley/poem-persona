@@ -1,0 +1,148 @@
+{
+  "poet_id": "許景衡",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6187,
+    "sentiment_distribution": {
+      "positive": 0.59,
+      "neutral": 0.06,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.4048,
+    "darkest_poems": [
+      "調同舍",
+      "憶昨",
+      "和左與言謝寄酒"
+    ],
+    "brightest_poems": [
+      "靜堂爲弼上人題",
+      "趙持志出先公文炳所藏蘆鴈",
+      "送從姪邦直丞長溪"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 118,
+      "solitary": 109,
+      "abstract": 162,
+      "nature_concrete": 315,
+      "emotion": 88,
+      "rational": 74,
+      "action_driven": 57,
+      "wandering": 126,
+      "dark": 124,
+      "bright": 164
+    },
+    "imagery_ratios": {
+      "social": 0.0883,
+      "solitary": 0.0815,
+      "abstract": 0.1212,
+      "nature_concrete": 0.2356,
+      "emotion": 0.0658,
+      "rational": 0.0553,
+      "action_driven": 0.0426,
+      "wandering": 0.0942,
+      "dark": 0.0927,
+      "bright": 0.1227
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 53
+      },
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "生",
+        "count": 49
+      },
+      {
+        "word": "日",
+        "count": 44
+      },
+      {
+        "word": "客",
+        "count": 40
+      },
+      {
+        "word": "笑",
+        "count": 32
+      },
+      {
+        "word": "事",
+        "count": 29
+      },
+      {
+        "word": "去",
+        "count": 29
+      },
+      {
+        "word": "空",
+        "count": 28
+      },
+      {
+        "word": "清",
+        "count": 26
+      },
+      {
+        "word": "水",
+        "count": 26
+      },
+      {
+        "word": "苦",
+        "count": 26
+      },
+      {
+        "word": "花",
+        "count": 23
+      },
+      {
+        "word": "行",
+        "count": 22
+      },
+      {
+        "word": "寒",
+        "count": 21
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5198,
+      "N_score": 0.3396,
+      "F_score": 0.5432,
+      "P_score": 0.6885
+    },
+    "dark_bright_ratio": 0.5694
+  },
+  "style": {
+    "total_chars": 11455,
+    "heroic_score": 0.3883,
+    "style_label": "婉约",
+    "allusion_density": 0.3055,
+    "realistic_score": 0.5508,
+    "romantic_score": 0.4492,
+    "raw_counts": {
+      "heroic": 40,
+      "gentle": 63,
+      "allusions": 35,
+      "realistic": 65,
+      "romantic": 53
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4541,
+    "N_vs_S": 0.3944,
+    "F_vs_T": 0.6764,
+    "P_vs_J": 0.6885,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "趙蕃",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5378,
+    "sentiment_distribution": {
+      "positive": 0.5,
+      "neutral": 0.08,
+      "negative": 0.42
+    },
+    "emotional_volatility": 0.4146,
+    "darkest_poems": [
+      "東坡在惠州窘於衣食以重九近有樽俎蕭然之歎和淵明貧士七詩今去重九三日爾僕以新穀未升方絕糧是憂至於樽俎又未暇計也因誦靖節貧士詩及坡翁所和者輒復用韻  其四",
+      "成父以子進釀法爲酒酒成許分貺趣之以詩併呈子進昆仲",
+      "雨中遣興呈遠齋父子孫丈昆仲"
+    ],
+    "brightest_poems": [
+      "張信州禱晴輒應以詩賀之",
+      "郡檄子肅檢視旱田以詩寄之",
+      "呈趙叔侍郎子直二首  其二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 87,
+      "solitary": 62,
+      "abstract": 80,
+      "nature_concrete": 205,
+      "emotion": 56,
+      "rational": 60,
+      "action_driven": 52,
+      "wandering": 100,
+      "dark": 102,
+      "bright": 111
+    },
+    "imagery_ratios": {
+      "social": 0.0951,
+      "solitary": 0.0678,
+      "abstract": 0.0874,
+      "nature_concrete": 0.224,
+      "emotion": 0.0612,
+      "rational": 0.0656,
+      "action_driven": 0.0568,
+      "wandering": 0.1093,
+      "dark": 0.1115,
+      "bright": 0.1213
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 38
+      },
+      {
+        "word": "日",
+        "count": 31
+      },
+      {
+        "word": "行",
+        "count": 31
+      },
+      {
+        "word": "空",
+        "count": 28
+      },
+      {
+        "word": "生",
+        "count": 28
+      },
+      {
+        "word": "客",
+        "count": 24
+      },
+      {
+        "word": "事",
+        "count": 22
+      },
+      {
+        "word": "落",
+        "count": 22
+      },
+      {
+        "word": "心",
+        "count": 20
+      },
+      {
+        "word": "成",
+        "count": 20
+      },
+      {
+        "word": "寒",
+        "count": 20
+      },
+      {
+        "word": "雨",
+        "count": 18
+      },
+      {
+        "word": "去",
+        "count": 18
+      },
+      {
+        "word": "明",
+        "count": 18
+      },
+      {
+        "word": "月",
+        "count": 16
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5839,
+      "N_score": 0.2807,
+      "F_score": 0.4828,
+      "P_score": 0.6579
+    },
+    "dark_bright_ratio": 0.5211
+  },
+  "style": {
+    "total_chars": 7264,
+    "heroic_score": 0.2031,
+    "style_label": "婉约",
+    "allusion_density": 0.2891,
+    "realistic_score": 0.7255,
+    "romantic_score": 0.2745,
+    "raw_counts": {
+      "heroic": 13,
+      "gentle": 51,
+      "allusions": 21,
+      "realistic": 74,
+      "romantic": 28
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3935,
+    "N_vs_S": 0.2776,
+    "F_vs_T": 0.656,
+    "P_vs_J": 0.6579,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

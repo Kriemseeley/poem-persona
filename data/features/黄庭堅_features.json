@@ -1,0 +1,148 @@
+{
+  "poet_id": "黄庭堅",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5826,
+    "sentiment_distribution": {
+      "positive": 0.56,
+      "neutral": 0.05,
+      "negative": 0.39
+    },
+    "emotional_volatility": 0.404,
+    "darkest_poems": [
+      "演雅",
+      "和答外舅孫莘老",
+      "題王仲弓兄弟巽亭"
+    ],
+    "brightest_poems": [
+      "奉和文潛贈无咎篇末多見及以既見君子云胡不喜爲韵  其三",
+      "次韵答邢惇夫",
+      "和邢惇夫秋懷十首  其六"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 96,
+      "solitary": 36,
+      "abstract": 125,
+      "nature_concrete": 224,
+      "emotion": 56,
+      "rational": 52,
+      "action_driven": 60,
+      "wandering": 64,
+      "dark": 97,
+      "bright": 131
+    },
+    "imagery_ratios": {
+      "social": 0.102,
+      "solitary": 0.0383,
+      "abstract": 0.1328,
+      "nature_concrete": 0.238,
+      "emotion": 0.0595,
+      "rational": 0.0553,
+      "action_driven": 0.0638,
+      "wandering": 0.068,
+      "dark": 0.1031,
+      "bright": 0.1392
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 44
+      },
+      {
+        "word": "日",
+        "count": 29
+      },
+      {
+        "word": "空",
+        "count": 26
+      },
+      {
+        "word": "功",
+        "count": 26
+      },
+      {
+        "word": "雨",
+        "count": 25
+      },
+      {
+        "word": "生",
+        "count": 24
+      },
+      {
+        "word": "成",
+        "count": 22
+      },
+      {
+        "word": "酒",
+        "count": 20
+      },
+      {
+        "word": "道",
+        "count": 20
+      },
+      {
+        "word": "山",
+        "count": 20
+      },
+      {
+        "word": "水",
+        "count": 20
+      },
+      {
+        "word": "行",
+        "count": 20
+      },
+      {
+        "word": "城",
+        "count": 19
+      },
+      {
+        "word": "客",
+        "count": 18
+      },
+      {
+        "word": "月",
+        "count": 18
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7273,
+      "N_score": 0.3582,
+      "F_score": 0.5185,
+      "P_score": 0.5161
+    },
+    "dark_bright_ratio": 0.5746
+  },
+  "style": {
+    "total_chars": 7849,
+    "heroic_score": 0.2429,
+    "style_label": "婉约",
+    "allusion_density": 0.1656,
+    "realistic_score": 0.6496,
+    "romantic_score": 0.3504,
+    "raw_counts": {
+      "heroic": 17,
+      "gentle": 53,
+      "allusions": 13,
+      "realistic": 76,
+      "romantic": 41
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4851,
+    "N_vs_S": 0.3543,
+    "F_vs_T": 0.6633,
+    "P_vs_J": 0.5161,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

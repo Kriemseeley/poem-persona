@@ -1,0 +1,148 @@
+{
+  "poet_id": "duan-yucai",
+  "poem_count": 3,
+  "sentiment": {
+    "poem_count_analyzed": 3,
+    "avg_sentiment": 0.9683,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0444,
+    "darkest_poems": [
+      "登雅州城楼 其一",
+      "登雅州城楼 其二",
+      "戴震难师"
+    ],
+    "brightest_poems": [
+      "登雅州城楼 其一",
+      "登雅州城楼 其二",
+      "戴震难师"
+    ]
+  },
+  "imagery": {
+    "total_poems": 3,
+    "total_imagery_counts": {
+      "social": 2,
+      "solitary": 5,
+      "abstract": 4,
+      "nature_concrete": 8,
+      "emotion": 4,
+      "rational": 0,
+      "action_driven": 4,
+      "wandering": 2,
+      "dark": 3,
+      "bright": 4
+    },
+    "imagery_ratios": {
+      "social": 0.0556,
+      "solitary": 0.1389,
+      "abstract": 0.1111,
+      "nature_concrete": 0.2222,
+      "emotion": 0.1111,
+      "rational": 0.0,
+      "action_driven": 0.1111,
+      "wandering": 0.0556,
+      "dark": 0.0833,
+      "bright": 0.1111
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 2
+      },
+      {
+        "word": "山",
+        "count": 2
+      },
+      {
+        "word": "离",
+        "count": 2
+      },
+      {
+        "word": "落",
+        "count": 2
+      },
+      {
+        "word": "同",
+        "count": 1
+      },
+      {
+        "word": "城",
+        "count": 1
+      },
+      {
+        "word": "独",
+        "count": 1
+      },
+      {
+        "word": "幽",
+        "count": 1
+      },
+      {
+        "word": "关",
+        "count": 1
+      },
+      {
+        "word": "松",
+        "count": 1
+      },
+      {
+        "word": "素",
+        "count": 1
+      },
+      {
+        "word": "道",
+        "count": 1
+      },
+      {
+        "word": "源",
+        "count": 1
+      },
+      {
+        "word": "海",
+        "count": 1
+      },
+      {
+        "word": "云",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.2857,
+      "N_score": 0.3333,
+      "F_score": 1.0,
+      "P_score": 0.3333
+    },
+    "dark_bright_ratio": 0.5714
+  },
+  "style": {
+    "total_chars": 326,
+    "heroic_score": 0.4,
+    "style_label": "兼融",
+    "allusion_density": 1.5337,
+    "realistic_score": 0.0,
+    "romantic_score": 1.0,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 3,
+      "allusions": 5,
+      "realistic": 0,
+      "romantic": 1
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3428,
+    "N_vs_S": 0.6666,
+    "F_vs_T": 0.5444,
+    "P_vs_J": 0.3333,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "INFJ"
+    }
+  }
+}

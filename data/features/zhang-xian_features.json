@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhang-xian",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9678,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.061,
+    "darkest_poems": [
+      "诉衷情·花前月下暂相逢",
+      "江南柳·隋堤远",
+      "一丛花令·伤高怀远几时穷"
+    ],
+    "brightest_poems": [
+      "醉垂鞭·双蝶绣罗裙",
+      "行香子·舞雪歌云",
+      "剪牡丹·舟中闻双琵琶"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 18,
+      "solitary": 18,
+      "abstract": 20,
+      "nature_concrete": 63,
+      "emotion": 24,
+      "rational": 3,
+      "action_driven": 3,
+      "wandering": 17,
+      "dark": 24,
+      "bright": 25
+    },
+    "imagery_ratios": {
+      "social": 0.0837,
+      "solitary": 0.0837,
+      "abstract": 0.093,
+      "nature_concrete": 0.293,
+      "emotion": 0.1116,
+      "rational": 0.014,
+      "action_driven": 0.014,
+      "wandering": 0.0791,
+      "dark": 0.1116,
+      "bright": 0.1163
+    },
+    "top_imagery_words": [
+      {
+        "word": "月",
+        "count": 13
+      },
+      {
+        "word": "花",
+        "count": 11
+      },
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "空",
+        "count": 8
+      },
+      {
+        "word": "风",
+        "count": 7
+      },
+      {
+        "word": "春",
+        "count": 7
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "柳",
+        "count": 6
+      },
+      {
+        "word": "酒",
+        "count": 5
+      },
+      {
+        "word": "来",
+        "count": 5
+      },
+      {
+        "word": "残",
+        "count": 5
+      },
+      {
+        "word": "静",
+        "count": 4
+      },
+      {
+        "word": "水",
+        "count": 4
+      },
+      {
+        "word": "雪",
+        "count": 4
+      },
+      {
+        "word": "云",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5,
+      "N_score": 0.241,
+      "F_score": 0.8889,
+      "P_score": 0.85
+    },
+    "dark_bright_ratio": 0.5102
+  },
+  "style": {
+    "total_chars": 822,
+    "heroic_score": 0.0811,
+    "style_label": "婉约",
+    "allusion_density": 0.365,
+    "realistic_score": 0.3,
+    "romantic_score": 0.7,
+    "raw_counts": {
+      "heroic": 3,
+      "gentle": 34,
+      "allusions": 3,
+      "realistic": 3,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2905,
+    "N_vs_S": 0.4705,
+    "F_vs_T": 0.5054,
+    "P_vs_J": 0.85,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

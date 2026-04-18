@@ -1,0 +1,148 @@
+{
+  "poet_id": "釋德洪",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6963,
+    "sentiment_distribution": {
+      "positive": 0.68,
+      "neutral": 0.07,
+      "negative": 0.25
+    },
+    "emotional_volatility": 0.3877,
+    "darkest_poems": [
+      "大雪戲招耶溪先生鄒元佐",
+      "桐川王野夫相訪洞山既去作此兼簡直夫",
+      "留題三峰壁間"
+    ],
+    "brightest_poems": [
+      "吳子副送性之詩有老子只堪持蟹螯之句因寄之",
+      "次韻聖任病中作",
+      "黄魯直南遷艤舟碧湘門外半月未遊湘西作此招之"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 229,
+      "solitary": 174,
+      "abstract": 254,
+      "nature_concrete": 479,
+      "emotion": 121,
+      "rational": 108,
+      "action_driven": 113,
+      "wandering": 204,
+      "dark": 220,
+      "bright": 371
+    },
+    "imagery_ratios": {
+      "social": 0.1007,
+      "solitary": 0.0766,
+      "abstract": 0.1117,
+      "nature_concrete": 0.2107,
+      "emotion": 0.0532,
+      "rational": 0.0475,
+      "action_driven": 0.0497,
+      "wandering": 0.0897,
+      "dark": 0.0968,
+      "bright": 0.1632
+    },
+    "top_imagery_words": [
+      {
+        "word": "笑",
+        "count": 142
+      },
+      {
+        "word": "山",
+        "count": 117
+      },
+      {
+        "word": "生",
+        "count": 86
+      },
+      {
+        "word": "空",
+        "count": 76
+      },
+      {
+        "word": "游",
+        "count": 62
+      },
+      {
+        "word": "清",
+        "count": 62
+      },
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "客",
+        "count": 44
+      },
+      {
+        "word": "春",
+        "count": 43
+      },
+      {
+        "word": "行",
+        "count": 42
+      },
+      {
+        "word": "水",
+        "count": 40
+      },
+      {
+        "word": "日",
+        "count": 40
+      },
+      {
+        "word": "去",
+        "count": 40
+      },
+      {
+        "word": "道",
+        "count": 39
+      },
+      {
+        "word": "月",
+        "count": 38
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5682,
+      "N_score": 0.3465,
+      "F_score": 0.5284,
+      "P_score": 0.6435
+    },
+    "dark_bright_ratio": 0.6277
+  },
+  "style": {
+    "total_chars": 17353,
+    "heroic_score": 0.3544,
+    "style_label": "婉约",
+    "allusion_density": 0.2997,
+    "realistic_score": 0.3656,
+    "romantic_score": 0.6344,
+    "raw_counts": {
+      "heroic": 56,
+      "gentle": 102,
+      "allusions": 52,
+      "realistic": 68,
+      "romantic": 118
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4613,
+    "N_vs_S": 0.4904,
+    "F_vs_T": 0.6519,
+    "P_vs_J": 0.6435,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

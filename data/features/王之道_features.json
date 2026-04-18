@@ -1,0 +1,148 @@
+{
+  "poet_id": "王之道",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6845,
+    "sentiment_distribution": {
+      "positive": 0.69,
+      "neutral": 0.04,
+      "negative": 0.27
+    },
+    "emotional_volatility": 0.3808,
+    "darkest_poems": [
+      "追和老杜種萵苣詩",
+      "追和元微之春餘遣興示王覺民",
+      "九江解舟順風追和張文潛"
+    ],
+    "brightest_poems": [
+      "送彦立兄遊太學以恩袍草色動爲韵  其三",
+      "再用前韵謝潘壽卿見和二首  其一",
+      "再用前韵謝潘壽卿見和二首  其二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 150,
+      "solitary": 121,
+      "abstract": 106,
+      "nature_concrete": 312,
+      "emotion": 94,
+      "rational": 63,
+      "action_driven": 72,
+      "wandering": 122,
+      "dark": 116,
+      "bright": 205
+    },
+    "imagery_ratios": {
+      "social": 0.1102,
+      "solitary": 0.0889,
+      "abstract": 0.0779,
+      "nature_concrete": 0.2292,
+      "emotion": 0.0691,
+      "rational": 0.0463,
+      "action_driven": 0.0529,
+      "wandering": 0.0896,
+      "dark": 0.0852,
+      "bright": 0.1506
+    },
+    "top_imagery_words": [
+      {
+        "word": "清",
+        "count": 42
+      },
+      {
+        "word": "笑",
+        "count": 36
+      },
+      {
+        "word": "日",
+        "count": 36
+      },
+      {
+        "word": "山",
+        "count": 35
+      },
+      {
+        "word": "心",
+        "count": 34
+      },
+      {
+        "word": "雨",
+        "count": 34
+      },
+      {
+        "word": "游",
+        "count": 32
+      },
+      {
+        "word": "行",
+        "count": 32
+      },
+      {
+        "word": "生",
+        "count": 32
+      },
+      {
+        "word": "春",
+        "count": 31
+      },
+      {
+        "word": "明",
+        "count": 26
+      },
+      {
+        "word": "成",
+        "count": 25
+      },
+      {
+        "word": "空",
+        "count": 24
+      },
+      {
+        "word": "月",
+        "count": 23
+      },
+      {
+        "word": "酒",
+        "count": 22
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5535,
+      "N_score": 0.2536,
+      "F_score": 0.5987,
+      "P_score": 0.6289
+    },
+    "dark_bright_ratio": 0.6386
+  },
+  "style": {
+    "total_chars": 11517,
+    "heroic_score": 0.3394,
+    "style_label": "婉约",
+    "allusion_density": 0.382,
+    "realistic_score": 0.4587,
+    "romantic_score": 0.5413,
+    "raw_counts": {
+      "heroic": 37,
+      "gentle": 72,
+      "allusions": 44,
+      "realistic": 50,
+      "romantic": 59
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4465,
+    "N_vs_S": 0.3974,
+    "F_vs_T": 0.6802,
+    "P_vs_J": 0.6289,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

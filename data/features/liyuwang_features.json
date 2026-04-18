@@ -1,0 +1,148 @@
+{
+  "poet_id": "liyuwang",
+  "poem_count": 70,
+  "sentiment": {
+    "poem_count_analyzed": 70,
+    "avg_sentiment": 0.8747,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0143,
+      "negative": 0.0857
+    },
+    "emotional_volatility": 0.2278,
+    "darkest_poems": [
+      "玉楼春·晚妆初了明肌雪",
+      "一斛珠·咏佳人口",
+      "梅花"
+    ],
+    "brightest_poems": [
+      "书述",
+      "答张佖谏书手批",
+      "送邓王二十六弟牧宣城序"
+    ]
+  },
+  "imagery": {
+    "total_poems": 70,
+    "total_imagery_counts": {
+      "social": 88,
+      "solitary": 71,
+      "abstract": 186,
+      "nature_concrete": 248,
+      "emotion": 189,
+      "rational": 67,
+      "action_driven": 53,
+      "wandering": 114,
+      "dark": 194,
+      "bright": 175
+    },
+    "imagery_ratios": {
+      "social": 0.0635,
+      "solitary": 0.0513,
+      "abstract": 0.1343,
+      "nature_concrete": 0.1791,
+      "emotion": 0.1365,
+      "rational": 0.0484,
+      "action_driven": 0.0383,
+      "wandering": 0.0823,
+      "dark": 0.1401,
+      "bright": 0.1264
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 64
+      },
+      {
+        "word": "无",
+        "count": 51
+      },
+      {
+        "word": "空",
+        "count": 40
+      },
+      {
+        "word": "月",
+        "count": 37
+      },
+      {
+        "word": "花",
+        "count": 37
+      },
+      {
+        "word": "春",
+        "count": 36
+      },
+      {
+        "word": "风",
+        "count": 35
+      },
+      {
+        "word": "泪",
+        "count": 32
+      },
+      {
+        "word": "哀",
+        "count": 29
+      },
+      {
+        "word": "来",
+        "count": 28
+      },
+      {
+        "word": "梦",
+        "count": 27
+      },
+      {
+        "word": "日",
+        "count": 27
+      },
+      {
+        "word": "香",
+        "count": 24
+      },
+      {
+        "word": "魂",
+        "count": 21
+      },
+      {
+        "word": "情",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5535,
+      "N_score": 0.4286,
+      "F_score": 0.7383,
+      "P_score": 0.6826
+    },
+    "dark_bright_ratio": 0.4743
+  },
+  "style": {
+    "total_chars": 7473,
+    "heroic_score": 0.1688,
+    "style_label": "婉约",
+    "allusion_density": 0.5353,
+    "realistic_score": 0.2901,
+    "romantic_score": 0.7099,
+    "raw_counts": {
+      "heroic": 40,
+      "gentle": 197,
+      "allusions": 40,
+      "realistic": 38,
+      "romantic": 93
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3611,
+    "N_vs_S": 0.5693,
+    "F_vs_T": 0.5969,
+    "P_vs_J": 0.6826,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

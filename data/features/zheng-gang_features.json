@@ -1,0 +1,148 @@
+{
+  "poet_id": "zheng-gang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8545,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.3054,
+    "darkest_poems": [
+      "腊梅",
+      "庚午冬至夜",
+      "茉莉"
+    ],
+    "brightest_poems": [
+      "或问茉莉素馨孰优予日素馨与茉莉香比肩但素",
+      "晚望有感",
+      "义荣见示禅月山居诗盥读数过六根洒然但余素"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 17,
+      "abstract": 21,
+      "nature_concrete": 30,
+      "emotion": 6,
+      "rational": 6,
+      "action_driven": 5,
+      "wandering": 12,
+      "dark": 10,
+      "bright": 27
+    },
+    "imagery_ratios": {
+      "social": 0.0629,
+      "solitary": 0.1189,
+      "abstract": 0.1469,
+      "nature_concrete": 0.2098,
+      "emotion": 0.042,
+      "rational": 0.042,
+      "action_driven": 0.035,
+      "wandering": 0.0839,
+      "dark": 0.0699,
+      "bright": 0.1888
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 7
+      },
+      {
+        "word": "春",
+        "count": 7
+      },
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 6
+      },
+      {
+        "word": "竹",
+        "count": 4
+      },
+      {
+        "word": "去",
+        "count": 4
+      },
+      {
+        "word": "寒",
+        "count": 4
+      },
+      {
+        "word": "香",
+        "count": 4
+      },
+      {
+        "word": "新",
+        "count": 4
+      },
+      {
+        "word": "酒",
+        "count": 3
+      },
+      {
+        "word": "真",
+        "count": 3
+      },
+      {
+        "word": "月",
+        "count": 3
+      },
+      {
+        "word": "愁",
+        "count": 3
+      },
+      {
+        "word": "随",
+        "count": 3
+      },
+      {
+        "word": "欢",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3462,
+      "N_score": 0.4118,
+      "F_score": 0.5,
+      "P_score": 0.7059
+    },
+    "dark_bright_ratio": 0.7297
+  },
+  "style": {
+    "total_chars": 649,
+    "heroic_score": 0.1,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.45,
+    "romantic_score": 0.55,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 9,
+      "allusions": 0,
+      "realistic": 9,
+      "romantic": 11
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2231,
+    "N_vs_S": 0.4809,
+    "F_vs_T": 0.5554,
+    "P_vs_J": 0.7059,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

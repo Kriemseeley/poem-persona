@@ -1,0 +1,148 @@
+{
+  "poet_id": "wentianxiang",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8701,
+    "sentiment_distribution": {
+      "positive": 0.88,
+      "neutral": 0.03,
+      "negative": 0.09
+    },
+    "emotional_volatility": 0.253,
+    "darkest_poems": [
+      "常州",
+      "山中六言三首",
+      "卖鱼湾"
+    ],
+    "brightest_poems": [
+      "夜走",
+      "六歌",
+      "和夷齐西山歌"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 130,
+      "solitary": 84,
+      "abstract": 288,
+      "nature_concrete": 460,
+      "emotion": 147,
+      "rational": 122,
+      "action_driven": 138,
+      "wandering": 208,
+      "dark": 256,
+      "bright": 207
+    },
+    "imagery_ratios": {
+      "social": 0.0637,
+      "solitary": 0.0412,
+      "abstract": 0.1412,
+      "nature_concrete": 0.2255,
+      "emotion": 0.0721,
+      "rational": 0.0598,
+      "action_driven": 0.0676,
+      "wandering": 0.102,
+      "dark": 0.1255,
+      "bright": 0.1015
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 74
+      },
+      {
+        "word": "风",
+        "count": 72
+      },
+      {
+        "word": "死",
+        "count": 66
+      },
+      {
+        "word": "生",
+        "count": 64
+      },
+      {
+        "word": "无",
+        "count": 58
+      },
+      {
+        "word": "山",
+        "count": 51
+      },
+      {
+        "word": "日",
+        "count": 48
+      },
+      {
+        "word": "来",
+        "count": 38
+      },
+      {
+        "word": "月",
+        "count": 33
+      },
+      {
+        "word": "空",
+        "count": 32
+      },
+      {
+        "word": "游",
+        "count": 30
+      },
+      {
+        "word": "雨",
+        "count": 28
+      },
+      {
+        "word": "泪",
+        "count": 28
+      },
+      {
+        "word": "苦",
+        "count": 28
+      },
+      {
+        "word": "明",
+        "count": 27
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6075,
+      "N_score": 0.385,
+      "F_score": 0.5465,
+      "P_score": 0.6012
+    },
+    "dark_bright_ratio": 0.4471
+  },
+  "style": {
+    "total_chars": 10568,
+    "heroic_score": 0.467,
+    "style_label": "兼融",
+    "allusion_density": 0.6435,
+    "realistic_score": 0.3459,
+    "romantic_score": 0.6541,
+    "raw_counts": {
+      "heroic": 85,
+      "gentle": 97,
+      "allusions": 68,
+      "realistic": 46,
+      "romantic": 87
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5373,
+    "N_vs_S": 0.5195,
+    "F_vs_T": 0.5262,
+    "P_vs_J": 0.6012,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ENFP"
+    }
+  }
+}

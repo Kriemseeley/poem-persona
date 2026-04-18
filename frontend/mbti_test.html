@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>Poet Persona | MBTI 全类型测试</title>
+<style>
+  body { font-family: 'Noto Serif SC', serif; background: #f8f8f5; color: #1a1a1a; padding: 2rem; }
+  h1   { font-size: 1.5rem; margin-bottom: 1.5rem; color: #374151; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th   { background: #1a1a1a; color: #fff; padding: 0.6rem 0.8rem; text-align: left; }
+  td   { padding: 0.55rem 0.8rem; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+  tr:hover td { background: #f0f0eb; }
+  .type { font-weight: bold; color: #374151; }
+  .poet { font-weight: bold; color: #1d4ed8; }
+  .dist { color: #9ca3af; font-size: 0.8rem; }
+  .score-vec { font-size: 0.75rem; color: #6b7280; }
+  .note  { font-size: 0.78rem; color: #6b7280; }
+  .ok   { color: #16a34a; font-weight: bold; }
+  .warn { color: #d97706; font-weight: bold; }
+  #loading { padding: 2rem; color: #6b7280; }
+</style>
+</head>
+<body>
+<h1>🧪 Poet Persona — 全 16 种 MBTI 类型匹配测试</h1>
+<p style="color:#6b7280;font-size:0.85rem;margin-bottom:1.5rem">
+  每种类型用"极端得分向量"测试：E_I / N_S / F_T / P_J 取值 0 或 100，
+  代表该维度最典型的偏向，验证欧氏距离算法能否正确匹配到对应诗人。
+</p>
+<div id="loading">⏳ 正在加载诗人数据库...</div>
+<table id="result-table" style="display:none">
+  <thead>
+    <tr>
+      <th>MBTI 类型</th>
+      <th>测试向量 (E_I / N_S / F_T / P_J)</th>
+      <th>匹配诗人</th>
+      <th>距离</th>
+      <th>该诗人 MBTI</th>
+      <th>匹配结果</th>
+    </tr>
+  </thead>
+  <tbody id="tbody"></tbody>
+</table>
+<p id="summary" style="margin-top:1rem;font-size:0.9rem;color:#374151"></p>
+
+<script>
+// =====================================================
+// MBTI 极端向量定义
+// 维度说明（数值越大代表字母右侧）：
+//   E_I: 0=I (内向), 100=E (外向)
+//   N_S: 0=N (直觉), 100=S (感觉)
+//   F_T: 0=T (思考), 100=F (情感)
+//   P_J: 0=J (判断), 100=P (感知)
+// =====================================================
+const MBTI_VECTORS = [
+  // 类型         E_I   N_S   F_T   P_J
+  { type: 'INTJ', v: { E_I:  0, N_S:  0, F_T:  0, P_J:  0 } },
+  { type: 'INTP', v: { E_I:  0, N_S:  0, F_T:  0, P_J: 100 } },
+  { type: 'ENTJ', v: { E_I: 100, N_S:  0, F_T:  0, P_J:  0 } },
+  { type: 'ENTP', v: { E_I: 100, N_S:  0, F_T:  0, P_J: 100 } },
+  { type: 'INFJ', v: { E_I:  0, N_S:  0, F_T: 100, P_J:  0 } },
+  { type: 'INFP', v: { E_I:  0, N_S:  0, F_T: 100, P_J: 100 } },
+  { type: 'ENFJ', v: { E_I: 100, N_S:  0, F_T: 100, P_J:  0 } },
+  { type: 'ENFP', v: { E_I: 100, N_S:  0, F_T: 100, P_J: 100 } },
+  { type: 'ISTJ', v: { E_I:  0, N_S: 100, F_T:  0, P_J:  0 } },
+  { type: 'ISFJ', v: { E_I:  0, N_S: 100, F_T: 100, P_J:  0 } },
+  { type: 'ESTJ', v: { E_I: 100, N_S: 100, F_T:  0, P_J:  0 } },
+  { type: 'ESFJ', v: { E_I: 100, N_S: 100, F_T: 100, P_J:  0 } },
+  { type: 'ISTP', v: { E_I:  0, N_S: 100, F_T:  0, P_J: 100 } },
+  { type: 'ISFP', v: { E_I:  0, N_S: 100, F_T: 100, P_J: 100 } },
+  { type: 'ESTP', v: { E_I: 100, N_S: 100, F_T:  0, P_J: 100 } },
+  { type: 'ESFP', v: { E_I: 100, N_S: 100, F_T: 100, P_J: 100 } },
+];
+
+function calcDist(u, p) {
+  let sum = 0;
+  ['E_I', 'N_S', 'F_T', 'P_J'].forEach(d => {
+    const a = Number(u[d]) || 50;
+    const b = Number(p[d]) || 50;
+    sum += Math.pow(a - b, 2);
+  });
+  return Math.sqrt(sum);
+}
+
+function findBest(vector, db) {
+  let best = null, minDist = Infinity;
+  db.forEach(poet => {
+    if (!poet.scores) return;
+    const d = calcDist(vector, poet.scores);
+    if (d < minDist) { minDist = d; best = poet; }
+  });
+  return { poet: best, dist: minDist };
+}
+
+async function run() {
+  const res  = await fetch('frontend_poets_db.json');
+  const db   = await res.json();
+  document.getElementById('loading').style.display = 'none';
+  document.getElementById('result-table').style.display = '';
+
+  const tbody = document.getElementById('tbody');
+  let pass = 0, warn = 0;
+
+  MBTI_VECTORS.forEach(({ type, v }) => {
+    const { poet, dist } = findBest(v, db);
+    const matched = poet.mbti_type === type;
+    if (matched) pass++; else warn++;
+
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td class="type">${type}</td>
+      <td class="score-vec">
+        E_I=${v.E_I} / N_S=${v.N_S} / F_T=${v.F_T} / P_J=${v.P_J}
+      </td>
+      <td>
+        <span class="poet">${poet.name}</span>
+        <br><span class="note">${poet.persona?.title || ''}</span>
+      </td>
+      <td class="dist">${dist.toFixed(1)}</td>
+      <td>${poet.mbti_type}</td>
+      <td class="${matched ? 'ok' : 'warn'}">
+        ${matched ? '✅ 正确' : `⚠️ 预期 ${type}，实得 ${poet.mbti_type}`}
+      </td>`;
+    tbody.appendChild(tr);
+  });
+
+  document.getElementById('summary').textContent =
+    `共 ${MBTI_VECTORS.length} 种类型 | ✅ 匹配正确 ${pass} | ⚠️ 偏差 ${warn}`;
+}
+
+run().catch(e => {
+  document.getElementById('loading').textContent = '❌ 加载失败：' + e.message;
+});
+</script>
+</body>
+</html>

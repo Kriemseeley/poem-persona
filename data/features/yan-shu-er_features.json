@@ -1,0 +1,148 @@
+{
+  "poet_id": "yan-shu-er",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9613,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1087,
+    "darkest_poems": [
+      "八拍蛮·云锁嫩黄烟柳细",
+      "谒金门·美人浴",
+      "河传·秋雨"
+    ],
+    "brightest_poems": [
+      "临江仙·十二高峰天外寒",
+      "虞美人·粉融红腻莲房绽",
+      "临江仙"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 7,
+      "solitary": 17,
+      "abstract": 18,
+      "nature_concrete": 50,
+      "emotion": 8,
+      "rational": 1,
+      "action_driven": 4,
+      "wandering": 22,
+      "dark": 23,
+      "bright": 19
+    },
+    "imagery_ratios": {
+      "social": 0.0414,
+      "solitary": 0.1006,
+      "abstract": 0.1065,
+      "nature_concrete": 0.2959,
+      "emotion": 0.0473,
+      "rational": 0.0059,
+      "action_driven": 0.0237,
+      "wandering": 0.1302,
+      "dark": 0.1361,
+      "bright": 0.1124
+    },
+    "top_imagery_words": [
+      {
+        "word": "冷",
+        "count": 10
+      },
+      {
+        "word": "空",
+        "count": 8
+      },
+      {
+        "word": "雨",
+        "count": 8
+      },
+      {
+        "word": "香",
+        "count": 8
+      },
+      {
+        "word": "客",
+        "count": 6
+      },
+      {
+        "word": "行",
+        "count": 6
+      },
+      {
+        "word": "梦",
+        "count": 5
+      },
+      {
+        "word": "仙",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "竹",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 4
+      },
+      {
+        "word": "云",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "花",
+        "count": 4
+      },
+      {
+        "word": "荷",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.2917,
+      "N_score": 0.2647,
+      "F_score": 0.8889,
+      "P_score": 0.8462
+    },
+    "dark_bright_ratio": 0.4524
+  },
+  "style": {
+    "total_chars": 709,
+    "heroic_score": 0.069,
+    "style_label": "婉约",
+    "allusion_density": 0.2821,
+    "realistic_score": 0.125,
+    "romantic_score": 0.875,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 27,
+      "allusions": 2,
+      "realistic": 3,
+      "romantic": 21
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.1804,
+    "N_vs_S": 0.5698,
+    "F_vs_T": 0.5532,
+    "P_vs_J": 0.8462,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

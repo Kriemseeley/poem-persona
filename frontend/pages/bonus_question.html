@@ -1,0 +1,45 @@
+<div  class="w-full">
+                <div class="mb-6 flex justify-between items-end border-b border-gray-100 pb-2">
+                    <span class="text-sm font-medium text-gray-400 tracking-wider">EXTRA MATCHING {{ currentBonusIndex +
+                        1 }} / {{ bonusQuestions.length }}</span>
+                </div>
+                <h2 class="text-xl md:text-2xl font-medium text-gray-900 mb-8 leading-relaxed font-serif">
+                    {{ bonusQuestions[currentBonusIndex].title }}
+                </h2>
+                <div class="space-y-3 mb-10">
+                    <label v-for="opt in bonusQuestions[currentBonusIndex].options" :key="opt.poetId"
+                        class="flex items-center p-4 rounded-xl border cursor-pointer transition-colors"
+                        :class="bonusQuestions[currentBonusIndex].selected.includes(opt.poetId) ? 'border-exaBlue bg-blue-50/20 shadow-sm' : 'border-gray-200 bg-white hover:bg-gray-50'">
+                        <input type="checkbox" v-model="bonusQuestions[currentBonusIndex].selected" :value="opt.poetId"
+                            @change="handleBonusSelect(bonusQuestions[currentBonusIndex])"
+                            class="w-5 h-5 text-exaBlue rounded border-gray-300 focus:ring-exaBlue">
+                        <span
+                            class="ml-4 text-gray-800 font-medium font-serif leading-relaxed italic text-lg opacity-90">「{{
+                            opt.text }}」</span>
+                    </label>
+                    <label
+                        class="flex items-center p-4 rounded-xl border border-dashed border-gray-300 bg-transparent cursor-pointer transition-colors hover:bg-gray-50"
+                        :class="bonusQuestions[currentBonusIndex].noneChecked ? 'border-gray-400 bg-gray-50' : ''">
+                        <input type="checkbox" v-model="bonusQuestions[currentBonusIndex].noneChecked"
+                            @change="handleBonusNone(bonusQuestions[currentBonusIndex])"
+                            class="w-5 h-5 text-gray-500 rounded border-gray-300 focus:ring-gray-500">
+                        <span class="ml-4 text-gray-500 font-medium leading-relaxed">均无甚波澜 (皆不喜欢)</span>
+                    </label>
+                </div>
+                <div class="flex flex-col space-y-3">
+                    <button @click="nextBonus"
+                        class="w-full bg-exaBlue text-white py-4 rounded-xl font-medium text-lg hover:bg-blue-600 transition-colors shadow-sm flex items-center justify-center space-x-2">
+                        <span>{{ currentBonusIndex === bonusQuestions.length - 1 ? '完成推演，凝视前世' : '下一卷' }}</span>
+                        <svg v-if="currentBonusIndex !== bonusQuestions.length - 1" class="w-5 h-5" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </button>
+                    <!-- Early Exit -->
+                    <button v-if="currentBonusIndex < bonusQuestions.length - 1" @click="earlyExitBonus"
+                        class="w-full bg-white text-gray-600 py-3 rounded-xl font-medium border border-gray-200 hover:bg-gray-50 transition-colors flex items-center justify-center space-x-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span>已寻得灵魂佳句，提前揭晓前世</span>
+                    </button>
+                </div>

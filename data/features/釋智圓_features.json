@@ -1,0 +1,148 @@
+{
+  "poet_id": "釋智圓",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6278,
+    "sentiment_distribution": {
+      "positive": 0.62,
+      "neutral": 0.05,
+      "negative": 0.33
+    },
+    "emotional_volatility": 0.3975,
+    "darkest_poems": [
+      "夏日薰風亭作",
+      "贈林逋處士",
+      "有客"
+    ],
+    "brightest_poems": [
+      "次韻酬明上人",
+      "梵天寺二首  其二",
+      "寄曦照上人"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 86,
+      "solitary": 150,
+      "abstract": 144,
+      "nature_concrete": 238,
+      "emotion": 65,
+      "rational": 60,
+      "action_driven": 44,
+      "wandering": 75,
+      "dark": 139,
+      "bright": 117
+    },
+    "imagery_ratios": {
+      "social": 0.0769,
+      "solitary": 0.1342,
+      "abstract": 0.1288,
+      "nature_concrete": 0.2129,
+      "emotion": 0.0581,
+      "rational": 0.0537,
+      "action_driven": 0.0394,
+      "wandering": 0.0671,
+      "dark": 0.1243,
+      "bright": 0.1047
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 54
+      },
+      {
+        "word": "空",
+        "count": 44
+      },
+      {
+        "word": "冷",
+        "count": 38
+      },
+      {
+        "word": "山",
+        "count": 34
+      },
+      {
+        "word": "道",
+        "count": 31
+      },
+      {
+        "word": "生",
+        "count": 27
+      },
+      {
+        "word": "幽",
+        "count": 26
+      },
+      {
+        "word": "月",
+        "count": 25
+      },
+      {
+        "word": "日",
+        "count": 23
+      },
+      {
+        "word": "清",
+        "count": 22
+      },
+      {
+        "word": "寒",
+        "count": 22
+      },
+      {
+        "word": "明",
+        "count": 22
+      },
+      {
+        "word": "吟",
+        "count": 21
+      },
+      {
+        "word": "湖",
+        "count": 21
+      },
+      {
+        "word": "名",
+        "count": 19
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3644,
+      "N_score": 0.377,
+      "F_score": 0.52,
+      "P_score": 0.6303
+    },
+    "dark_bright_ratio": 0.457
+  },
+  "style": {
+    "total_chars": 7353,
+    "heroic_score": 0.3226,
+    "style_label": "婉约",
+    "allusion_density": 0.3808,
+    "realistic_score": 0.569,
+    "romantic_score": 0.431,
+    "raw_counts": {
+      "heroic": 20,
+      "gentle": 42,
+      "allusions": 28,
+      "realistic": 33,
+      "romantic": 25
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3435,
+    "N_vs_S": 0.404,
+    "F_vs_T": 0.6575,
+    "P_vs_J": 0.6303,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

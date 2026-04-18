@@ -1,0 +1,148 @@
+{
+  "poet_id": "洪咨夔",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.462,
+    "sentiment_distribution": {
+      "positive": 0.43,
+      "neutral": 0.04,
+      "negative": 0.53
+    },
+    "emotional_volatility": 0.3969,
+    "darkest_poems": [
+      "三峽橋",
+      "三疊泉",
+      "水宿"
+    ],
+    "brightest_poems": [
+      "冷廨面挹重湖結樓以收逸放之景扁以清斯諸友移酒落其成分韵得里字",
+      "次韵曹提管梅",
+      "昭君行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 63,
+      "solitary": 54,
+      "abstract": 54,
+      "nature_concrete": 212,
+      "emotion": 28,
+      "rational": 43,
+      "action_driven": 29,
+      "wandering": 66,
+      "dark": 79,
+      "bright": 111
+    },
+    "imagery_ratios": {
+      "social": 0.0853,
+      "solitary": 0.0731,
+      "abstract": 0.0731,
+      "nature_concrete": 0.2869,
+      "emotion": 0.0379,
+      "rational": 0.0582,
+      "action_driven": 0.0392,
+      "wandering": 0.0893,
+      "dark": 0.1069,
+      "bright": 0.1502
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 39
+      },
+      {
+        "word": "月",
+        "count": 28
+      },
+      {
+        "word": "花",
+        "count": 26
+      },
+      {
+        "word": "心",
+        "count": 24
+      },
+      {
+        "word": "水",
+        "count": 23
+      },
+      {
+        "word": "春",
+        "count": 21
+      },
+      {
+        "word": "雨",
+        "count": 17
+      },
+      {
+        "word": "行",
+        "count": 17
+      },
+      {
+        "word": "清",
+        "count": 16
+      },
+      {
+        "word": "空",
+        "count": 16
+      },
+      {
+        "word": "明",
+        "count": 16
+      },
+      {
+        "word": "酒",
+        "count": 15
+      },
+      {
+        "word": "去",
+        "count": 15
+      },
+      {
+        "word": "香",
+        "count": 14
+      },
+      {
+        "word": "草",
+        "count": 13
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5385,
+      "N_score": 0.203,
+      "F_score": 0.3944,
+      "P_score": 0.6947
+    },
+    "dark_bright_ratio": 0.5842
+  },
+  "style": {
+    "total_chars": 5611,
+    "heroic_score": 0.25,
+    "style_label": "婉约",
+    "allusion_density": 0.2495,
+    "realistic_score": 0.5167,
+    "romantic_score": 0.4833,
+    "raw_counts": {
+      "heroic": 13,
+      "gentle": 39,
+      "allusions": 14,
+      "realistic": 31,
+      "romantic": 29
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3942,
+    "N_vs_S": 0.3432,
+    "F_vs_T": 0.5941,
+    "P_vs_J": 0.6947,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

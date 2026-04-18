@@ -1,0 +1,148 @@
+{
+  "poet_id": "dufu",
+  "poem_count": 30,
+  "sentiment": {
+    "poem_count_analyzed": 30,
+    "avg_sentiment": 0.946,
+    "sentiment_distribution": {
+      "positive": 0.9667,
+      "neutral": 0.0333,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1217,
+    "darkest_poems": [
+      "茅屋为秋风所破歌",
+      "前出塞九首·其六",
+      "赠花卿"
+    ],
+    "brightest_poems": [
+      "赠卫八处士",
+      "梦李白二首·其二",
+      "秋兴八首"
+    ]
+  },
+  "imagery": {
+    "total_poems": 30,
+    "total_imagery_counts": {
+      "social": 57,
+      "solitary": 39,
+      "abstract": 42,
+      "nature_concrete": 150,
+      "emotion": 48,
+      "rational": 26,
+      "action_driven": 26,
+      "wandering": 55,
+      "dark": 66,
+      "bright": 61
+    },
+    "imagery_ratios": {
+      "social": 0.1,
+      "solitary": 0.0684,
+      "abstract": 0.0737,
+      "nature_concrete": 0.2632,
+      "emotion": 0.0842,
+      "rational": 0.0456,
+      "action_driven": 0.0456,
+      "wandering": 0.0965,
+      "dark": 0.1158,
+      "bright": 0.107
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 17
+      },
+      {
+        "word": "日",
+        "count": 17
+      },
+      {
+        "word": "山",
+        "count": 15
+      },
+      {
+        "word": "云",
+        "count": 15
+      },
+      {
+        "word": "夜",
+        "count": 15
+      },
+      {
+        "word": "泪",
+        "count": 14
+      },
+      {
+        "word": "无",
+        "count": 13
+      },
+      {
+        "word": "生",
+        "count": 13
+      },
+      {
+        "word": "春",
+        "count": 12
+      },
+      {
+        "word": "月",
+        "count": 11
+      },
+      {
+        "word": "花",
+        "count": 11
+      },
+      {
+        "word": "酒",
+        "count": 10
+      },
+      {
+        "word": "心",
+        "count": 10
+      },
+      {
+        "word": "苦",
+        "count": 10
+      },
+      {
+        "word": "城",
+        "count": 9
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5938,
+      "N_score": 0.2188,
+      "F_score": 0.6486,
+      "P_score": 0.679
+    },
+    "dark_bright_ratio": 0.4803
+  },
+  "style": {
+    "total_chars": 2888,
+    "heroic_score": 0.3288,
+    "style_label": "婉约",
+    "allusion_density": 0.5886,
+    "realistic_score": 0.5385,
+    "romantic_score": 0.4615,
+    "raw_counts": {
+      "heroic": 24,
+      "gentle": 49,
+      "allusions": 17,
+      "realistic": 21,
+      "romantic": 18
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4613,
+    "N_vs_S": 0.3402,
+    "F_vs_T": 0.446,
+    "P_vs_J": 0.679,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

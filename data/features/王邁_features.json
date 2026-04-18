@@ -1,0 +1,148 @@
+{
+  "poet_id": "王邁",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6548,
+    "sentiment_distribution": {
+      "positive": 0.62,
+      "neutral": 0.07,
+      "negative": 0.31
+    },
+    "emotional_volatility": 0.4178,
+    "darkest_poems": [
+      "送黄成甫殿講被召",
+      "以喜聞過墨贈吾婿鄭純父玸",
+      "水口上舟呈同行傅月山萇"
+    ],
+    "brightest_poems": [
+      "西征艤舟清洲投宿野店夜漏下數刻主媼爲作粥與同行一飽成詩",
+      "陳侍郎見激字韻和以見寄復用韻謝",
+      "送陳君保作喆赴廣漕"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 223,
+      "solitary": 127,
+      "abstract": 329,
+      "nature_concrete": 371,
+      "emotion": 162,
+      "rational": 188,
+      "action_driven": 136,
+      "wandering": 168,
+      "dark": 149,
+      "bright": 329
+    },
+    "imagery_ratios": {
+      "social": 0.1022,
+      "solitary": 0.0582,
+      "abstract": 0.1508,
+      "nature_concrete": 0.17,
+      "emotion": 0.0742,
+      "rational": 0.0862,
+      "action_driven": 0.0623,
+      "wandering": 0.077,
+      "dark": 0.0683,
+      "bright": 0.1508
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 134
+      },
+      {
+        "word": "生",
+        "count": 106
+      },
+      {
+        "word": "山",
+        "count": 65
+      },
+      {
+        "word": "日",
+        "count": 60
+      },
+      {
+        "word": "事",
+        "count": 50
+      },
+      {
+        "word": "行",
+        "count": 49
+      },
+      {
+        "word": "笑",
+        "count": 48
+      },
+      {
+        "word": "苦",
+        "count": 46
+      },
+      {
+        "word": "清",
+        "count": 43
+      },
+      {
+        "word": "道",
+        "count": 41
+      },
+      {
+        "word": "明",
+        "count": 39
+      },
+      {
+        "word": "客",
+        "count": 36
+      },
+      {
+        "word": "名",
+        "count": 36
+      },
+      {
+        "word": "游",
+        "count": 32
+      },
+      {
+        "word": "石",
+        "count": 32
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6371,
+      "N_score": 0.47,
+      "F_score": 0.4629,
+      "P_score": 0.5526
+    },
+    "dark_bright_ratio": 0.6883
+  },
+  "style": {
+    "total_chars": 22375,
+    "heroic_score": 0.4056,
+    "style_label": "兼融",
+    "allusion_density": 0.2413,
+    "realistic_score": 0.4711,
+    "romantic_score": 0.5289,
+    "raw_counts": {
+      "heroic": 73,
+      "gentle": 107,
+      "allusions": 54,
+      "realistic": 106,
+      "romantic": 119
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5213,
+    "N_vs_S": 0.4995,
+    "F_vs_T": 0.6492,
+    "P_vs_J": 0.5526,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

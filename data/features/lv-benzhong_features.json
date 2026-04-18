@@ -1,0 +1,148 @@
+{
+  "poet_id": "lv-benzhong",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.6295,
+    "sentiment_distribution": {
+      "positive": 0.5,
+      "neutral": 0.3,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3373,
+    "darkest_poems": [
+      "采桑子·别情",
+      "木芙蓉",
+      "踏莎行·雪似梅花"
+    ],
+    "brightest_poems": [
+      "连州阳山归路三绝·其二",
+      "南歌子·驿路侵斜月",
+      "柳州开元寺夏雨"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 7,
+      "solitary": 8,
+      "abstract": 12,
+      "nature_concrete": 47,
+      "emotion": 15,
+      "rational": 2,
+      "action_driven": 3,
+      "wandering": 17,
+      "dark": 10,
+      "bright": 12
+    },
+    "imagery_ratios": {
+      "social": 0.0526,
+      "solitary": 0.0602,
+      "abstract": 0.0902,
+      "nature_concrete": 0.3534,
+      "emotion": 0.1128,
+      "rational": 0.015,
+      "action_driven": 0.0226,
+      "wandering": 0.1278,
+      "dark": 0.0752,
+      "bright": 0.0902
+    },
+    "top_imagery_words": [
+      {
+        "word": "月",
+        "count": 7
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 6
+      },
+      {
+        "word": "去",
+        "count": 5
+      },
+      {
+        "word": "柳",
+        "count": 4
+      },
+      {
+        "word": "离",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      },
+      {
+        "word": "梅",
+        "count": 3
+      },
+      {
+        "word": "雨",
+        "count": 3
+      },
+      {
+        "word": "雪",
+        "count": 3
+      },
+      {
+        "word": "恨",
+        "count": 3
+      },
+      {
+        "word": "春",
+        "count": 3
+      },
+      {
+        "word": "同",
+        "count": 2
+      },
+      {
+        "word": "岩",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4667,
+      "N_score": 0.2034,
+      "F_score": 0.8824,
+      "P_score": 0.85
+    },
+    "dark_bright_ratio": 0.5455
+  },
+  "style": {
+    "total_chars": 579,
+    "heroic_score": 0.2308,
+    "style_label": "婉约",
+    "allusion_density": 0.3454,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 3,
+      "gentle": 10,
+      "allusions": 2,
+      "realistic": 4,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3488,
+    "N_vs_S": 0.3517,
+    "F_vs_T": 0.7785,
+    "P_vs_J": 0.85,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

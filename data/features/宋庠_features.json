@@ -1,0 +1,148 @@
+{
+  "poet_id": "宋庠",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.674,
+    "sentiment_distribution": {
+      "positive": 0.65,
+      "neutral": 0.06,
+      "negative": 0.29
+    },
+    "emotional_volatility": 0.3987,
+    "darkest_poems": [
+      "和答李學士見寄長韵",
+      "遲明出都謝雪龍門佛祠途中復遇雪",
+      "念衰二首  其二"
+    ],
+    "brightest_poems": [
+      "去年三月禊飲池上歲月易得忽復暮春因再宴僚屬作",
+      "雨夜秋興示仲氏子京",
+      "登大明寺塔"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 138,
+      "solitary": 96,
+      "abstract": 181,
+      "nature_concrete": 211,
+      "emotion": 111,
+      "rational": 62,
+      "action_driven": 60,
+      "wandering": 80,
+      "dark": 124,
+      "bright": 149
+    },
+    "imagery_ratios": {
+      "social": 0.1139,
+      "solitary": 0.0792,
+      "abstract": 0.1493,
+      "nature_concrete": 0.1741,
+      "emotion": 0.0916,
+      "rational": 0.0512,
+      "action_driven": 0.0495,
+      "wandering": 0.066,
+      "dark": 0.1023,
+      "bright": 0.1229
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 66
+      },
+      {
+        "word": "空",
+        "count": 50
+      },
+      {
+        "word": "日",
+        "count": 35
+      },
+      {
+        "word": "客",
+        "count": 32
+      },
+      {
+        "word": "生",
+        "count": 29
+      },
+      {
+        "word": "春",
+        "count": 23
+      },
+      {
+        "word": "魂",
+        "count": 21
+      },
+      {
+        "word": "成",
+        "count": 21
+      },
+      {
+        "word": "幽",
+        "count": 20
+      },
+      {
+        "word": "道",
+        "count": 18
+      },
+      {
+        "word": "志",
+        "count": 18
+      },
+      {
+        "word": "清",
+        "count": 17
+      },
+      {
+        "word": "山",
+        "count": 17
+      },
+      {
+        "word": "月",
+        "count": 17
+      },
+      {
+        "word": "星",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5897,
+      "N_score": 0.4617,
+      "F_score": 0.6416,
+      "P_score": 0.5714
+    },
+    "dark_bright_ratio": 0.5458
+  },
+  "style": {
+    "total_chars": 10744,
+    "heroic_score": 0.2973,
+    "style_label": "婉约",
+    "allusion_density": 0.2978,
+    "realistic_score": 0.4286,
+    "romantic_score": 0.5714,
+    "raw_counts": {
+      "heroic": 33,
+      "gentle": 78,
+      "allusions": 32,
+      "realistic": 42,
+      "romantic": 56
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4435,
+    "N_vs_S": 0.5166,
+    "F_vs_T": 0.7195,
+    "P_vs_J": 0.5714,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

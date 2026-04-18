@@ -1,0 +1,148 @@
+{
+  "poet_id": "王洋",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6008,
+    "sentiment_distribution": {
+      "positive": 0.58,
+      "neutral": 0.04,
+      "negative": 0.38
+    },
+    "emotional_volatility": 0.4445,
+    "darkest_poems": [
+      "送章季萬戶部",
+      "食鱠",
+      "病眼"
+    ],
+    "brightest_poems": [
+      "陳道士年十三骨氣有異弈棋得妙處鮮能對者推此藝以他學何所不可因成短篇贈之",
+      "贈向揚州",
+      "喜雨寄上饒守"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 259,
+      "solitary": 111,
+      "abstract": 323,
+      "nature_concrete": 406,
+      "emotion": 203,
+      "rational": 187,
+      "action_driven": 128,
+      "wandering": 208,
+      "dark": 177,
+      "bright": 288
+    },
+    "imagery_ratios": {
+      "social": 0.1131,
+      "solitary": 0.0485,
+      "abstract": 0.141,
+      "nature_concrete": 0.1773,
+      "emotion": 0.0886,
+      "rational": 0.0817,
+      "action_driven": 0.0559,
+      "wandering": 0.0908,
+      "dark": 0.0773,
+      "bright": 0.1258
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 92
+      },
+      {
+        "word": "客",
+        "count": 68
+      },
+      {
+        "word": "事",
+        "count": 65
+      },
+      {
+        "word": "空",
+        "count": 62
+      },
+      {
+        "word": "山",
+        "count": 61
+      },
+      {
+        "word": "日",
+        "count": 56
+      },
+      {
+        "word": "同",
+        "count": 47
+      },
+      {
+        "word": "生",
+        "count": 47
+      },
+      {
+        "word": "行",
+        "count": 45
+      },
+      {
+        "word": "道",
+        "count": 43
+      },
+      {
+        "word": "苦",
+        "count": 42
+      },
+      {
+        "word": "春",
+        "count": 41
+      },
+      {
+        "word": "明",
+        "count": 41
+      },
+      {
+        "word": "笑",
+        "count": 40
+      },
+      {
+        "word": "花",
+        "count": 38
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7,
+      "N_score": 0.4431,
+      "F_score": 0.5205,
+      "P_score": 0.619
+    },
+    "dark_bright_ratio": 0.6194
+  },
+  "style": {
+    "total_chars": 19964,
+    "heroic_score": 0.399,
+    "style_label": "婉约",
+    "allusion_density": 0.4759,
+    "realistic_score": 0.4467,
+    "romantic_score": 0.5533,
+    "raw_counts": {
+      "heroic": 77,
+      "gentle": 116,
+      "allusions": 95,
+      "realistic": 109,
+      "romantic": 135
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5495,
+    "N_vs_S": 0.4982,
+    "F_vs_T": 0.7047,
+    "P_vs_J": 0.619,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

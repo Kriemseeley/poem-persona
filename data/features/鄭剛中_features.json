@@ -1,0 +1,148 @@
+{
+  "poet_id": "鄭剛中",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.621,
+    "sentiment_distribution": {
+      "positive": 0.59,
+      "neutral": 0.06,
+      "negative": 0.35
+    },
+    "emotional_volatility": 0.4139,
+    "darkest_poems": [
+      "觀溪漲",
+      "潘叔愚詩有歸家更讀萬卷書之語義榮司諫爲其未切於道也則作詩以警之而其序乃有終日談禪之語鄭子聞而笑之且書既不必讀則禪亦何必談乎復作一詩呈司諫公用前韻也",
+      "每年家釀留一器以奉何元章今年持往者輒酸黄不可飲再以二尊贖過仍爲此詩云"
+    ],
+    "brightest_poems": [
+      "和何元章",
+      "代上傅帥十二月二十三日生辰",
+      "和潘叔愚書懷"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 134,
+      "solitary": 150,
+      "abstract": 143,
+      "nature_concrete": 234,
+      "emotion": 121,
+      "rational": 72,
+      "action_driven": 68,
+      "wandering": 90,
+      "dark": 144,
+      "bright": 167
+    },
+    "imagery_ratios": {
+      "social": 0.1013,
+      "solitary": 0.1134,
+      "abstract": 0.1081,
+      "nature_concrete": 0.1769,
+      "emotion": 0.0915,
+      "rational": 0.0544,
+      "action_driven": 0.0514,
+      "wandering": 0.068,
+      "dark": 0.1088,
+      "bright": 0.1262
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 56
+      },
+      {
+        "word": "生",
+        "count": 43
+      },
+      {
+        "word": "清",
+        "count": 35
+      },
+      {
+        "word": "笑",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 34
+      },
+      {
+        "word": "寒",
+        "count": 30
+      },
+      {
+        "word": "山",
+        "count": 29
+      },
+      {
+        "word": "空",
+        "count": 28
+      },
+      {
+        "word": "客",
+        "count": 26
+      },
+      {
+        "word": "幽",
+        "count": 24
+      },
+      {
+        "word": "苦",
+        "count": 22
+      },
+      {
+        "word": "事",
+        "count": 22
+      },
+      {
+        "word": "春",
+        "count": 22
+      },
+      {
+        "word": "雨",
+        "count": 21
+      },
+      {
+        "word": "孤",
+        "count": 19
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4718,
+      "N_score": 0.3793,
+      "F_score": 0.6269,
+      "P_score": 0.5696
+    },
+    "dark_bright_ratio": 0.537
+  },
+  "style": {
+    "total_chars": 11063,
+    "heroic_score": 0.374,
+    "style_label": "婉约",
+    "allusion_density": 0.2621,
+    "realistic_score": 0.5929,
+    "romantic_score": 0.4071,
+    "raw_counts": {
+      "heroic": 46,
+      "gentle": 77,
+      "allusions": 29,
+      "realistic": 67,
+      "romantic": 46
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4229,
+    "N_vs_S": 0.3932,
+    "F_vs_T": 0.7273,
+    "P_vs_J": 0.5696,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

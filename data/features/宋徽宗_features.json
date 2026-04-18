@@ -1,0 +1,148 @@
+{
+  "poet_id": "宋徽宗",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5891,
+    "sentiment_distribution": {
+      "positive": 0.54,
+      "neutral": 0.14,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.3489,
+    "darkest_poems": [
+      "宮詞  其五○",
+      "宮詞  其六三",
+      "宮詞  其六"
+    ],
+    "brightest_poems": [
+      "宮詞  其九○",
+      "宮詞  其六六",
+      "宮詞  其三四"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 47,
+      "solitary": 28,
+      "abstract": 29,
+      "nature_concrete": 80,
+      "emotion": 14,
+      "rational": 18,
+      "action_driven": 19,
+      "wandering": 11,
+      "dark": 22,
+      "bright": 94
+    },
+    "imagery_ratios": {
+      "social": 0.1298,
+      "solitary": 0.0773,
+      "abstract": 0.0801,
+      "nature_concrete": 0.221,
+      "emotion": 0.0387,
+      "rational": 0.0497,
+      "action_driven": 0.0525,
+      "wandering": 0.0304,
+      "dark": 0.0608,
+      "bright": 0.2597
+    },
+    "top_imagery_words": [
+      {
+        "word": "新",
+        "count": 23
+      },
+      {
+        "word": "花",
+        "count": 18
+      },
+      {
+        "word": "清",
+        "count": 13
+      },
+      {
+        "word": "春",
+        "count": 13
+      },
+      {
+        "word": "月",
+        "count": 11
+      },
+      {
+        "word": "香",
+        "count": 11
+      },
+      {
+        "word": "成",
+        "count": 9
+      },
+      {
+        "word": "笑",
+        "count": 8
+      },
+      {
+        "word": "山",
+        "count": 8
+      },
+      {
+        "word": "明",
+        "count": 8
+      },
+      {
+        "word": "宴",
+        "count": 7
+      },
+      {
+        "word": "仙",
+        "count": 7
+      },
+      {
+        "word": "同",
+        "count": 6
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "空",
+        "count": 6
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6267,
+      "N_score": 0.2661,
+      "F_score": 0.4375,
+      "P_score": 0.3667
+    },
+    "dark_bright_ratio": 0.8103
+  },
+  "style": {
+    "total_chars": 3399,
+    "heroic_score": 0.1,
+    "style_label": "婉约",
+    "allusion_density": 0.1177,
+    "realistic_score": 0.1636,
+    "romantic_score": 0.8364,
+    "raw_counts": {
+      "heroic": 4,
+      "gentle": 36,
+      "allusions": 4,
+      "realistic": 9,
+      "romantic": 46
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3634,
+    "N_vs_S": 0.5513,
+    "F_vs_T": 0.5676,
+    "P_vs_J": 0.3667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "INFJ"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "鄭清之",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5994,
+    "sentiment_distribution": {
+      "positive": 0.58,
+      "neutral": 0.06,
+      "negative": 0.36
+    },
+    "emotional_volatility": 0.3986,
+    "darkest_poems": [
+      "冬節忤寒約客默坐爇品字柴作五禽戲體中差小佳園丁以矮梅至如見東郭順子使人之意也消欣然呵皸手凍筆占數語呈劉菊坡博一笑  其二",
+      "舊冬得蔞蒿數十根植之舍傍今春遂可採擷輒持羾黄堂拙語先之聊發一笑",
+      "和虛齋勸農十詩  其四"
+    ],
+    "brightest_poems": [
+      "再和前韵  其四",
+      "送姚提幹行",
+      "冬節忤寒約客默坐爇品字柴作五禽戲體中差小佳園丁以矮梅至如見東郭順子使人之意也消欣然呵皸手凍筆占數語呈劉菊坡博一笑  其四"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 71,
+      "solitary": 72,
+      "abstract": 92,
+      "nature_concrete": 196,
+      "emotion": 35,
+      "rational": 43,
+      "action_driven": 25,
+      "wandering": 37,
+      "dark": 69,
+      "bright": 156
+    },
+    "imagery_ratios": {
+      "social": 0.0892,
+      "solitary": 0.0905,
+      "abstract": 0.1156,
+      "nature_concrete": 0.2462,
+      "emotion": 0.044,
+      "rational": 0.054,
+      "action_driven": 0.0314,
+      "wandering": 0.0465,
+      "dark": 0.0867,
+      "bright": 0.196
+    },
+    "top_imagery_words": [
+      {
+        "word": "笑",
+        "count": 48
+      },
+      {
+        "word": "春",
+        "count": 33
+      },
+      {
+        "word": "山",
+        "count": 25
+      },
+      {
+        "word": "花",
+        "count": 25
+      },
+      {
+        "word": "心",
+        "count": 24
+      },
+      {
+        "word": "清",
+        "count": 23
+      },
+      {
+        "word": "空",
+        "count": 22
+      },
+      {
+        "word": "雨",
+        "count": 17
+      },
+      {
+        "word": "寒",
+        "count": 17
+      },
+      {
+        "word": "月",
+        "count": 16
+      },
+      {
+        "word": "去",
+        "count": 15
+      },
+      {
+        "word": "日",
+        "count": 14
+      },
+      {
+        "word": "生",
+        "count": 14
+      },
+      {
+        "word": "真",
+        "count": 12
+      },
+      {
+        "word": "水",
+        "count": 12
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4965,
+      "N_score": 0.3194,
+      "F_score": 0.4487,
+      "P_score": 0.5968
+    },
+    "dark_bright_ratio": 0.6933
+  },
+  "style": {
+    "total_chars": 6063,
+    "heroic_score": 0.2391,
+    "style_label": "婉约",
+    "allusion_density": 0.2144,
+    "realistic_score": 0.4762,
+    "romantic_score": 0.5238,
+    "raw_counts": {
+      "heroic": 11,
+      "gentle": 35,
+      "allusions": 13,
+      "realistic": 40,
+      "romantic": 44
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3678,
+    "N_vs_S": 0.4216,
+    "F_vs_T": 0.623,
+    "P_vs_J": 0.5968,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

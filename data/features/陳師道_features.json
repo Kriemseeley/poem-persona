@@ -1,0 +1,148 @@
+{
+  "poet_id": "陳師道",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5887,
+    "sentiment_distribution": {
+      "positive": 0.55,
+      "neutral": 0.12,
+      "negative": 0.33
+    },
+    "emotional_volatility": 0.3863,
+    "darkest_poems": [
+      "答張文潛",
+      "追呼行",
+      "寄豫章公三首  其三"
+    ],
+    "brightest_poems": [
+      "送外舅郭大夫夔路提點刑獄",
+      "寄外舅郭大夫二首  其二",
+      "贈二蘇公"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 74,
+      "solitary": 21,
+      "abstract": 50,
+      "nature_concrete": 154,
+      "emotion": 41,
+      "rational": 46,
+      "action_driven": 33,
+      "wandering": 65,
+      "dark": 69,
+      "bright": 85
+    },
+    "imagery_ratios": {
+      "social": 0.116,
+      "solitary": 0.0329,
+      "abstract": 0.0784,
+      "nature_concrete": 0.2414,
+      "emotion": 0.0643,
+      "rational": 0.0721,
+      "action_driven": 0.0517,
+      "wandering": 0.1019,
+      "dark": 0.1082,
+      "bright": 0.1332
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 27
+      },
+      {
+        "word": "日",
+        "count": 24
+      },
+      {
+        "word": "行",
+        "count": 24
+      },
+      {
+        "word": "生",
+        "count": 23
+      },
+      {
+        "word": "春",
+        "count": 19
+      },
+      {
+        "word": "空",
+        "count": 18
+      },
+      {
+        "word": "功",
+        "count": 18
+      },
+      {
+        "word": "客",
+        "count": 16
+      },
+      {
+        "word": "水",
+        "count": 15
+      },
+      {
+        "word": "游",
+        "count": 14
+      },
+      {
+        "word": "雨",
+        "count": 14
+      },
+      {
+        "word": "事",
+        "count": 14
+      },
+      {
+        "word": "寒",
+        "count": 13
+      },
+      {
+        "word": "同",
+        "count": 12
+      },
+      {
+        "word": "心",
+        "count": 12
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7789,
+      "N_score": 0.2451,
+      "F_score": 0.4713,
+      "P_score": 0.6633
+    },
+    "dark_bright_ratio": 0.5519
+  },
+  "style": {
+    "total_chars": 5902,
+    "heroic_score": 0.1875,
+    "style_label": "婉约",
+    "allusion_density": 0.2711,
+    "realistic_score": 0.6182,
+    "romantic_score": 0.3818,
+    "raw_counts": {
+      "heroic": 9,
+      "gentle": 39,
+      "allusions": 16,
+      "realistic": 34,
+      "romantic": 21
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4832,
+    "N_vs_S": 0.3135,
+    "F_vs_T": 0.622,
+    "P_vs_J": 0.6633,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

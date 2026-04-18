@@ -1,0 +1,148 @@
+{
+  "poet_id": "張孝祥",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.49,
+    "sentiment_distribution": {
+      "positive": 0.45,
+      "neutral": 0.07,
+      "negative": 0.48
+    },
+    "emotional_volatility": 0.4195,
+    "darkest_poems": [
+      "月之四日至南陵大雨江邊之圩已有沒者入鄱陽境中山田乃以無雨爲病偶成一章呈王龜齡",
+      "大雨呈同行諸公",
+      "和沈教授子壽賦雪三首  其二"
+    ],
+    "brightest_poems": [
+      "贈江清卿",
+      "和蔡濟忠天字韻",
+      "中隠"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 140,
+      "solitary": 93,
+      "abstract": 165,
+      "nature_concrete": 348,
+      "emotion": 62,
+      "rational": 77,
+      "action_driven": 62,
+      "wandering": 115,
+      "dark": 134,
+      "bright": 141
+    },
+    "imagery_ratios": {
+      "social": 0.1047,
+      "solitary": 0.0696,
+      "abstract": 0.1234,
+      "nature_concrete": 0.2603,
+      "emotion": 0.0464,
+      "rational": 0.0576,
+      "action_driven": 0.0464,
+      "wandering": 0.086,
+      "dark": 0.1002,
+      "bright": 0.1055
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 54
+      },
+      {
+        "word": "山",
+        "count": 54
+      },
+      {
+        "word": "日",
+        "count": 52
+      },
+      {
+        "word": "客",
+        "count": 48
+      },
+      {
+        "word": "空",
+        "count": 46
+      },
+      {
+        "word": "月",
+        "count": 39
+      },
+      {
+        "word": "行",
+        "count": 38
+      },
+      {
+        "word": "清",
+        "count": 35
+      },
+      {
+        "word": "苦",
+        "count": 32
+      },
+      {
+        "word": "明",
+        "count": 32
+      },
+      {
+        "word": "酒",
+        "count": 31
+      },
+      {
+        "word": "水",
+        "count": 30
+      },
+      {
+        "word": "雨",
+        "count": 30
+      },
+      {
+        "word": "生",
+        "count": 28
+      },
+      {
+        "word": "夜",
+        "count": 26
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6009,
+      "N_score": 0.3216,
+      "F_score": 0.446,
+      "P_score": 0.6497
+    },
+    "dark_bright_ratio": 0.5127
+  },
+  "style": {
+    "total_chars": 11297,
+    "heroic_score": 0.5161,
+    "style_label": "兼融",
+    "allusion_density": 0.3187,
+    "realistic_score": 0.3856,
+    "romantic_score": 0.6144,
+    "raw_counts": {
+      "heroic": 32,
+      "gentle": 30,
+      "allusions": 36,
+      "realistic": 59,
+      "romantic": 94
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5585,
+    "N_vs_S": 0.468,
+    "F_vs_T": 0.6425,
+    "P_vs_J": 0.6497,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "poet_id": "黄裳",
+  "name": "黄裳",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 43,
+      "N_S": 54,
+      "F_T": 71,
+      "P_J": 76
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为ENFP。NLP数据显示其F（情感）与P（感知）倾向强烈（0.714, 0.759），符合ENFP热情、随性的核心特质。其生平虽为状元高官（体现一定J规划性），但文字中情感密度高、漂泊意象多，揭示了其内在追求自由、情感丰沛的隐性人格。N指标（0.537）略高于S，结合其词作中的浪漫与抽象意象，支持其直觉（N）偏好。E/I指标（0.431）略偏内向，但ENFP作为外向型中的“内向者”亦合理，故最终定为ENFP。"
+  },
+  "persona": {
+    "title": "北宋状元体验派、情绪过山车车长",
+    "description": "人生信条：卷完就躺，躺完再卷，主打一个随性拉扯",
+    "signature_poem": "待得团圆是几时？",
+    "modern_translation": "啥时候才能躺平啊？"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4313,
+    "N_vs_S": 0.5371,
+    "F_vs_T": 0.7142,
+    "P_vs_J": 0.7588,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

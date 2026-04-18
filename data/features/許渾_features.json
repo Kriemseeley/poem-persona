@@ -1,0 +1,148 @@
+{
+  "poet_id": "許渾",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6466,
+    "sentiment_distribution": {
+      "positive": 0.66,
+      "neutral": 0.06,
+      "negative": 0.28
+    },
+    "emotional_volatility": 0.3927,
+    "darkest_poems": [
+      "神女祠",
+      "送魚思別處士歸有懷",
+      "將赴京師留題孫處士山居二首 二"
+    ],
+    "brightest_poems": [
+      "對雪",
+      "廣陵道中",
+      "送樓煩李別駕"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 120,
+      "solitary": 71,
+      "abstract": 42,
+      "nature_concrete": 315,
+      "emotion": 63,
+      "rational": 28,
+      "action_driven": 11,
+      "wandering": 74,
+      "dark": 99,
+      "bright": 77
+    },
+    "imagery_ratios": {
+      "social": 0.1333,
+      "solitary": 0.0789,
+      "abstract": 0.0467,
+      "nature_concrete": 0.35,
+      "emotion": 0.07,
+      "rational": 0.0311,
+      "action_driven": 0.0122,
+      "wandering": 0.0822,
+      "dark": 0.11,
+      "bright": 0.0856
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 65
+      },
+      {
+        "word": "客",
+        "count": 56
+      },
+      {
+        "word": "水",
+        "count": 46
+      },
+      {
+        "word": "心",
+        "count": 44
+      },
+      {
+        "word": "寒",
+        "count": 31
+      },
+      {
+        "word": "月",
+        "count": 28
+      },
+      {
+        "word": "夜",
+        "count": 26
+      },
+      {
+        "word": "花",
+        "count": 23
+      },
+      {
+        "word": "游",
+        "count": 20
+      },
+      {
+        "word": "空",
+        "count": 20
+      },
+      {
+        "word": "溪",
+        "count": 20
+      },
+      {
+        "word": "雨",
+        "count": 20
+      },
+      {
+        "word": "日",
+        "count": 20
+      },
+      {
+        "word": "雪",
+        "count": 17
+      },
+      {
+        "word": "城",
+        "count": 16
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6283,
+      "N_score": 0.1176,
+      "F_score": 0.6923,
+      "P_score": 0.8706
+    },
+    "dark_bright_ratio": 0.4375
+  },
+  "style": {
+    "total_chars": 5186,
+    "heroic_score": 0.0896,
+    "style_label": "婉约",
+    "allusion_density": 0.1928,
+    "realistic_score": 0.7143,
+    "romantic_score": 0.2857,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 61,
+      "allusions": 10,
+      "realistic": 45,
+      "romantic": 18
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3589,
+    "N_vs_S": 0.2016,
+    "F_vs_T": 0.7389,
+    "P_vs_J": 0.8706,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

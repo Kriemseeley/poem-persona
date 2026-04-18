@@ -1,0 +1,148 @@
+{
+  "poet_id": "menghaoran",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8659,
+    "sentiment_distribution": {
+      "positive": 0.88,
+      "neutral": 0.03,
+      "negative": 0.09
+    },
+    "emotional_volatility": 0.257,
+    "darkest_poems": [
+      "除夜有怀",
+      "他乡七夕",
+      "彭蠡湖中望庐山"
+    ],
+    "brightest_poems": [
+      "都下送辛大之鄂",
+      "和卢明府送郑十三还京兼寄之什",
+      "初春汉中漾舟"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 122,
+      "solitary": 98,
+      "abstract": 113,
+      "nature_concrete": 347,
+      "emotion": 84,
+      "rational": 33,
+      "action_driven": 65,
+      "wandering": 152,
+      "dark": 93,
+      "bright": 105
+    },
+    "imagery_ratios": {
+      "social": 0.1007,
+      "solitary": 0.0809,
+      "abstract": 0.0932,
+      "nature_concrete": 0.2863,
+      "emotion": 0.0693,
+      "rational": 0.0272,
+      "action_driven": 0.0536,
+      "wandering": 0.1254,
+      "dark": 0.0767,
+      "bright": 0.0866
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 48
+      },
+      {
+        "word": "山",
+        "count": 48
+      },
+      {
+        "word": "心",
+        "count": 34
+      },
+      {
+        "word": "来",
+        "count": 32
+      },
+      {
+        "word": "日",
+        "count": 31
+      },
+      {
+        "word": "风",
+        "count": 27
+      },
+      {
+        "word": "水",
+        "count": 25
+      },
+      {
+        "word": "月",
+        "count": 23
+      },
+      {
+        "word": "游",
+        "count": 22
+      },
+      {
+        "word": "清",
+        "count": 21
+      },
+      {
+        "word": "归",
+        "count": 21
+      },
+      {
+        "word": "客",
+        "count": 20
+      },
+      {
+        "word": "去",
+        "count": 19
+      },
+      {
+        "word": "落",
+        "count": 19
+      },
+      {
+        "word": "云",
+        "count": 18
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5545,
+      "N_score": 0.2457,
+      "F_score": 0.7179,
+      "P_score": 0.7005
+    },
+    "dark_bright_ratio": 0.5303
+  },
+  "style": {
+    "total_chars": 5798,
+    "heroic_score": 0.2812,
+    "style_label": "婉约",
+    "allusion_density": 0.5692,
+    "realistic_score": 0.4706,
+    "romantic_score": 0.5294,
+    "raw_counts": {
+      "heroic": 36,
+      "gentle": 92,
+      "allusions": 33,
+      "realistic": 32,
+      "romantic": 36
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4178,
+    "N_vs_S": 0.3876,
+    "F_vs_T": 0.6159,
+    "P_vs_J": 0.7005,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

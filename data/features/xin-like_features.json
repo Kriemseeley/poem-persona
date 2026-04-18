@@ -1,0 +1,148 @@
+{
+  "poet_id": "xin-like",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8258,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.342,
+    "darkest_poems": [
+      "朝中措·先生筇杖是生涯",
+      "好事近·渔父词",
+      "减字木兰花·刘郎已老"
+    ],
+    "brightest_poems": [
+      "鹧鸪天·西都作",
+      "西江月·世事短如春梦",
+      "水龙吟·放船千里凌波去"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 22,
+      "solitary": 8,
+      "abstract": 18,
+      "nature_concrete": 31,
+      "emotion": 17,
+      "rational": 10,
+      "action_driven": 6,
+      "wandering": 22,
+      "dark": 10,
+      "bright": 18
+    },
+    "imagery_ratios": {
+      "social": 0.1358,
+      "solitary": 0.0494,
+      "abstract": 0.1111,
+      "nature_concrete": 0.1914,
+      "emotion": 0.1049,
+      "rational": 0.0617,
+      "action_driven": 0.037,
+      "wandering": 0.1358,
+      "dark": 0.0617,
+      "bright": 0.1111
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 10
+      },
+      {
+        "word": "泪",
+        "count": 8
+      },
+      {
+        "word": "笑",
+        "count": 6
+      },
+      {
+        "word": "酒",
+        "count": 5
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "梦",
+        "count": 4
+      },
+      {
+        "word": "水",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "云",
+        "count": 4
+      },
+      {
+        "word": "苦",
+        "count": 4
+      },
+      {
+        "word": "事",
+        "count": 4
+      },
+      {
+        "word": "杯",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7333,
+      "N_score": 0.3673,
+      "F_score": 0.6296,
+      "P_score": 0.7857
+    },
+    "dark_bright_ratio": 0.6429
+  },
+  "style": {
+    "total_chars": 677,
+    "heroic_score": 0.375,
+    "style_label": "婉约",
+    "allusion_density": 0.8863,
+    "realistic_score": 0.0,
+    "romantic_score": 1.0,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 10,
+      "allusions": 6,
+      "realistic": 0,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5541,
+    "N_vs_S": 0.6836,
+    "F_vs_T": 0.6568,
+    "P_vs_J": 0.7857,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ENFP"
+    }
+  }
+}

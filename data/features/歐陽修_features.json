@@ -1,0 +1,148 @@
+{
+  "poet_id": "歐陽修",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6496,
+    "sentiment_distribution": {
+      "positive": 0.63,
+      "neutral": 0.05,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.4056,
+    "darkest_poems": [
+      "送任處士歸太原",
+      "紫石屏歌",
+      "啼鳥"
+    ],
+    "brightest_poems": [
+      "新霜二首  其一",
+      "秋懷二首寄聖俞  其二",
+      "希真堂東手種菊花十月始開"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 154,
+      "solitary": 157,
+      "abstract": 176,
+      "nature_concrete": 502,
+      "emotion": 154,
+      "rational": 85,
+      "action_driven": 66,
+      "wandering": 143,
+      "dark": 237,
+      "bright": 293
+    },
+    "imagery_ratios": {
+      "social": 0.0783,
+      "solitary": 0.0798,
+      "abstract": 0.0895,
+      "nature_concrete": 0.2552,
+      "emotion": 0.0783,
+      "rational": 0.0432,
+      "action_driven": 0.0336,
+      "wandering": 0.0727,
+      "dark": 0.1205,
+      "bright": 0.149
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 94
+      },
+      {
+        "word": "日",
+        "count": 69
+      },
+      {
+        "word": "心",
+        "count": 66
+      },
+      {
+        "word": "春",
+        "count": 59
+      },
+      {
+        "word": "花",
+        "count": 51
+      },
+      {
+        "word": "空",
+        "count": 50
+      },
+      {
+        "word": "生",
+        "count": 50
+      },
+      {
+        "word": "苦",
+        "count": 48
+      },
+      {
+        "word": "清",
+        "count": 47
+      },
+      {
+        "word": "客",
+        "count": 46
+      },
+      {
+        "word": "石",
+        "count": 38
+      },
+      {
+        "word": "行",
+        "count": 37
+      },
+      {
+        "word": "月",
+        "count": 36
+      },
+      {
+        "word": "落",
+        "count": 36
+      },
+      {
+        "word": "水",
+        "count": 35
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4952,
+      "N_score": 0.2596,
+      "F_score": 0.6444,
+      "P_score": 0.6842
+    },
+    "dark_bright_ratio": 0.5528
+  },
+  "style": {
+    "total_chars": 16441,
+    "heroic_score": 0.2946,
+    "style_label": "婉约",
+    "allusion_density": 0.4805,
+    "realistic_score": 0.5102,
+    "romantic_score": 0.4898,
+    "raw_counts": {
+      "heroic": 38,
+      "gentle": 91,
+      "allusions": 79,
+      "realistic": 75,
+      "romantic": 72
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3949,
+    "N_vs_S": 0.3747,
+    "F_vs_T": 0.7278,
+    "P_vs_J": 0.6842,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "yangjidao",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.9021,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.06,
+      "negative": 0.04
+    },
+    "emotional_volatility": 0.2069,
+    "darkest_poems": [
+      "少年游·离多最是",
+      "生查子·狂花顷刻香",
+      "浣溪沙·日日双眉斗画长"
+    ],
+    "brightest_poems": [
+      "风入松·心心念念忆相逢",
+      "玉楼春·琼酥酒面风吹醒",
+      "风入松·柳阴庭院杏梢墙"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 170,
+      "solitary": 60,
+      "abstract": 157,
+      "nature_concrete": 363,
+      "emotion": 301,
+      "rational": 47,
+      "action_driven": 39,
+      "wandering": 179,
+      "dark": 177,
+      "bright": 207
+    },
+    "imagery_ratios": {
+      "social": 0.1,
+      "solitary": 0.0353,
+      "abstract": 0.0924,
+      "nature_concrete": 0.2135,
+      "emotion": 0.1771,
+      "rational": 0.0276,
+      "action_driven": 0.0229,
+      "wandering": 0.1053,
+      "dark": 0.1041,
+      "bright": 0.1218
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 70
+      },
+      {
+        "word": "春",
+        "count": 60
+      },
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "无",
+        "count": 46
+      },
+      {
+        "word": "来",
+        "count": 43
+      },
+      {
+        "word": "恨",
+        "count": 41
+      },
+      {
+        "word": "月",
+        "count": 40
+      },
+      {
+        "word": "泪",
+        "count": 40
+      },
+      {
+        "word": "风",
+        "count": 39
+      },
+      {
+        "word": "云",
+        "count": 38
+      },
+      {
+        "word": "情",
+        "count": 38
+      },
+      {
+        "word": "魂",
+        "count": 36
+      },
+      {
+        "word": "梦",
+        "count": 34
+      },
+      {
+        "word": "思",
+        "count": 34
+      },
+      {
+        "word": "香",
+        "count": 34
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7391,
+      "N_score": 0.3019,
+      "F_score": 0.8649,
+      "P_score": 0.8211
+    },
+    "dark_bright_ratio": 0.5391
+  },
+  "style": {
+    "total_chars": 6494,
+    "heroic_score": 0.0762,
+    "style_label": "婉约",
+    "allusion_density": 0.4774,
+    "realistic_score": 0.13,
+    "romantic_score": 0.87,
+    "raw_counts": {
+      "heroic": 25,
+      "gentle": 303,
+      "allusions": 31,
+      "realistic": 13,
+      "romantic": 87
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4077,
+    "N_vs_S": 0.5859,
+    "F_vs_T": 0.6393,
+    "P_vs_J": 0.8211,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

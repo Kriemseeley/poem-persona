@@ -1,0 +1,148 @@
+{
+  "poet_id": "韓愈",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5347,
+    "sentiment_distribution": {
+      "positive": 0.53,
+      "neutral": 0.04,
+      "negative": 0.43
+    },
+    "emotional_volatility": 0.415,
+    "darkest_poems": [
+      "秋懷詩十一首 七",
+      "送靈師",
+      "答張徹"
+    ],
+    "brightest_poems": [
+      "齪齪",
+      "贈鄭兵曹",
+      "八月十五夜贈張功曹"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 165,
+      "solitary": 114,
+      "abstract": 213,
+      "nature_concrete": 358,
+      "emotion": 142,
+      "rational": 107,
+      "action_driven": 115,
+      "wandering": 185,
+      "dark": 227,
+      "bright": 215
+    },
+    "imagery_ratios": {
+      "social": 0.0896,
+      "solitary": 0.0619,
+      "abstract": 0.1157,
+      "nature_concrete": 0.1945,
+      "emotion": 0.0771,
+      "rational": 0.0581,
+      "action_driven": 0.0625,
+      "wandering": 0.1005,
+      "dark": 0.1233,
+      "bright": 0.1168
+    },
+    "top_imagery_words": [
+      {
+        "word": "日",
+        "count": 83
+      },
+      {
+        "word": "生",
+        "count": 63
+      },
+      {
+        "word": "空",
+        "count": 58
+      },
+      {
+        "word": "行",
+        "count": 55
+      },
+      {
+        "word": "心",
+        "count": 48
+      },
+      {
+        "word": "去",
+        "count": 46
+      },
+      {
+        "word": "水",
+        "count": 45
+      },
+      {
+        "word": "事",
+        "count": 38
+      },
+      {
+        "word": "月",
+        "count": 37
+      },
+      {
+        "word": "苦",
+        "count": 34
+      },
+      {
+        "word": "幽",
+        "count": 32
+      },
+      {
+        "word": "明",
+        "count": 32
+      },
+      {
+        "word": "夜",
+        "count": 31
+      },
+      {
+        "word": "志",
+        "count": 30
+      },
+      {
+        "word": "山",
+        "count": 30
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5914,
+      "N_score": 0.373,
+      "F_score": 0.5703,
+      "P_score": 0.6167
+    },
+    "dark_bright_ratio": 0.4864
+  },
+  "style": {
+    "total_chars": 18198,
+    "heroic_score": 0.3824,
+    "style_label": "婉约",
+    "allusion_density": 0.2418,
+    "realistic_score": 0.6,
+    "romantic_score": 0.4,
+    "raw_counts": {
+      "heroic": 52,
+      "gentle": 84,
+      "allusions": 44,
+      "realistic": 93,
+      "romantic": 62
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4869,
+    "N_vs_S": 0.3865,
+    "F_vs_T": 0.7002,
+    "P_vs_J": 0.6167,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

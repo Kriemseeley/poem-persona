@@ -1,0 +1,148 @@
+{
+  "poet_id": "lu-gui",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8613,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.2,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.2011,
+    "darkest_poems": [
+      "春光好·天初暖",
+      "南乡子·画舸停桡",
+      "浣溪沙·相见休言有泪珠"
+    ],
+    "brightest_poems": [
+      "浣溪沙·天碧罗衣拂地垂",
+      "贺明朝·忆昔花间相见后",
+      "定风波·暖日闲窗映碧纱"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 8,
+      "solitary": 6,
+      "abstract": 8,
+      "nature_concrete": 29,
+      "emotion": 15,
+      "rational": 3,
+      "action_driven": 2,
+      "wandering": 5,
+      "dark": 13,
+      "bright": 22
+    },
+    "imagery_ratios": {
+      "social": 0.0721,
+      "solitary": 0.0541,
+      "abstract": 0.0721,
+      "nature_concrete": 0.2613,
+      "emotion": 0.1351,
+      "rational": 0.027,
+      "action_driven": 0.018,
+      "wandering": 0.045,
+      "dark": 0.1171,
+      "bright": 0.1982
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 8
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "泪",
+        "count": 6
+      },
+      {
+        "word": "春",
+        "count": 6
+      },
+      {
+        "word": "情",
+        "count": 5
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "日",
+        "count": 4
+      },
+      {
+        "word": "暖",
+        "count": 4
+      },
+      {
+        "word": "香",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "恨",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "暗",
+        "count": 3
+      },
+      {
+        "word": "舞",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5714,
+      "N_score": 0.2162,
+      "F_score": 0.8333,
+      "P_score": 0.7143
+    },
+    "dark_bright_ratio": 0.6286
+  },
+  "style": {
+    "total_chars": 571,
+    "heroic_score": 0.0323,
+    "style_label": "婉约",
+    "allusion_density": 0.7005,
+    "realistic_score": 0.1,
+    "romantic_score": 0.9,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 30,
+      "allusions": 4,
+      "realistic": 1,
+      "romantic": 9
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3019,
+    "N_vs_S": 0.5581,
+    "F_vs_T": 0.6178,
+    "P_vs_J": 0.7143,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

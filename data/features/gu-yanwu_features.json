@@ -1,0 +1,148 @@
+{
+  "poet_id": "gu-yanwu",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9486,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0946,
+    "darkest_poems": [
+      "又酬傅处士次韵二首·其二",
+      "又酬傅处士次韵二首·其一",
+      "精卫·万事有不平"
+    ],
+    "brightest_poems": [
+      "海上四首",
+      "与友人论学书",
+      "天下兴亡匹夫有责"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 21,
+      "solitary": 14,
+      "abstract": 91,
+      "nature_concrete": 64,
+      "emotion": 28,
+      "rational": 73,
+      "action_driven": 25,
+      "wandering": 26,
+      "dark": 40,
+      "bright": 22
+    },
+    "imagery_ratios": {
+      "social": 0.052,
+      "solitary": 0.0347,
+      "abstract": 0.2252,
+      "nature_concrete": 0.1584,
+      "emotion": 0.0693,
+      "rational": 0.1807,
+      "action_driven": 0.0619,
+      "wandering": 0.0644,
+      "dark": 0.099,
+      "bright": 0.0545
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 28
+      },
+      {
+        "word": "耻",
+        "count": 22
+      },
+      {
+        "word": "义",
+        "count": 18
+      },
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "日",
+        "count": 15
+      },
+      {
+        "word": "空",
+        "count": 12
+      },
+      {
+        "word": "亡",
+        "count": 11
+      },
+      {
+        "word": "道",
+        "count": 9
+      },
+      {
+        "word": "山",
+        "count": 9
+      },
+      {
+        "word": "海",
+        "count": 9
+      },
+      {
+        "word": "虚",
+        "count": 8
+      },
+      {
+        "word": "事",
+        "count": 8
+      },
+      {
+        "word": "来",
+        "count": 7
+      },
+      {
+        "word": "生",
+        "count": 7
+      },
+      {
+        "word": "性",
+        "count": 6
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6,
+      "N_score": 0.5871,
+      "F_score": 0.2772,
+      "P_score": 0.5098
+    },
+    "dark_bright_ratio": 0.3548
+  },
+  "style": {
+    "total_chars": 2538,
+    "heroic_score": 0.3846,
+    "style_label": "婉约",
+    "allusion_density": 1.182,
+    "realistic_score": 0.6667,
+    "romantic_score": 0.3333,
+    "raw_counts": {
+      "heroic": 10,
+      "gentle": 16,
+      "allusions": 30,
+      "realistic": 8,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4923,
+    "N_vs_S": 0.4602,
+    "F_vs_T": 0.2332,
+    "P_vs_J": 0.5098,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

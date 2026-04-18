@@ -1,0 +1,148 @@
+{
+  "poet_id": "李廌",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6858,
+    "sentiment_distribution": {
+      "positive": 0.64,
+      "neutral": 0.08,
+      "negative": 0.28
+    },
+    "emotional_volatility": 0.3646,
+    "darkest_poems": [
+      "又九月十四日登秋風閣以餘霞散成綺澄江靜如練爲韵分得餘靜二字  其二",
+      "偃柏",
+      "谷隠飲中以采菱渡頭風起策杖村西日斜爲韵探得采頭二字  其一"
+    ],
+    "brightest_poems": [
+      "霹靂琴",
+      "又九月十四日登秋風閣以餘霞散成綺澄江靜如練爲韵分得餘靜二字  其一",
+      "同德麟仲寶過謝公定酌酒賞菊以悲哉秋之爲氣蕭瑟八字探韵各賦二詩仍復相次八韵某分得哉蕭二字  其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 67,
+      "solitary": 68,
+      "abstract": 164,
+      "nature_concrete": 180,
+      "emotion": 66,
+      "rational": 66,
+      "action_driven": 54,
+      "wandering": 68,
+      "dark": 76,
+      "bright": 126
+    },
+    "imagery_ratios": {
+      "social": 0.0717,
+      "solitary": 0.0727,
+      "abstract": 0.1754,
+      "nature_concrete": 0.1925,
+      "emotion": 0.0706,
+      "rational": 0.0706,
+      "action_driven": 0.0578,
+      "wandering": 0.0727,
+      "dark": 0.0813,
+      "bright": 0.1348
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "生",
+        "count": 39
+      },
+      {
+        "word": "空",
+        "count": 30
+      },
+      {
+        "word": "山",
+        "count": 30
+      },
+      {
+        "word": "道",
+        "count": 24
+      },
+      {
+        "word": "游",
+        "count": 20
+      },
+      {
+        "word": "功",
+        "count": 20
+      },
+      {
+        "word": "笑",
+        "count": 18
+      },
+      {
+        "word": "志",
+        "count": 18
+      },
+      {
+        "word": "清",
+        "count": 17
+      },
+      {
+        "word": "日",
+        "count": 17
+      },
+      {
+        "word": "月",
+        "count": 16
+      },
+      {
+        "word": "名",
+        "count": 16
+      },
+      {
+        "word": "真",
+        "count": 15
+      },
+      {
+        "word": "草",
+        "count": 15
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4963,
+      "N_score": 0.4767,
+      "F_score": 0.5,
+      "P_score": 0.5574
+    },
+    "dark_bright_ratio": 0.6238
+  },
+  "style": {
+    "total_chars": 8988,
+    "heroic_score": 0.4231,
+    "style_label": "兼融",
+    "allusion_density": 0.5007,
+    "realistic_score": 0.5377,
+    "romantic_score": 0.4623,
+    "raw_counts": {
+      "heroic": 33,
+      "gentle": 45,
+      "allusions": 45,
+      "realistic": 57,
+      "romantic": 49
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4597,
+    "N_vs_S": 0.4695,
+    "F_vs_T": 0.6146,
+    "P_vs_J": 0.5574,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

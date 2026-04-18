@@ -1,0 +1,148 @@
+{
+  "poet_id": "周必大",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5826,
+    "sentiment_distribution": {
+      "positive": 0.57,
+      "neutral": 0.05,
+      "negative": 0.38
+    },
+    "emotional_volatility": 0.4063,
+    "darkest_poems": [
+      "又次韻醵飲",
+      "次韻真父著庭緗梅",
+      "次韻沈世德撫幹川詠軒"
+    ],
+    "brightest_poems": [
+      "王季海正言父宣義挽詞",
+      "奉常林黄中博士以黄甘食陸務觀司直陸賦長句林邀予次韻",
+      "送洪景盧舍人北使"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 96,
+      "solitary": 51,
+      "abstract": 94,
+      "nature_concrete": 186,
+      "emotion": 64,
+      "rational": 45,
+      "action_driven": 33,
+      "wandering": 73,
+      "dark": 73,
+      "bright": 101
+    },
+    "imagery_ratios": {
+      "social": 0.1176,
+      "solitary": 0.0625,
+      "abstract": 0.1152,
+      "nature_concrete": 0.2279,
+      "emotion": 0.0784,
+      "rational": 0.0551,
+      "action_driven": 0.0404,
+      "wandering": 0.0895,
+      "dark": 0.0895,
+      "bright": 0.1238
+    },
+    "top_imagery_words": [
+      {
+        "word": "日",
+        "count": 34
+      },
+      {
+        "word": "山",
+        "count": 30
+      },
+      {
+        "word": "心",
+        "count": 28
+      },
+      {
+        "word": "客",
+        "count": 24
+      },
+      {
+        "word": "行",
+        "count": 20
+      },
+      {
+        "word": "道",
+        "count": 19
+      },
+      {
+        "word": "空",
+        "count": 18
+      },
+      {
+        "word": "新",
+        "count": 16
+      },
+      {
+        "word": "月",
+        "count": 15
+      },
+      {
+        "word": "花",
+        "count": 15
+      },
+      {
+        "word": "生",
+        "count": 15
+      },
+      {
+        "word": "清",
+        "count": 14
+      },
+      {
+        "word": "春",
+        "count": 13
+      },
+      {
+        "word": "笑",
+        "count": 12
+      },
+      {
+        "word": "水",
+        "count": 12
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6531,
+      "N_score": 0.3357,
+      "F_score": 0.5872,
+      "P_score": 0.6887
+    },
+    "dark_bright_ratio": 0.5805
+  },
+  "style": {
+    "total_chars": 7267,
+    "heroic_score": 0.2045,
+    "style_label": "婉约",
+    "allusion_density": 0.289,
+    "realistic_score": 0.4051,
+    "romantic_score": 0.5949,
+    "raw_counts": {
+      "heroic": 18,
+      "gentle": 70,
+      "allusions": 21,
+      "realistic": 32,
+      "romantic": 47
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4288,
+    "N_vs_S": 0.4653,
+    "F_vs_T": 0.6999,
+    "P_vs_J": 0.6887,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

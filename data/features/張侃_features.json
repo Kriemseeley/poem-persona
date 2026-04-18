@@ -1,0 +1,148 @@
+{
+  "poet_id": "張侃",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6435,
+    "sentiment_distribution": {
+      "positive": 0.63,
+      "neutral": 0.04,
+      "negative": 0.33
+    },
+    "emotional_volatility": 0.4127,
+    "darkest_poems": [
+      "發奔牛",
+      "秋日閒居十首  其二",
+      "清寒"
+    ],
+    "brightest_poems": [
+      "秋日閒居十首  其六",
+      "十月二十四夜雪霰用蘇文忠和趙虢令韻",
+      "戊辰春二月雪呂君國秀曾賦七字句予和云試來月下逢僊子何似風前聘宓妃乙酉春二月一日雪再吟二首  其二"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 100,
+      "solitary": 126,
+      "abstract": 121,
+      "nature_concrete": 365,
+      "emotion": 84,
+      "rational": 76,
+      "action_driven": 81,
+      "wandering": 75,
+      "dark": 95,
+      "bright": 207
+    },
+    "imagery_ratios": {
+      "social": 0.0752,
+      "solitary": 0.0947,
+      "abstract": 0.091,
+      "nature_concrete": 0.2744,
+      "emotion": 0.0632,
+      "rational": 0.0571,
+      "action_driven": 0.0609,
+      "wandering": 0.0564,
+      "dark": 0.0714,
+      "bright": 0.1556
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 58
+      },
+      {
+        "word": "生",
+        "count": 50
+      },
+      {
+        "word": "心",
+        "count": 48
+      },
+      {
+        "word": "水",
+        "count": 44
+      },
+      {
+        "word": "清",
+        "count": 40
+      },
+      {
+        "word": "山",
+        "count": 39
+      },
+      {
+        "word": "雨",
+        "count": 38
+      },
+      {
+        "word": "日",
+        "count": 33
+      },
+      {
+        "word": "空",
+        "count": 32
+      },
+      {
+        "word": "成",
+        "count": 28
+      },
+      {
+        "word": "名",
+        "count": 27
+      },
+      {
+        "word": "梅",
+        "count": 23
+      },
+      {
+        "word": "事",
+        "count": 23
+      },
+      {
+        "word": "春",
+        "count": 23
+      },
+      {
+        "word": "湖",
+        "count": 22
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4425,
+      "N_score": 0.249,
+      "F_score": 0.525,
+      "P_score": 0.4808
+    },
+    "dark_bright_ratio": 0.6854
+  },
+  "style": {
+    "total_chars": 10068,
+    "heroic_score": 0.1667,
+    "style_label": "婉约",
+    "allusion_density": 0.3178,
+    "realistic_score": 0.5312,
+    "romantic_score": 0.4688,
+    "raw_counts": {
+      "heroic": 19,
+      "gentle": 95,
+      "allusions": 32,
+      "realistic": 51,
+      "romantic": 45
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3046,
+    "N_vs_S": 0.3589,
+    "F_vs_T": 0.6752,
+    "P_vs_J": 0.4808,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ISFJ"
+    }
+  }
+}

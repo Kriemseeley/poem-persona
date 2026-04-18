@@ -1,0 +1,148 @@
+{
+  "poet_id": "he-shuangqing",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9317,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1163,
+    "darkest_poems": [
+      "一剪梅·寒热如潮势未平",
+      "凤凰台上忆吹箫·残灯",
+      "湿罗衣·世间难吐是幽情"
+    ],
+    "brightest_poems": [
+      "凤凰台上忆吹箫·寸寸微云",
+      "惜黄花慢·孤雁",
+      "春从天上来·饷耕"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 6,
+      "solitary": 19,
+      "abstract": 30,
+      "nature_concrete": 38,
+      "emotion": 44,
+      "rational": 1,
+      "action_driven": 6,
+      "wandering": 18,
+      "dark": 57,
+      "bright": 65
+    },
+    "imagery_ratios": {
+      "social": 0.0211,
+      "solitary": 0.0669,
+      "abstract": 0.1056,
+      "nature_concrete": 0.1338,
+      "emotion": 0.1549,
+      "rational": 0.0035,
+      "action_driven": 0.0211,
+      "wandering": 0.0634,
+      "dark": 0.2007,
+      "bright": 0.2289
+    },
+    "top_imagery_words": [
+      {
+        "word": "春",
+        "count": 35
+      },
+      {
+        "word": "魂",
+        "count": 15
+      },
+      {
+        "word": "冷",
+        "count": 12
+      },
+      {
+        "word": "泪",
+        "count": 12
+      },
+      {
+        "word": "花",
+        "count": 10
+      },
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "空",
+        "count": 8
+      },
+      {
+        "word": "去",
+        "count": 7
+      },
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "梦",
+        "count": 6
+      },
+      {
+        "word": "情",
+        "count": 6
+      },
+      {
+        "word": "愁",
+        "count": 6
+      },
+      {
+        "word": "苦",
+        "count": 6
+      },
+      {
+        "word": "断",
+        "count": 6
+      },
+      {
+        "word": "生",
+        "count": 6
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.24,
+      "N_score": 0.4412,
+      "F_score": 0.9778,
+      "P_score": 0.75
+    },
+    "dark_bright_ratio": 0.5328
+  },
+  "style": {
+    "total_chars": 1105,
+    "heroic_score": 0.1273,
+    "style_label": "婉约",
+    "allusion_density": 0.0905,
+    "realistic_score": 0.5806,
+    "romantic_score": 0.4194,
+    "raw_counts": {
+      "heroic": 7,
+      "gentle": 48,
+      "allusions": 1,
+      "realistic": 18,
+      "romantic": 13
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.1836,
+    "N_vs_S": 0.4303,
+    "F_vs_T": 0.6052,
+    "P_vs_J": 0.75,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

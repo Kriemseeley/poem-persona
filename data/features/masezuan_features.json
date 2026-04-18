@@ -1,0 +1,148 @@
+{
+  "poet_id": "masezuan",
+  "poem_count": 79,
+  "sentiment": {
+    "poem_count_analyzed": 79,
+    "avg_sentiment": 0.8691,
+    "sentiment_distribution": {
+      "positive": 0.8481,
+      "neutral": 0.0633,
+      "negative": 0.0886
+    },
+    "emotional_volatility": 0.2683,
+    "darkest_poems": [
+      "般涉调·耍孩儿·借马",
+      "【双调】夜行船_帘外西风飘",
+      "寿阳曲·江天暮雪"
+    ],
+    "brightest_poems": [
+      "【般涉调】哨遍",
+      "四块玉·美貌娘",
+      "【越调】小桃红_四公子宅赋"
+    ]
+  },
+  "imagery": {
+    "total_poems": 79,
+    "total_imagery_counts": {
+      "social": 1720,
+      "solitary": 700,
+      "abstract": 1760,
+      "nature_concrete": 3645,
+      "emotion": 832,
+      "rational": 630,
+      "action_driven": 627,
+      "wandering": 1922,
+      "dark": 893,
+      "bright": 1519
+    },
+    "imagery_ratios": {
+      "social": 0.1207,
+      "solitary": 0.0491,
+      "abstract": 0.1235,
+      "nature_concrete": 0.2558,
+      "emotion": 0.0584,
+      "rational": 0.0442,
+      "action_driven": 0.044,
+      "wandering": 0.1349,
+      "dark": 0.0627,
+      "bright": 0.1066
+    },
+    "top_imagery_words": [
+      {
+        "word": "云",
+        "count": 1467
+      },
+      {
+        "word": "来",
+        "count": 721
+      },
+      {
+        "word": "唱",
+        "count": 523
+      },
+      {
+        "word": "去",
+        "count": 445
+      },
+      {
+        "word": "生",
+        "count": 443
+      },
+      {
+        "word": "道",
+        "count": 421
+      },
+      {
+        "word": "心",
+        "count": 362
+      },
+      {
+        "word": "日",
+        "count": 306
+      },
+      {
+        "word": "无",
+        "count": 264
+      },
+      {
+        "word": "酒",
+        "count": 235
+      },
+      {
+        "word": "风",
+        "count": 227
+      },
+      {
+        "word": "好",
+        "count": 214
+      },
+      {
+        "word": "客",
+        "count": 200
+      },
+      {
+        "word": "山",
+        "count": 183
+      },
+      {
+        "word": "花",
+        "count": 174
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7107,
+      "N_score": 0.3256,
+      "F_score": 0.5691,
+      "P_score": 0.754
+    },
+    "dark_bright_ratio": 0.6298
+  },
+  "style": {
+    "total_chars": 89210,
+    "heroic_score": 0.3873,
+    "style_label": "婉约",
+    "allusion_density": 0.8699,
+    "realistic_score": 0.3838,
+    "romantic_score": 0.6162,
+    "raw_counts": {
+      "heroic": 457,
+      "gentle": 723,
+      "allusions": 776,
+      "realistic": 393,
+      "romantic": 631
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.549,
+    "N_vs_S": 0.4709,
+    "F_vs_T": 0.5529,
+    "P_vs_J": 0.754,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

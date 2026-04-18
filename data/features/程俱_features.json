@@ -1,0 +1,148 @@
+{
+  "poet_id": "程俱",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5828,
+    "sentiment_distribution": {
+      "positive": 0.58,
+      "neutral": 0.03,
+      "negative": 0.39
+    },
+    "emotional_volatility": 0.4184,
+    "darkest_poems": [
+      "穹窿葬事回邑有感",
+      "黄魯直有食甘念慈母衣綻懷孟光之句用爲韻作五作以寄旅懷  其二",
+      "張公洞"
+    ],
+    "brightest_poems": [
+      "客舍寫懷呈王八丈侍郎五首  其三",
+      "同江彦文緯江仲嘉褒度菱湖嶺遊三衢諸山道靈真出入巖谷勝絕可駭雜然有卜築之意然此地寥閴人所不爭小隱不難致顧吾曹出處何如耳二公皆脩真養氣精進不衰予晚聞此道又爲憂病頓挫志倦體疲每思益友儻得静舍安餘年資二子以待老豈不樂哉作詩敘游且志本末巖谷之勝實自仲嘉發之予嘗聞而賦詩所謂武陵迷漢魏妙喜斷山川者也",
+      "戲呈虞君明察院謩  其一"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 104,
+      "solitary": 142,
+      "abstract": 157,
+      "nature_concrete": 329,
+      "emotion": 79,
+      "rational": 53,
+      "action_driven": 51,
+      "wandering": 119,
+      "dark": 145,
+      "bright": 155
+    },
+    "imagery_ratios": {
+      "social": 0.078,
+      "solitary": 0.1064,
+      "abstract": 0.1177,
+      "nature_concrete": 0.2466,
+      "emotion": 0.0592,
+      "rational": 0.0397,
+      "action_driven": 0.0382,
+      "wandering": 0.0892,
+      "dark": 0.1087,
+      "bright": 0.1162
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 68
+      },
+      {
+        "word": "空",
+        "count": 50
+      },
+      {
+        "word": "清",
+        "count": 39
+      },
+      {
+        "word": "日",
+        "count": 39
+      },
+      {
+        "word": "客",
+        "count": 34
+      },
+      {
+        "word": "生",
+        "count": 32
+      },
+      {
+        "word": "石",
+        "count": 28
+      },
+      {
+        "word": "流",
+        "count": 27
+      },
+      {
+        "word": "幽",
+        "count": 24
+      },
+      {
+        "word": "心",
+        "count": 24
+      },
+      {
+        "word": "行",
+        "count": 24
+      },
+      {
+        "word": "春",
+        "count": 23
+      },
+      {
+        "word": "草",
+        "count": 22
+      },
+      {
+        "word": "寒",
+        "count": 22
+      },
+      {
+        "word": "夜",
+        "count": 22
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4228,
+      "N_score": 0.323,
+      "F_score": 0.5985,
+      "P_score": 0.7
+    },
+    "dark_bright_ratio": 0.5167
+  },
+  "style": {
+    "total_chars": 12032,
+    "heroic_score": 0.2222,
+    "style_label": "婉约",
+    "allusion_density": 0.3324,
+    "realistic_score": 0.4351,
+    "romantic_score": 0.5649,
+    "raw_counts": {
+      "heroic": 18,
+      "gentle": 63,
+      "allusions": 40,
+      "realistic": 67,
+      "romantic": 87
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3225,
+    "N_vs_S": 0.4439,
+    "F_vs_T": 0.7177,
+    "P_vs_J": 0.7,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

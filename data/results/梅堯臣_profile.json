@@ -1,0 +1,36 @@
+{
+  "poet_id": "梅堯臣",
+  "name": "梅堯臣",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 35,
+      "N_S": 30,
+      "F_T": 85,
+      "P_J": 85
+    },
+    "confidence": "high",
+    "explanation": "NLP数据显示其I（内向）、S（实感）、F（情感）、P（感知）倾向均非常显著。生平中丧母守制、漂泊为官的经历强化了其内向与感知特质。其诗作多聚焦具体物象（S），如“老树”、“野凫”，但能从中提炼出深刻闲适的情感哲思（F），风格平实而情感丰沛，符合INFP“调停者”型人格：内向、敏感、富有同情心，在现实细节中寻找意义与和谐，生活随遇而安。"
+  },
+  "persona": {
+    "title": "北宋内耗诗人、情感观察家",
+    "description": "人生信条：世界以痛吻我，我报之以诗。",
+    "signature_poem": "野凫眠岸有闲意，老树着花无丑枝",
+    "modern_translation": "躺平有躺平的快乐，老树开花也很酷"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.3266,
+    "N_vs_S": 0.3499,
+    "F_vs_T": 0.7271,
+    "P_vs_J": 0.7262,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

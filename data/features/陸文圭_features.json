@@ -1,0 +1,148 @@
+{
+  "poet_id": "陸文圭",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6755,
+    "sentiment_distribution": {
+      "positive": 0.66,
+      "neutral": 0.04,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.4045,
+    "darkest_poems": [
+      "雜詩五首  其三",
+      "辛卯二月記異",
+      "題質夫竹居"
+    ],
+    "brightest_poems": [
+      "送道成北遊",
+      "送楊伯可",
+      "秋感"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 139,
+      "solitary": 90,
+      "abstract": 154,
+      "nature_concrete": 307,
+      "emotion": 71,
+      "rational": 83,
+      "action_driven": 61,
+      "wandering": 119,
+      "dark": 139,
+      "bright": 184
+    },
+    "imagery_ratios": {
+      "social": 0.1032,
+      "solitary": 0.0668,
+      "abstract": 0.1143,
+      "nature_concrete": 0.2279,
+      "emotion": 0.0527,
+      "rational": 0.0616,
+      "action_driven": 0.0453,
+      "wandering": 0.0883,
+      "dark": 0.1032,
+      "bright": 0.1366
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 52
+      },
+      {
+        "word": "山",
+        "count": 46
+      },
+      {
+        "word": "日",
+        "count": 37
+      },
+      {
+        "word": "空",
+        "count": 36
+      },
+      {
+        "word": "生",
+        "count": 35
+      },
+      {
+        "word": "游",
+        "count": 32
+      },
+      {
+        "word": "心",
+        "count": 32
+      },
+      {
+        "word": "明",
+        "count": 30
+      },
+      {
+        "word": "志",
+        "count": 28
+      },
+      {
+        "word": "水",
+        "count": 26
+      },
+      {
+        "word": "清",
+        "count": 25
+      },
+      {
+        "word": "行",
+        "count": 25
+      },
+      {
+        "word": "笑",
+        "count": 24
+      },
+      {
+        "word": "事",
+        "count": 23
+      },
+      {
+        "word": "寒",
+        "count": 23
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.607,
+      "N_score": 0.3341,
+      "F_score": 0.461,
+      "P_score": 0.6611
+    },
+    "dark_bright_ratio": 0.5697
+  },
+  "style": {
+    "total_chars": 11371,
+    "heroic_score": 0.284,
+    "style_label": "婉约",
+    "allusion_density": 0.5013,
+    "realistic_score": 0.5581,
+    "romantic_score": 0.4419,
+    "raw_counts": {
+      "heroic": 23,
+      "gentle": 58,
+      "allusions": 57,
+      "realistic": 72,
+      "romantic": 57
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4455,
+    "N_vs_S": 0.388,
+    "F_vs_T": 0.635,
+    "P_vs_J": 0.6611,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

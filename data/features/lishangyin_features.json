@@ -1,0 +1,148 @@
+{
+  "poet_id": "lishangyin",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8138,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.03,
+      "negative": 0.17
+    },
+    "emotional_volatility": 0.3002,
+    "darkest_poems": [
+      "无题·来是空言去绝踪",
+      "杜工部蜀中离席",
+      "花下醉"
+    ],
+    "brightest_poems": [
+      "李贺小传",
+      "韩碑",
+      "楚宫"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 102,
+      "solitary": 90,
+      "abstract": 148,
+      "nature_concrete": 337,
+      "emotion": 153,
+      "rational": 32,
+      "action_driven": 66,
+      "wandering": 133,
+      "dark": 176,
+      "bright": 175
+    },
+    "imagery_ratios": {
+      "social": 0.0722,
+      "solitary": 0.0637,
+      "abstract": 0.1048,
+      "nature_concrete": 0.2387,
+      "emotion": 0.1084,
+      "rational": 0.0227,
+      "action_driven": 0.0467,
+      "wandering": 0.0942,
+      "dark": 0.1246,
+      "bright": 0.1239
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 45
+      },
+      {
+        "word": "无",
+        "count": 43
+      },
+      {
+        "word": "春",
+        "count": 37
+      },
+      {
+        "word": "心",
+        "count": 34
+      },
+      {
+        "word": "夜",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 32
+      },
+      {
+        "word": "花",
+        "count": 28
+      },
+      {
+        "word": "空",
+        "count": 26
+      },
+      {
+        "word": "云",
+        "count": 26
+      },
+      {
+        "word": "雨",
+        "count": 24
+      },
+      {
+        "word": "去",
+        "count": 24
+      },
+      {
+        "word": "梦",
+        "count": 23
+      },
+      {
+        "word": "生",
+        "count": 22
+      },
+      {
+        "word": "香",
+        "count": 21
+      },
+      {
+        "word": "客",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5312,
+      "N_score": 0.3052,
+      "F_score": 0.827,
+      "P_score": 0.6683
+    },
+    "dark_bright_ratio": 0.4986
+  },
+  "style": {
+    "total_chars": 6996,
+    "heroic_score": 0.1208,
+    "style_label": "婉约",
+    "allusion_density": 0.4145,
+    "realistic_score": 0.1811,
+    "romantic_score": 0.8189,
+    "raw_counts": {
+      "heroic": 25,
+      "gentle": 182,
+      "allusions": 29,
+      "realistic": 23,
+      "romantic": 104
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.326,
+    "N_vs_S": 0.562,
+    "F_vs_T": 0.7137,
+    "P_vs_J": 0.6683,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

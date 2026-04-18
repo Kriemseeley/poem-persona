@@ -1,0 +1,148 @@
+{
+  "poet_id": "du-xunhe",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7965,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3319,
+    "darkest_poems": [
+      "题弟侄书堂",
+      "旅舍遇雨",
+      "山中寡妇"
+    ],
+    "brightest_poems": [
+      "蚕妇",
+      "小松",
+      "自叙"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 8,
+      "solitary": 5,
+      "abstract": 13,
+      "nature_concrete": 26,
+      "emotion": 7,
+      "rational": 11,
+      "action_driven": 5,
+      "wandering": 8,
+      "dark": 9,
+      "bright": 10
+    },
+    "imagery_ratios": {
+      "social": 0.0784,
+      "solitary": 0.049,
+      "abstract": 0.1275,
+      "nature_concrete": 0.2549,
+      "emotion": 0.0686,
+      "rational": 0.1078,
+      "action_driven": 0.049,
+      "wandering": 0.0784,
+      "dark": 0.0882,
+      "bright": 0.098
+    },
+    "top_imagery_words": [
+      {
+        "word": "事",
+        "count": 7
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "苦",
+        "count": 4
+      },
+      {
+        "word": "道",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "云",
+        "count": 3
+      },
+      {
+        "word": "客",
+        "count": 2
+      },
+      {
+        "word": "游",
+        "count": 2
+      },
+      {
+        "word": "心",
+        "count": 2
+      },
+      {
+        "word": "山",
+        "count": 2
+      },
+      {
+        "word": "溪",
+        "count": 2
+      },
+      {
+        "word": "风",
+        "count": 2
+      },
+      {
+        "word": "月",
+        "count": 2
+      },
+      {
+        "word": "野",
+        "count": 2
+      },
+      {
+        "word": "石",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6154,
+      "N_score": 0.3333,
+      "F_score": 0.3889,
+      "P_score": 0.6154
+    },
+    "dark_bright_ratio": 0.5263
+  },
+  "style": {
+    "total_chars": 487,
+    "heroic_score": 0.2222,
+    "style_label": "婉约",
+    "allusion_density": 0.2053,
+    "realistic_score": 0.6667,
+    "romantic_score": 0.3333,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 7,
+      "allusions": 1,
+      "realistic": 6,
+      "romantic": 3
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4188,
+    "N_vs_S": 0.3333,
+    "F_vs_T": 0.5263,
+    "P_vs_J": 0.6154,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

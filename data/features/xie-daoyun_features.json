@@ -1,0 +1,144 @@
+{
+  "poet_id": "xie-daoyun",
+  "poem_count": 3,
+  "sentiment": {
+    "poem_count_analyzed": 3,
+    "avg_sentiment": 0.8007,
+    "sentiment_distribution": {
+      "positive": 0.6667,
+      "neutral": 0.3333,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.2449,
+    "darkest_poems": [
+      "咏雪联句",
+      "拟嵇中散咏松诗",
+      "泰山吟"
+    ],
+    "brightest_poems": [
+      "咏雪联句",
+      "拟嵇中散咏松诗",
+      "泰山吟"
+    ]
+  },
+  "imagery": {
+    "total_poems": 3,
+    "total_imagery_counts": {
+      "social": 1,
+      "solitary": 4,
+      "abstract": 3,
+      "nature_concrete": 5,
+      "emotion": 0,
+      "rational": 0,
+      "action_driven": 1,
+      "wandering": 2,
+      "dark": 1,
+      "bright": 0
+    },
+    "imagery_ratios": {
+      "social": 0.0588,
+      "solitary": 0.2353,
+      "abstract": 0.1765,
+      "nature_concrete": 0.2941,
+      "emotion": 0.0,
+      "rational": 0.0,
+      "action_driven": 0.0588,
+      "wandering": 0.1176,
+      "dark": 0.0588,
+      "bright": 0.0
+    },
+    "top_imagery_words": [
+      {
+        "word": "游",
+        "count": 2
+      },
+      {
+        "word": "岩",
+        "count": 2
+      },
+      {
+        "word": "虚",
+        "count": 2
+      },
+      {
+        "word": "寂",
+        "count": 1
+      },
+      {
+        "word": "幽",
+        "count": 1
+      },
+      {
+        "word": "松",
+        "count": 1
+      },
+      {
+        "word": "玄",
+        "count": 1
+      },
+      {
+        "word": "自然",
+        "count": 1
+      },
+      {
+        "word": "山",
+        "count": 1
+      },
+      {
+        "word": "风",
+        "count": 1
+      },
+      {
+        "word": "云",
+        "count": 1
+      },
+      {
+        "word": "柳",
+        "count": 1
+      },
+      {
+        "word": "复",
+        "count": 1
+      },
+      {
+        "word": "飘",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.2,
+      "N_score": 0.375,
+      "F_score": 0.5,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.0
+  },
+  "style": {
+    "total_chars": 125,
+    "heroic_score": 0.0,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 1,
+      "allusions": 0,
+      "realistic": 0,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.1,
+    "N_vs_S": 0.4375,
+    "F_vs_T": 0.4949,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

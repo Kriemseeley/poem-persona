@@ -1,0 +1,148 @@
+{
+  "poet_id": "朱松",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5536,
+    "sentiment_distribution": {
+      "positive": 0.49,
+      "neutral": 0.12,
+      "negative": 0.39
+    },
+    "emotional_volatility": 0.4099,
+    "darkest_poems": [
+      "陳伯辨爲張氏求醉賓軒詩",
+      "考亭陳國器以家釀餉吾友人卓民表民表以飲予香味色皆清絕不可名狀因爲製名曰武夷仙露仍賦一首",
+      "九月十七日夜度蔡道嶺宿彌勒院"
+    ],
+    "brightest_poems": [
+      "谿南梅花",
+      "再和求首座",
+      "上丁餘膰置酒招綽中德粲德懋逢年"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 170,
+      "solitary": 111,
+      "abstract": 191,
+      "nature_concrete": 277,
+      "emotion": 110,
+      "rational": 64,
+      "action_driven": 52,
+      "wandering": 117,
+      "dark": 135,
+      "bright": 177
+    },
+    "imagery_ratios": {
+      "social": 0.1211,
+      "solitary": 0.0791,
+      "abstract": 0.136,
+      "nature_concrete": 0.1973,
+      "emotion": 0.0783,
+      "rational": 0.0456,
+      "action_driven": 0.037,
+      "wandering": 0.0833,
+      "dark": 0.0962,
+      "bright": 0.1261
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 88
+      },
+      {
+        "word": "空",
+        "count": 68
+      },
+      {
+        "word": "客",
+        "count": 64
+      },
+      {
+        "word": "生",
+        "count": 51
+      },
+      {
+        "word": "笑",
+        "count": 46
+      },
+      {
+        "word": "山",
+        "count": 45
+      },
+      {
+        "word": "日",
+        "count": 31
+      },
+      {
+        "word": "酒",
+        "count": 26
+      },
+      {
+        "word": "雨",
+        "count": 26
+      },
+      {
+        "word": "月",
+        "count": 26
+      },
+      {
+        "word": "同",
+        "count": 25
+      },
+      {
+        "word": "清",
+        "count": 25
+      },
+      {
+        "word": "事",
+        "count": 25
+      },
+      {
+        "word": "行",
+        "count": 25
+      },
+      {
+        "word": "苦",
+        "count": 24
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.605,
+      "N_score": 0.4081,
+      "F_score": 0.6322,
+      "P_score": 0.6923
+    },
+    "dark_bright_ratio": 0.5673
+  },
+  "style": {
+    "total_chars": 11763,
+    "heroic_score": 0.3884,
+    "style_label": "婉约",
+    "allusion_density": 0.3315,
+    "realistic_score": 0.6552,
+    "romantic_score": 0.3448,
+    "raw_counts": {
+      "heroic": 47,
+      "gentle": 74,
+      "allusions": 39,
+      "realistic": 76,
+      "romantic": 40
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4967,
+    "N_vs_S": 0.3765,
+    "F_vs_T": 0.726,
+    "P_vs_J": 0.6923,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

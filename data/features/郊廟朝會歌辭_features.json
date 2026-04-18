@@ -1,0 +1,148 @@
+{
+  "poet_id": "郊廟朝會歌辭",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6966,
+    "sentiment_distribution": {
+      "positive": 0.69,
+      "neutral": 0.09,
+      "negative": 0.22
+    },
+    "emotional_volatility": 0.3529,
+    "darkest_poems": [
+      "紹興二十八年祀圜丘 望瘞用《乾安》。",
+      "高宗建炎初祀昊天上帝 上帝酌獻用《嘉安》。",
+      "紹興二十八年祀圜丘 望燎用《乾安》。"
+    ],
+    "brightest_poems": [
+      "政和親郊三首 配位酌獻用《大寧》。 其一",
+      "紹興二十八年祀圜丘 還位用《乾安》。",
+      "寧宗郊祀二十九首"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 12,
+      "abstract": 98,
+      "nature_concrete": 35,
+      "emotion": 18,
+      "rational": 27,
+      "action_driven": 25,
+      "wandering": 17,
+      "dark": 7,
+      "bright": 96
+    },
+    "imagery_ratios": {
+      "social": 0.029,
+      "solitary": 0.0348,
+      "abstract": 0.2841,
+      "nature_concrete": 0.1014,
+      "emotion": 0.0522,
+      "rational": 0.0783,
+      "action_driven": 0.0725,
+      "wandering": 0.0493,
+      "dark": 0.0203,
+      "bright": 0.2783
+    },
+    "top_imagery_words": [
+      {
+        "word": "神",
+        "count": 59
+      },
+      {
+        "word": "明",
+        "count": 23
+      },
+      {
+        "word": "福",
+        "count": 22
+      },
+      {
+        "word": "成",
+        "count": 18
+      },
+      {
+        "word": "心",
+        "count": 14
+      },
+      {
+        "word": "盛",
+        "count": 14
+      },
+      {
+        "word": "事",
+        "count": 12
+      },
+      {
+        "word": "光",
+        "count": 11
+      },
+      {
+        "word": "永",
+        "count": 9
+      },
+      {
+        "word": "日",
+        "count": 9
+      },
+      {
+        "word": "思",
+        "count": 9
+      },
+      {
+        "word": "清",
+        "count": 8
+      },
+      {
+        "word": "命",
+        "count": 8
+      },
+      {
+        "word": "功",
+        "count": 8
+      },
+      {
+        "word": "燕",
+        "count": 7
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4545,
+      "N_score": 0.7368,
+      "F_score": 0.4,
+      "P_score": 0.4048
+    },
+    "dark_bright_ratio": 0.932
+  },
+  "style": {
+    "total_chars": 4059,
+    "heroic_score": 0.25,
+    "style_label": "婉约",
+    "allusion_density": 0.0739,
+    "realistic_score": 0.0638,
+    "romantic_score": 0.9362,
+    "raw_counts": {
+      "heroic": 8,
+      "gentle": 24,
+      "allusions": 3,
+      "realistic": 6,
+      "romantic": 88
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3523,
+    "N_vs_S": 0.8365,
+    "F_vs_T": 0.5529,
+    "P_vs_J": 0.4048,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "INFJ"
+    }
+  }
+}

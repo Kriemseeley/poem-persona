@@ -1,0 +1,148 @@
+{
+  "poet_id": "郭印",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6414,
+    "sentiment_distribution": {
+      "positive": 0.63,
+      "neutral": 0.05,
+      "negative": 0.32
+    },
+    "emotional_volatility": 0.4118,
+    "darkest_poems": [
+      "臨都試院考校已畢諸公尚恨遺才勉作數語釋其意",
+      "迓帥夜渡廣漢",
+      "中秋月"
+    ],
+    "brightest_poems": [
+      "九日同諸友游豐樂院翠圍亭檻前竹樹蓊蔽命僧剪除青山宛然復出遂以開林出遠山爲題探韻印得林字",
+      "題宋公圭宿雲軒",
+      "和光亭"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 159,
+      "solitary": 133,
+      "abstract": 309,
+      "nature_concrete": 306,
+      "emotion": 152,
+      "rational": 114,
+      "action_driven": 82,
+      "wandering": 154,
+      "dark": 132,
+      "bright": 232
+    },
+    "imagery_ratios": {
+      "social": 0.0897,
+      "solitary": 0.075,
+      "abstract": 0.1743,
+      "nature_concrete": 0.1726,
+      "emotion": 0.0857,
+      "rational": 0.0643,
+      "action_driven": 0.0462,
+      "wandering": 0.0869,
+      "dark": 0.0745,
+      "bright": 0.1309
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 104
+      },
+      {
+        "word": "空",
+        "count": 82
+      },
+      {
+        "word": "山",
+        "count": 56
+      },
+      {
+        "word": "生",
+        "count": 50
+      },
+      {
+        "word": "日",
+        "count": 49
+      },
+      {
+        "word": "行",
+        "count": 42
+      },
+      {
+        "word": "清",
+        "count": 37
+      },
+      {
+        "word": "道",
+        "count": 37
+      },
+      {
+        "word": "游",
+        "count": 36
+      },
+      {
+        "word": "笑",
+        "count": 36
+      },
+      {
+        "word": "明",
+        "count": 33
+      },
+      {
+        "word": "月",
+        "count": 28
+      },
+      {
+        "word": "事",
+        "count": 28
+      },
+      {
+        "word": "光",
+        "count": 28
+      },
+      {
+        "word": "水",
+        "count": 27
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5445,
+      "N_score": 0.5024,
+      "F_score": 0.5714,
+      "P_score": 0.6525
+    },
+    "dark_bright_ratio": 0.6374
+  },
+  "style": {
+    "total_chars": 15054,
+    "heroic_score": 0.2705,
+    "style_label": "婉约",
+    "allusion_density": 0.3986,
+    "realistic_score": 0.4607,
+    "romantic_score": 0.5393,
+    "raw_counts": {
+      "heroic": 33,
+      "gentle": 89,
+      "allusions": 60,
+      "realistic": 82,
+      "romantic": 96
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4075,
+    "N_vs_S": 0.5209,
+    "F_vs_T": 0.6975,
+    "P_vs_J": 0.6525,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

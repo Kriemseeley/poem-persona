@@ -1,0 +1,148 @@
+{
+  "poet_id": "yang-wanli",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.6661,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.1,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.4131,
+    "darkest_poems": [
+      "插秧歌",
+      "夏夜追凉",
+      "过松源晨炊漆公店"
+    ],
+    "brightest_poems": [
+      "小池",
+      "稚子弄冰",
+      "秋凉晚步"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 6,
+      "solitary": 3,
+      "abstract": 8,
+      "nature_concrete": 29,
+      "emotion": 7,
+      "rational": 2,
+      "action_driven": 5,
+      "wandering": 5,
+      "dark": 9,
+      "bright": 10
+    },
+    "imagery_ratios": {
+      "social": 0.0714,
+      "solitary": 0.0357,
+      "abstract": 0.0952,
+      "nature_concrete": 0.3452,
+      "emotion": 0.0833,
+      "rational": 0.0238,
+      "action_driven": 0.0595,
+      "wandering": 0.0595,
+      "dark": 0.1071,
+      "bright": 0.119
+    },
+    "top_imagery_words": [
+      {
+        "word": "欢",
+        "count": 6
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "树",
+        "count": 3
+      },
+      {
+        "word": "荷",
+        "count": 3
+      },
+      {
+        "word": "放",
+        "count": 3
+      },
+      {
+        "word": "落",
+        "count": 3
+      },
+      {
+        "word": "同",
+        "count": 2
+      },
+      {
+        "word": "空",
+        "count": 2
+      },
+      {
+        "word": "雨",
+        "count": 2
+      },
+      {
+        "word": "日",
+        "count": 2
+      },
+      {
+        "word": "月",
+        "count": 2
+      },
+      {
+        "word": "田",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6667,
+      "N_score": 0.2162,
+      "F_score": 0.7778,
+      "P_score": 0.5
+    },
+    "dark_bright_ratio": 0.5263
+  },
+  "style": {
+    "total_chars": 463,
+    "heroic_score": 0.0,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.25,
+    "romantic_score": 0.75,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 8,
+      "allusions": 0,
+      "realistic": 1,
+      "romantic": 3
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3333,
+    "N_vs_S": 0.4831,
+    "F_vs_T": 0.802,
+    "P_vs_J": 0.5,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ISFJ"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "song-qi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7062,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.0,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.4452,
+    "darkest_poems": [
+      "王勃故事",
+      "鹧鸪天·画毂雕鞍狭路逢",
+      "九日置酒"
+    ],
+    "brightest_poems": [
+      "玉楼春·春景",
+      "落花",
+      "锦缠道·燕子呢喃"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 24,
+      "solitary": 6,
+      "abstract": 6,
+      "nature_concrete": 34,
+      "emotion": 10,
+      "rational": 0,
+      "action_driven": 10,
+      "wandering": 13,
+      "dark": 9,
+      "bright": 20
+    },
+    "imagery_ratios": {
+      "social": 0.1818,
+      "solitary": 0.0455,
+      "abstract": 0.0455,
+      "nature_concrete": 0.2576,
+      "emotion": 0.0758,
+      "rational": 0.0,
+      "action_driven": 0.0758,
+      "wandering": 0.0985,
+      "dark": 0.0682,
+      "bright": 0.1515
+    },
+    "top_imagery_words": [
+      {
+        "word": "欢",
+        "count": 8
+      },
+      {
+        "word": "客",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "酒",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "雨",
+        "count": 4
+      },
+      {
+        "word": "成",
+        "count": 4
+      },
+      {
+        "word": "报",
+        "count": 4
+      },
+      {
+        "word": "满",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "马",
+        "count": 3
+      },
+      {
+        "word": "流",
+        "count": 3
+      },
+      {
+        "word": "春",
+        "count": 3
+      },
+      {
+        "word": "光",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8,
+      "N_score": 0.15,
+      "F_score": 1.0,
+      "P_score": 0.5652
+    },
+    "dark_bright_ratio": 0.6897
+  },
+  "style": {
+    "total_chars": 655,
+    "heroic_score": 0.25,
+    "style_label": "婉约",
+    "allusion_density": 0.3053,
+    "realistic_score": 0.25,
+    "romantic_score": 0.75,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 15,
+      "allusions": 2,
+      "realistic": 3,
+      "romantic": 9
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.525,
+    "N_vs_S": 0.45,
+    "F_vs_T": 0.9452,
+    "P_vs_J": 0.5652,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

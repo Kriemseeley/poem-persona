@@ -1,0 +1,148 @@
+{
+  "poet_id": "无名氏",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8797,
+    "sentiment_distribution": {
+      "positive": 0.89,
+      "neutral": 0.0,
+      "negative": 0.11
+    },
+    "emotional_volatility": 0.27,
+    "darkest_poems": [
+      "蓦山溪",
+      "蓦山溪",
+      "望远行"
+    ],
+    "brightest_poems": [
+      "洞仙歌",
+      "摸鱼儿",
+      "万年欢"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 167,
+      "solitary": 312,
+      "abstract": 161,
+      "nature_concrete": 499,
+      "emotion": 233,
+      "rational": 59,
+      "action_driven": 83,
+      "wandering": 152,
+      "dark": 363,
+      "bright": 404
+    },
+    "imagery_ratios": {
+      "social": 0.0686,
+      "solitary": 0.1282,
+      "abstract": 0.0662,
+      "nature_concrete": 0.2051,
+      "emotion": 0.0958,
+      "rational": 0.0242,
+      "action_driven": 0.0341,
+      "wandering": 0.0625,
+      "dark": 0.1492,
+      "bright": 0.1661
+    },
+    "top_imagery_words": [
+      {
+        "word": "春",
+        "count": 90
+      },
+      {
+        "word": "香",
+        "count": 87
+      },
+      {
+        "word": "风",
+        "count": 86
+      },
+      {
+        "word": "雪",
+        "count": 70
+      },
+      {
+        "word": "清",
+        "count": 65
+      },
+      {
+        "word": "寒",
+        "count": 64
+      },
+      {
+        "word": "花",
+        "count": 58
+      },
+      {
+        "word": "心",
+        "count": 56
+      },
+      {
+        "word": "月",
+        "count": 52
+      },
+      {
+        "word": "梅",
+        "count": 50
+      },
+      {
+        "word": "暖",
+        "count": 50
+      },
+      {
+        "word": "冷",
+        "count": 40
+      },
+      {
+        "word": "来",
+        "count": 36
+      },
+      {
+        "word": "艳",
+        "count": 35
+      },
+      {
+        "word": "无",
+        "count": 33
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3486,
+      "N_score": 0.2439,
+      "F_score": 0.7979,
+      "P_score": 0.6468
+    },
+    "dark_bright_ratio": 0.5267
+  },
+  "style": {
+    "total_chars": 12143,
+    "heroic_score": 0.1065,
+    "style_label": "婉约",
+    "allusion_density": 0.1153,
+    "realistic_score": 0.2823,
+    "romantic_score": 0.7177,
+    "raw_counts": {
+      "heroic": 46,
+      "gentle": 386,
+      "allusions": 14,
+      "realistic": 70,
+      "romantic": 178
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2276,
+    "N_vs_S": 0.4808,
+    "F_vs_T": 0.669,
+    "P_vs_J": 0.6468,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

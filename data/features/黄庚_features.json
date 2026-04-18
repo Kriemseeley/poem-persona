@@ -1,0 +1,148 @@
+{
+  "poet_id": "黄庚",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5442,
+    "sentiment_distribution": {
+      "positive": 0.52,
+      "neutral": 0.08,
+      "negative": 0.4
+    },
+    "emotional_volatility": 0.3888,
+    "darkest_poems": [
+      "種松",
+      "新雁",
+      "書懷"
+    ],
+    "brightest_poems": [
+      "王修竹館舍即事",
+      "春日西園晚步",
+      "西嶼即事"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 108,
+      "solitary": 99,
+      "abstract": 96,
+      "nature_concrete": 247,
+      "emotion": 91,
+      "rational": 31,
+      "action_driven": 24,
+      "wandering": 77,
+      "dark": 140,
+      "bright": 110
+    },
+    "imagery_ratios": {
+      "social": 0.1056,
+      "solitary": 0.0968,
+      "abstract": 0.0938,
+      "nature_concrete": 0.2414,
+      "emotion": 0.089,
+      "rational": 0.0303,
+      "action_driven": 0.0235,
+      "wandering": 0.0753,
+      "dark": 0.1369,
+      "bright": 0.1075
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 56
+      },
+      {
+        "word": "心",
+        "count": 46
+      },
+      {
+        "word": "山",
+        "count": 43
+      },
+      {
+        "word": "空",
+        "count": 42
+      },
+      {
+        "word": "月",
+        "count": 28
+      },
+      {
+        "word": "花",
+        "count": 27
+      },
+      {
+        "word": "春",
+        "count": 26
+      },
+      {
+        "word": "生",
+        "count": 24
+      },
+      {
+        "word": "日",
+        "count": 23
+      },
+      {
+        "word": "水",
+        "count": 22
+      },
+      {
+        "word": "夜",
+        "count": 22
+      },
+      {
+        "word": "寒",
+        "count": 21
+      },
+      {
+        "word": "清",
+        "count": 19
+      },
+      {
+        "word": "去",
+        "count": 19
+      },
+      {
+        "word": "落",
+        "count": 19
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5217,
+      "N_score": 0.2799,
+      "F_score": 0.7459,
+      "P_score": 0.7624
+    },
+    "dark_bright_ratio": 0.44
+  },
+  "style": {
+    "total_chars": 6225,
+    "heroic_score": 0.2,
+    "style_label": "婉约",
+    "allusion_density": 0.3534,
+    "realistic_score": 0.5238,
+    "romantic_score": 0.4762,
+    "raw_counts": {
+      "heroic": 19,
+      "gentle": 76,
+      "allusions": 22,
+      "realistic": 44,
+      "romantic": 40
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3609,
+    "N_vs_S": 0.378,
+    "F_vs_T": 0.7617,
+    "P_vs_J": 0.7624,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "zeng-gong",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7435,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.1,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.372,
+    "darkest_poems": [
+      "西楼",
+      "城南二首·其一",
+      "咏柳"
+    ],
+    "brightest_poems": [
+      "寄欧阳舍人书",
+      "赠黎安二生序",
+      "越州赵公救灾记"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 27,
+      "solitary": 11,
+      "abstract": 55,
+      "nature_concrete": 64,
+      "emotion": 16,
+      "rational": 92,
+      "action_driven": 24,
+      "wandering": 42,
+      "dark": 18,
+      "bright": 58
+    },
+    "imagery_ratios": {
+      "social": 0.0663,
+      "solitary": 0.027,
+      "abstract": 0.1351,
+      "nature_concrete": 0.1572,
+      "emotion": 0.0393,
+      "rational": 0.226,
+      "action_driven": 0.059,
+      "wandering": 0.1032,
+      "dark": 0.0442,
+      "bright": 0.1425
+    },
+    "top_imagery_words": [
+      {
+        "word": "史",
+        "count": 55
+      },
+      {
+        "word": "生",
+        "count": 23
+      },
+      {
+        "word": "无",
+        "count": 16
+      },
+      {
+        "word": "心",
+        "count": 14
+      },
+      {
+        "word": "道",
+        "count": 13
+      },
+      {
+        "word": "行",
+        "count": 11
+      },
+      {
+        "word": "山",
+        "count": 9
+      },
+      {
+        "word": "事",
+        "count": 9
+      },
+      {
+        "word": "游",
+        "count": 8
+      },
+      {
+        "word": "笑",
+        "count": 8
+      },
+      {
+        "word": "法",
+        "count": 8
+      },
+      {
+        "word": "义",
+        "count": 8
+      },
+      {
+        "word": "志",
+        "count": 8
+      },
+      {
+        "word": "月",
+        "count": 8
+      },
+      {
+        "word": "乐",
+        "count": 8
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7105,
+      "N_score": 0.4622,
+      "F_score": 0.1481,
+      "P_score": 0.6364
+    },
+    "dark_bright_ratio": 0.7632
+  },
+  "style": {
+    "total_chars": 3227,
+    "heroic_score": 0.35,
+    "style_label": "婉约",
+    "allusion_density": 0.3409,
+    "realistic_score": 0.9444,
+    "romantic_score": 0.0556,
+    "raw_counts": {
+      "heroic": 7,
+      "gentle": 13,
+      "allusions": 11,
+      "realistic": 34,
+      "romantic": 2
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5302,
+    "N_vs_S": 0.2589,
+    "F_vs_T": 0.4461,
+    "P_vs_J": 0.6364,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ESTP"
+    }
+  }
+}

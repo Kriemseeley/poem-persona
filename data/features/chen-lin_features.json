@@ -1,0 +1,148 @@
+{
+  "poet_id": "chen-lin",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9073,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2495,
+    "darkest_poems": [
+      "诗",
+      "诗",
+      "诗"
+    ],
+    "brightest_poems": [
+      "为袁绍檄豫州",
+      "讨曹操檄",
+      "诗"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 39,
+      "solitary": 21,
+      "abstract": 70,
+      "nature_concrete": 34,
+      "emotion": 36,
+      "rational": 95,
+      "action_driven": 85,
+      "wandering": 43,
+      "dark": 38,
+      "bright": 31
+    },
+    "imagery_ratios": {
+      "social": 0.0793,
+      "solitary": 0.0427,
+      "abstract": 0.1423,
+      "nature_concrete": 0.0691,
+      "emotion": 0.0732,
+      "rational": 0.1931,
+      "action_driven": 0.1728,
+      "wandering": 0.0874,
+      "dark": 0.0772,
+      "bright": 0.063
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 17
+      },
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "功",
+        "count": 16
+      },
+      {
+        "word": "行",
+        "count": 14
+      },
+      {
+        "word": "立",
+        "count": 13
+      },
+      {
+        "word": "义",
+        "count": 12
+      },
+      {
+        "word": "兵",
+        "count": 12
+      },
+      {
+        "word": "忠",
+        "count": 12
+      },
+      {
+        "word": "明",
+        "count": 11
+      },
+      {
+        "word": "会",
+        "count": 10
+      },
+      {
+        "word": "命",
+        "count": 10
+      },
+      {
+        "word": "事",
+        "count": 10
+      },
+      {
+        "word": "伤",
+        "count": 8
+      },
+      {
+        "word": "制",
+        "count": 8
+      },
+      {
+        "word": "城",
+        "count": 7
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.65,
+      "N_score": 0.6731,
+      "F_score": 0.2748,
+      "P_score": 0.3359
+    },
+    "dark_bright_ratio": 0.4493
+  },
+  "style": {
+    "total_chars": 4013,
+    "heroic_score": 0.6627,
+    "style_label": "豪放",
+    "allusion_density": 0.0997,
+    "realistic_score": 0.7872,
+    "romantic_score": 0.2128,
+    "raw_counts": {
+      "heroic": 55,
+      "gentle": 28,
+      "allusions": 4,
+      "realistic": 37,
+      "romantic": 10
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6563,
+    "N_vs_S": 0.443,
+    "F_vs_T": 0.3869,
+    "P_vs_J": 0.3359,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ESTJ"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "xu-hun",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9763,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0385,
+    "darkest_poems": [
+      "塞下曲",
+      "客有卜居不遂薄游汧陇因题",
+      "谢亭送别"
+    ],
+    "brightest_poems": [
+      "咸阳城东楼",
+      "早秋三首·其一",
+      "途经秦始皇墓"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 7,
+      "solitary": 8,
+      "abstract": 8,
+      "nature_concrete": 55,
+      "emotion": 2,
+      "rational": 8,
+      "action_driven": 3,
+      "wandering": 20,
+      "dark": 14,
+      "bright": 10
+    },
+    "imagery_ratios": {
+      "social": 0.0519,
+      "solitary": 0.0593,
+      "abstract": 0.0593,
+      "nature_concrete": 0.4074,
+      "emotion": 0.0148,
+      "rational": 0.0593,
+      "action_driven": 0.0222,
+      "wandering": 0.1481,
+      "dark": 0.1037,
+      "bright": 0.0741
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 7
+      },
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "日",
+        "count": 6
+      },
+      {
+        "word": "雨",
+        "count": 5
+      },
+      {
+        "word": "云",
+        "count": 5
+      },
+      {
+        "word": "来",
+        "count": 5
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "树",
+        "count": 4
+      },
+      {
+        "word": "流",
+        "count": 4
+      },
+      {
+        "word": "歌",
+        "count": 3
+      },
+      {
+        "word": "海",
+        "count": 3
+      },
+      {
+        "word": "兵",
+        "count": 3
+      },
+      {
+        "word": "随",
+        "count": 3
+      },
+      {
+        "word": "残",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4667,
+      "N_score": 0.127,
+      "F_score": 0.2,
+      "P_score": 0.8696
+    },
+    "dark_bright_ratio": 0.4167
+  },
+  "style": {
+    "total_chars": 533,
+    "heroic_score": 0.6,
+    "style_label": "兼融",
+    "allusion_density": 0.0,
+    "realistic_score": 0.3,
+    "romantic_score": 0.7,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 4,
+      "allusions": 0,
+      "realistic": 3,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5333,
+    "N_vs_S": 0.4135,
+    "F_vs_T": 0.1385,
+    "P_vs_J": 0.8696,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ESTP"
+    }
+  }
+}

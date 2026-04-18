@@ -1,0 +1,148 @@
+{
+  "poet_id": "li-xun",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7223,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.2,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3381,
+    "darkest_poems": [
+      "南乡子·烟漠漠",
+      "南乡子·归路近",
+      "南乡子·云带雨"
+    ],
+    "brightest_poems": [
+      "南乡子·乘彩舫",
+      "渔歌子·荻花秋",
+      "定风波·志在烟霞慕隐沦"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 18,
+      "solitary": 2,
+      "abstract": 4,
+      "nature_concrete": 42,
+      "emotion": 4,
+      "rational": 5,
+      "action_driven": 5,
+      "wandering": 11,
+      "dark": 4,
+      "bright": 18
+    },
+    "imagery_ratios": {
+      "social": 0.1593,
+      "solitary": 0.0177,
+      "abstract": 0.0354,
+      "nature_concrete": 0.3717,
+      "emotion": 0.0354,
+      "rational": 0.0442,
+      "action_driven": 0.0442,
+      "wandering": 0.0973,
+      "dark": 0.0354,
+      "bright": 0.1593
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 9
+      },
+      {
+        "word": "水",
+        "count": 8
+      },
+      {
+        "word": "春",
+        "count": 5
+      },
+      {
+        "word": "酒",
+        "count": 4
+      },
+      {
+        "word": "歌",
+        "count": 4
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "云",
+        "count": 4
+      },
+      {
+        "word": "香",
+        "count": 4
+      },
+      {
+        "word": "雨",
+        "count": 3
+      },
+      {
+        "word": "月",
+        "count": 3
+      },
+      {
+        "word": "归",
+        "count": 3
+      },
+      {
+        "word": "游",
+        "count": 2
+      },
+      {
+        "word": "笑",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.9,
+      "N_score": 0.087,
+      "F_score": 0.4444,
+      "P_score": 0.6875
+    },
+    "dark_bright_ratio": 0.8182
+  },
+  "style": {
+    "total_chars": 489,
+    "heroic_score": 0.2941,
+    "style_label": "婉约",
+    "allusion_density": 0.6135,
+    "realistic_score": 0.25,
+    "romantic_score": 0.75,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 12,
+      "allusions": 3,
+      "realistic": 1,
+      "romantic": 3
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.597,
+    "N_vs_S": 0.4185,
+    "F_vs_T": 0.5603,
+    "P_vs_J": 0.6875,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

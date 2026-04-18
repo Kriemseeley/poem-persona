@@ -1,0 +1,148 @@
+{
+  "poet_id": "huang-zunxian",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9502,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.072,
+    "darkest_poems": [
+      "杂感·大块凿混沌",
+      "夜起",
+      "哀旅顺"
+    ],
+    "brightest_poems": [
+      "度辽将军歌",
+      "伦敦大雾行",
+      "樱花歌"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 38,
+      "solitary": 9,
+      "abstract": 49,
+      "nature_concrete": 118,
+      "emotion": 53,
+      "rational": 16,
+      "action_driven": 21,
+      "wandering": 60,
+      "dark": 41,
+      "bright": 41
+    },
+    "imagery_ratios": {
+      "social": 0.0852,
+      "solitary": 0.0202,
+      "abstract": 0.1099,
+      "nature_concrete": 0.2646,
+      "emotion": 0.1188,
+      "rational": 0.0359,
+      "action_driven": 0.0471,
+      "wandering": 0.1345,
+      "dark": 0.0919,
+      "bright": 0.0919
+    },
+    "top_imagery_words": [
+      {
+        "word": "花",
+        "count": 28
+      },
+      {
+        "word": "日",
+        "count": 15
+      },
+      {
+        "word": "来",
+        "count": 15
+      },
+      {
+        "word": "海",
+        "count": 14
+      },
+      {
+        "word": "无",
+        "count": 13
+      },
+      {
+        "word": "离",
+        "count": 13
+      },
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "魂",
+        "count": 12
+      },
+      {
+        "word": "游",
+        "count": 10
+      },
+      {
+        "word": "行",
+        "count": 10
+      },
+      {
+        "word": "风",
+        "count": 9
+      },
+      {
+        "word": "明",
+        "count": 9
+      },
+      {
+        "word": "战",
+        "count": 8
+      },
+      {
+        "word": "月",
+        "count": 7
+      },
+      {
+        "word": "别",
+        "count": 7
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8085,
+      "N_score": 0.2934,
+      "F_score": 0.7681,
+      "P_score": 0.7407
+    },
+    "dark_bright_ratio": 0.5
+  },
+  "style": {
+    "total_chars": 2742,
+    "heroic_score": 0.4615,
+    "style_label": "兼融",
+    "allusion_density": 0.6929,
+    "realistic_score": 0.2812,
+    "romantic_score": 0.7188,
+    "raw_counts": {
+      "heroic": 30,
+      "gentle": 35,
+      "allusions": 19,
+      "realistic": 9,
+      "romantic": 23
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.635,
+    "N_vs_S": 0.5061,
+    "F_vs_T": 0.4561,
+    "P_vs_J": 0.7407,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ENTP"
+    }
+  }
+}

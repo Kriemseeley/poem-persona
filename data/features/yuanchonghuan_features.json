@@ -1,0 +1,148 @@
+{
+  "poet_id": "yuanchonghuan",
+  "poem_count": 17,
+  "sentiment": {
+    "poem_count_analyzed": 17,
+    "avg_sentiment": 0.9238,
+    "sentiment_distribution": {
+      "positive": 0.9412,
+      "neutral": 0.0,
+      "negative": 0.0588
+    },
+    "emotional_volatility": 0.2294,
+    "darkest_poems": [
+      "山海关送季弟南还",
+      "偕诸将游海岛",
+      "边中送别"
+    ],
+    "brightest_poems": [
+      "遇诃林寺口占",
+      "无题",
+      "游曹溪参六祖"
+    ]
+  },
+  "imagery": {
+    "total_poems": 17,
+    "total_imagery_counts": {
+      "social": 20,
+      "solitary": 12,
+      "abstract": 26,
+      "nature_concrete": 34,
+      "emotion": 28,
+      "rational": 30,
+      "action_driven": 26,
+      "wandering": 24,
+      "dark": 26,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.083,
+      "solitary": 0.0498,
+      "abstract": 0.1079,
+      "nature_concrete": 0.1411,
+      "emotion": 0.1162,
+      "rational": 0.1245,
+      "action_driven": 0.1079,
+      "wandering": 0.0996,
+      "dark": 0.1079,
+      "bright": 0.0622
+    },
+    "top_imagery_words": [
+      {
+        "word": "功",
+        "count": 10
+      },
+      {
+        "word": "心",
+        "count": 8
+      },
+      {
+        "word": "战",
+        "count": 8
+      },
+      {
+        "word": "客",
+        "count": 6
+      },
+      {
+        "word": "游",
+        "count": 6
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "苦",
+        "count": 6
+      },
+      {
+        "word": "名",
+        "count": 6
+      },
+      {
+        "word": "去",
+        "count": 6
+      },
+      {
+        "word": "生",
+        "count": 6
+      },
+      {
+        "word": "关",
+        "count": 5
+      },
+      {
+        "word": "无",
+        "count": 5
+      },
+      {
+        "word": "山",
+        "count": 5
+      },
+      {
+        "word": "日",
+        "count": 5
+      },
+      {
+        "word": "离",
+        "count": 5
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.625,
+      "N_score": 0.4333,
+      "F_score": 0.4828,
+      "P_score": 0.48
+    },
+    "dark_bright_ratio": 0.3659
+  },
+  "style": {
+    "total_chars": 1102,
+    "heroic_score": 0.5667,
+    "style_label": "兼融",
+    "allusion_density": 0.6352,
+    "realistic_score": 0.1429,
+    "romantic_score": 0.8571,
+    "raw_counts": {
+      "heroic": 17,
+      "gentle": 13,
+      "allusions": 7,
+      "realistic": 2,
+      "romantic": 12
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5958,
+    "N_vs_S": 0.6452,
+    "F_vs_T": 0.4708,
+    "P_vs_J": 0.48,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "ENTJ"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "姚合",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.551,
+    "sentiment_distribution": {
+      "positive": 0.53,
+      "neutral": 0.06,
+      "negative": 0.41
+    },
+    "emotional_volatility": 0.4164,
+    "darkest_poems": [
+      "送徐州韋僅行軍",
+      "送李餘及第歸蜀",
+      "送賈謩赴共城營田"
+    ],
+    "brightest_poems": [
+      "送蕭正字往蔡州賀裴相淮西平",
+      "送雍陶及第歸覲",
+      "送右司薛員外赴處州"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 140,
+      "solitary": 61,
+      "abstract": 72,
+      "nature_concrete": 231,
+      "emotion": 57,
+      "rational": 66,
+      "action_driven": 36,
+      "wandering": 96,
+      "dark": 73,
+      "bright": 90
+    },
+    "imagery_ratios": {
+      "social": 0.1518,
+      "solitary": 0.0662,
+      "abstract": 0.0781,
+      "nature_concrete": 0.2505,
+      "emotion": 0.0618,
+      "rational": 0.0716,
+      "action_driven": 0.039,
+      "wandering": 0.1041,
+      "dark": 0.0792,
+      "bright": 0.0976
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 54
+      },
+      {
+        "word": "客",
+        "count": 50
+      },
+      {
+        "word": "日",
+        "count": 36
+      },
+      {
+        "word": "行",
+        "count": 33
+      },
+      {
+        "word": "城",
+        "count": 28
+      },
+      {
+        "word": "去",
+        "count": 27
+      },
+      {
+        "word": "生",
+        "count": 27
+      },
+      {
+        "word": "酒",
+        "count": 22
+      },
+      {
+        "word": "心",
+        "count": 22
+      },
+      {
+        "word": "空",
+        "count": 22
+      },
+      {
+        "word": "水",
+        "count": 22
+      },
+      {
+        "word": "春",
+        "count": 21
+      },
+      {
+        "word": "名",
+        "count": 20
+      },
+      {
+        "word": "同",
+        "count": 19
+      },
+      {
+        "word": "石",
+        "count": 18
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6965,
+      "N_score": 0.2376,
+      "F_score": 0.4634,
+      "P_score": 0.7273
+    },
+    "dark_bright_ratio": 0.5521
+  },
+  "style": {
+    "total_chars": 6018,
+    "heroic_score": 0.2295,
+    "style_label": "婉约",
+    "allusion_density": 0.1828,
+    "realistic_score": 0.5862,
+    "romantic_score": 0.4138,
+    "raw_counts": {
+      "heroic": 14,
+      "gentle": 47,
+      "allusions": 11,
+      "realistic": 34,
+      "romantic": 24
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.463,
+    "N_vs_S": 0.3257,
+    "F_vs_T": 0.6481,
+    "P_vs_J": 0.7273,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "li-zhiyi",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9815,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0302,
+    "darkest_poems": [
+      "忆秦娥·用太白韵",
+      "蝶恋花·天淡云闲晴昼永",
+      "菩萨蛮·五云深处蓬山杳"
+    ],
+    "brightest_poems": [
+      "青玉案·用贺方回韵有所祷而作",
+      "西江月",
+      "卜算子·我住长江头"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 11,
+      "solitary": 10,
+      "abstract": 22,
+      "nature_concrete": 44,
+      "emotion": 26,
+      "rational": 4,
+      "action_driven": 2,
+      "wandering": 18,
+      "dark": 16,
+      "bright": 14
+    },
+    "imagery_ratios": {
+      "social": 0.0659,
+      "solitary": 0.0599,
+      "abstract": 0.1317,
+      "nature_concrete": 0.2635,
+      "emotion": 0.1557,
+      "rational": 0.024,
+      "action_driven": 0.012,
+      "wandering": 0.1078,
+      "dark": 0.0958,
+      "bright": 0.0838
+    },
+    "top_imagery_words": [
+      {
+        "word": "魂",
+        "count": 9
+      },
+      {
+        "word": "心",
+        "count": 8
+      },
+      {
+        "word": "风",
+        "count": 7
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "山",
+        "count": 6
+      },
+      {
+        "word": "云",
+        "count": 5
+      },
+      {
+        "word": "归",
+        "count": 5
+      },
+      {
+        "word": "去",
+        "count": 5
+      },
+      {
+        "word": "来",
+        "count": 5
+      },
+      {
+        "word": "清",
+        "count": 4
+      },
+      {
+        "word": "花",
+        "count": 4
+      },
+      {
+        "word": "恨",
+        "count": 4
+      },
+      {
+        "word": "思",
+        "count": 4
+      },
+      {
+        "word": "梦",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5238,
+      "N_score": 0.3333,
+      "F_score": 0.8667,
+      "P_score": 0.9
+    },
+    "dark_bright_ratio": 0.4667
+  },
+  "style": {
+    "total_chars": 675,
+    "heroic_score": 0.0417,
+    "style_label": "婉约",
+    "allusion_density": 0.4444,
+    "realistic_score": 0.3333,
+    "romantic_score": 0.6667,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 23,
+      "allusions": 3,
+      "realistic": 3,
+      "romantic": 6
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2828,
+    "N_vs_S": 0.5,
+    "F_vs_T": 0.4636,
+    "P_vs_J": 0.9,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

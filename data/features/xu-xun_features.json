@@ -1,0 +1,124 @@
+{
+  "poet_id": "xu-xun",
+  "poem_count": 3,
+  "sentiment": {
+    "poem_count_analyzed": 3,
+    "avg_sentiment": 0.6214,
+    "sentiment_distribution": {
+      "positive": 0.3333,
+      "neutral": 0.6667,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1653,
+    "darkest_poems": [
+      "诗",
+      "农里诗",
+      "竹扇诗"
+    ],
+    "brightest_poems": [
+      "诗",
+      "农里诗",
+      "竹扇诗"
+    ]
+  },
+  "imagery": {
+    "total_poems": 3,
+    "total_imagery_counts": {
+      "social": 0,
+      "solitary": 2,
+      "abstract": 1,
+      "nature_concrete": 2,
+      "emotion": 3,
+      "rational": 0,
+      "action_driven": 1,
+      "wandering": 0,
+      "dark": 1,
+      "bright": 0
+    },
+    "imagery_ratios": {
+      "social": 0.0,
+      "solitary": 0.2,
+      "abstract": 0.1,
+      "nature_concrete": 0.2,
+      "emotion": 0.3,
+      "rational": 0.0,
+      "action_driven": 0.1,
+      "wandering": 0.0,
+      "dark": 0.1,
+      "bright": 0.0
+    },
+    "top_imagery_words": [
+      {
+        "word": "思",
+        "count": 2
+      },
+      {
+        "word": "松",
+        "count": 1
+      },
+      {
+        "word": "素",
+        "count": 1
+      },
+      {
+        "word": "玄",
+        "count": 1
+      },
+      {
+        "word": "菊",
+        "count": 1
+      },
+      {
+        "word": "蝉",
+        "count": 1
+      },
+      {
+        "word": "情",
+        "count": 1
+      },
+      {
+        "word": "取",
+        "count": 1
+      },
+      {
+        "word": "落",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.0,
+      "N_score": 0.3333,
+      "F_score": 1.0,
+      "P_score": 0.0
+    },
+    "dark_bright_ratio": 0.0
+  },
+  "style": {
+    "total_chars": 50,
+    "heroic_score": 0.0,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 4,
+      "allusions": 0,
+      "realistic": 0,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.0,
+    "N_vs_S": 0.4166,
+    "F_vs_T": 0.6653,
+    "P_vs_J": 0.0,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ISFJ"
+    }
+  }
+}

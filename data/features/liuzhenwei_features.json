@@ -1,0 +1,148 @@
+{
+  "poet_id": "liuzhenwei",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8696,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2937,
+    "darkest_poems": [
+      "陋室铭",
+      "浪淘沙·其一",
+      "乌衣巷"
+    ],
+    "brightest_poems": [
+      "竹枝词二首·其一",
+      "秋词二首·其一",
+      "西塞山怀古"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 14,
+      "solitary": 4,
+      "abstract": 13,
+      "nature_concrete": 38,
+      "emotion": 7,
+      "rational": 5,
+      "action_driven": 1,
+      "wandering": 9,
+      "dark": 3,
+      "bright": 10
+    },
+    "imagery_ratios": {
+      "social": 0.1346,
+      "solitary": 0.0385,
+      "abstract": 0.125,
+      "nature_concrete": 0.3654,
+      "emotion": 0.0673,
+      "rational": 0.0481,
+      "action_driven": 0.0096,
+      "wandering": 0.0865,
+      "dark": 0.0288,
+      "bright": 0.0962
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "山",
+        "count": 6
+      },
+      {
+        "word": "水",
+        "count": 6
+      },
+      {
+        "word": "晴",
+        "count": 5
+      },
+      {
+        "word": "歌",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "日",
+        "count": 4
+      },
+      {
+        "word": "云",
+        "count": 3
+      },
+      {
+        "word": "事",
+        "count": 3
+      },
+      {
+        "word": "笑",
+        "count": 2
+      },
+      {
+        "word": "唱",
+        "count": 2
+      },
+      {
+        "word": "道",
+        "count": 2
+      },
+      {
+        "word": "河",
+        "count": 2
+      },
+      {
+        "word": "风",
+        "count": 2
+      },
+      {
+        "word": "花",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7778,
+      "N_score": 0.2549,
+      "F_score": 0.5833,
+      "P_score": 0.9
+    },
+    "dark_bright_ratio": 0.7692
+  },
+  "style": {
+    "total_chars": 561,
+    "heroic_score": 0.125,
+    "style_label": "婉约",
+    "allusion_density": 1.6043,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 7,
+      "allusions": 9,
+      "realistic": 5,
+      "romantic": 5
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4514,
+    "N_vs_S": 0.3775,
+    "F_vs_T": 0.5854,
+    "P_vs_J": 0.9,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

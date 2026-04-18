@@ -1,0 +1,148 @@
+{
+  "poet_id": "luo-yin",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9946,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0136,
+    "darkest_poems": [
+      "雪",
+      "鹦鹉",
+      "筹笔驿"
+    ],
+    "brightest_poems": [
+      "赠妓云英",
+      "西施",
+      "菊"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 8,
+      "solitary": 2,
+      "abstract": 6,
+      "nature_concrete": 20,
+      "emotion": 20,
+      "rational": 4,
+      "action_driven": 9,
+      "wandering": 10,
+      "dark": 10,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0769,
+      "solitary": 0.0192,
+      "abstract": 0.0577,
+      "nature_concrete": 0.1923,
+      "emotion": 0.1923,
+      "rational": 0.0385,
+      "action_driven": 0.0865,
+      "wandering": 0.0962,
+      "dark": 0.0962,
+      "bright": 0.1442
+    },
+    "top_imagery_words": [
+      {
+        "word": "恨",
+        "count": 4
+      },
+      {
+        "word": "苦",
+        "count": 4
+      },
+      {
+        "word": "明",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "云",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "情",
+        "count": 3
+      },
+      {
+        "word": "愁",
+        "count": 3
+      },
+      {
+        "word": "别",
+        "count": 3
+      },
+      {
+        "word": "成",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "春",
+        "count": 3
+      },
+      {
+        "word": "酒",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8,
+      "N_score": 0.2308,
+      "F_score": 0.8333,
+      "P_score": 0.5263
+    },
+    "dark_bright_ratio": 0.6
+  },
+  "style": {
+    "total_chars": 463,
+    "heroic_score": 0.2778,
+    "style_label": "婉约",
+    "allusion_density": 0.6479,
+    "realistic_score": 0.6,
+    "romantic_score": 0.4,
+    "raw_counts": {
+      "heroic": 5,
+      "gentle": 13,
+      "allusions": 3,
+      "realistic": 3,
+      "romantic": 2
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5389,
+    "N_vs_S": 0.3154,
+    "F_vs_T": 0.4303,
+    "P_vs_J": 0.5263,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ESTP"
+    }
+  }
+}

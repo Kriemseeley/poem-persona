@@ -1,0 +1,148 @@
+{
+  "poet_id": "戴復古",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5422,
+    "sentiment_distribution": {
+      "positive": 0.49,
+      "neutral": 0.07,
+      "negative": 0.44
+    },
+    "emotional_volatility": 0.4278,
+    "darkest_poems": [
+      "謝東倅包宏父三首癸卯夏  其三",
+      "章泉二老歌",
+      "琵琶行"
+    ],
+    "brightest_poems": [
+      "題上虞縣信芳堂",
+      "衡山何道士有詩聲楊伯子監丞盛稱之以楊所取之詩求跋其後",
+      "鄂渚張唐卿周嘉仲送別"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 157,
+      "solitary": 82,
+      "abstract": 143,
+      "nature_concrete": 303,
+      "emotion": 80,
+      "rational": 70,
+      "action_driven": 63,
+      "wandering": 95,
+      "dark": 112,
+      "bright": 164
+    },
+    "imagery_ratios": {
+      "social": 0.1237,
+      "solitary": 0.0646,
+      "abstract": 0.1127,
+      "nature_concrete": 0.2388,
+      "emotion": 0.063,
+      "rational": 0.0552,
+      "action_driven": 0.0496,
+      "wandering": 0.0749,
+      "dark": 0.0883,
+      "bright": 0.1292
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 58
+      },
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "生",
+        "count": 47
+      },
+      {
+        "word": "客",
+        "count": 42
+      },
+      {
+        "word": "日",
+        "count": 36
+      },
+      {
+        "word": "水",
+        "count": 27
+      },
+      {
+        "word": "行",
+        "count": 27
+      },
+      {
+        "word": "苦",
+        "count": 26
+      },
+      {
+        "word": "空",
+        "count": 24
+      },
+      {
+        "word": "月",
+        "count": 22
+      },
+      {
+        "word": "酒",
+        "count": 21
+      },
+      {
+        "word": "春",
+        "count": 20
+      },
+      {
+        "word": "明",
+        "count": 20
+      },
+      {
+        "word": "吟",
+        "count": 18
+      },
+      {
+        "word": "道",
+        "count": 18
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6569,
+      "N_score": 0.3206,
+      "F_score": 0.5333,
+      "P_score": 0.6013
+    },
+    "dark_bright_ratio": 0.5942
+  },
+  "style": {
+    "total_chars": 10512,
+    "heroic_score": 0.3516,
+    "style_label": "婉约",
+    "allusion_density": 0.2854,
+    "realistic_score": 0.4453,
+    "romantic_score": 0.5547,
+    "raw_counts": {
+      "heroic": 32,
+      "gentle": 59,
+      "allusions": 30,
+      "realistic": 61,
+      "romantic": 76
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5043,
+    "N_vs_S": 0.4376,
+    "F_vs_T": 0.6945,
+    "P_vs_J": 0.6013,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

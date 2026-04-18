@@ -1,0 +1,148 @@
+{
+  "poet_id": "陳與義",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5411,
+    "sentiment_distribution": {
+      "positive": 0.51,
+      "neutral": 0.08,
+      "negative": 0.41
+    },
+    "emotional_volatility": 0.4053,
+    "darkest_poems": [
+      "次韻張迪功春日",
+      "謹次十七叔去鄭詩韻二章以寄家叔一章以自詠  其三",
+      "即席重賦且約再遊  其一"
+    ],
+    "brightest_poems": [
+      "次韻答張迪功坐上見貽張將赴南都任  其二",
+      "若拙弟說汝州可居已卜約一丘用韻寄元東",
+      "陳叔易賦王秀才所藏梁織佛圖詩邀同賦因次其韻"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 122,
+      "solitary": 59,
+      "abstract": 105,
+      "nature_concrete": 196,
+      "emotion": 64,
+      "rational": 62,
+      "action_driven": 47,
+      "wandering": 60,
+      "dark": 93,
+      "bright": 134
+    },
+    "imagery_ratios": {
+      "social": 0.1295,
+      "solitary": 0.0626,
+      "abstract": 0.1115,
+      "nature_concrete": 0.2081,
+      "emotion": 0.0679,
+      "rational": 0.0658,
+      "action_driven": 0.0499,
+      "wandering": 0.0637,
+      "dark": 0.0987,
+      "bright": 0.1423
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 48
+      },
+      {
+        "word": "笑",
+        "count": 36
+      },
+      {
+        "word": "日",
+        "count": 34
+      },
+      {
+        "word": "生",
+        "count": 32
+      },
+      {
+        "word": "花",
+        "count": 27
+      },
+      {
+        "word": "事",
+        "count": 27
+      },
+      {
+        "word": "空",
+        "count": 26
+      },
+      {
+        "word": "寒",
+        "count": 25
+      },
+      {
+        "word": "春",
+        "count": 21
+      },
+      {
+        "word": "心",
+        "count": 20
+      },
+      {
+        "word": "山",
+        "count": 20
+      },
+      {
+        "word": "功",
+        "count": 18
+      },
+      {
+        "word": "真",
+        "count": 17
+      },
+      {
+        "word": "雨",
+        "count": 17
+      },
+      {
+        "word": "月",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.674,
+      "N_score": 0.3488,
+      "F_score": 0.5079,
+      "P_score": 0.5607
+    },
+    "dark_bright_ratio": 0.5903
+  },
+  "style": {
+    "total_chars": 7212,
+    "heroic_score": 0.2609,
+    "style_label": "婉约",
+    "allusion_density": 0.1109,
+    "realistic_score": 0.6951,
+    "romantic_score": 0.3049,
+    "raw_counts": {
+      "heroic": 18,
+      "gentle": 51,
+      "allusions": 8,
+      "realistic": 57,
+      "romantic": 25
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4675,
+    "N_vs_S": 0.3268,
+    "F_vs_T": 0.6593,
+    "P_vs_J": 0.5607,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "fu-xuan",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9853,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0435,
+    "darkest_poems": [
+      "杂诗",
+      "吴楚歌",
+      "车遥遥篇"
+    ],
+    "brightest_poems": [
+      "短歌行",
+      "昔思君",
+      "明月篇"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 8,
+      "abstract": 34,
+      "nature_concrete": 53,
+      "emotion": 26,
+      "rational": 2,
+      "action_driven": 8,
+      "wandering": 23,
+      "dark": 19,
+      "bright": 36
+    },
+    "imagery_ratios": {
+      "social": 0.0457,
+      "solitary": 0.0365,
+      "abstract": 0.1553,
+      "nature_concrete": 0.242,
+      "emotion": 0.1187,
+      "rational": 0.0091,
+      "action_driven": 0.0365,
+      "wandering": 0.105,
+      "dark": 0.0868,
+      "bright": 0.1644
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 16
+      },
+      {
+        "word": "无",
+        "count": 12
+      },
+      {
+        "word": "云",
+        "count": 10
+      },
+      {
+        "word": "志",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "日",
+        "count": 6
+      },
+      {
+        "word": "思",
+        "count": 5
+      },
+      {
+        "word": "随",
+        "count": 5
+      },
+      {
+        "word": "流",
+        "count": 5
+      },
+      {
+        "word": "影",
+        "count": 5
+      },
+      {
+        "word": "光",
+        "count": 5
+      },
+      {
+        "word": "生",
+        "count": 5
+      },
+      {
+        "word": "欢",
+        "count": 4
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5556,
+      "N_score": 0.3908,
+      "F_score": 0.9286,
+      "P_score": 0.7419
+    },
+    "dark_bright_ratio": 0.6545
+  },
+  "style": {
+    "total_chars": 1155,
+    "heroic_score": 0.1154,
+    "style_label": "婉约",
+    "allusion_density": 1.1255,
+    "realistic_score": 0.1429,
+    "romantic_score": 0.8571,
+    "raw_counts": {
+      "heroic": 3,
+      "gentle": 23,
+      "allusions": 13,
+      "realistic": 3,
+      "romantic": 18
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3355,
+    "N_vs_S": 0.624,
+    "F_vs_T": 0.5078,
+    "P_vs_J": 0.7419,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

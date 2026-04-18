@@ -1,0 +1,148 @@
+{
+  "poet_id": "李洪",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6737,
+    "sentiment_distribution": {
+      "positive": 0.66,
+      "neutral": 0.06,
+      "negative": 0.28
+    },
+    "emotional_volatility": 0.3883,
+    "darkest_poems": [
+      "贈支提德最",
+      "送江叔源除太府丞柯山需次",
+      "桃花菊"
+    ],
+    "brightest_poems": [
+      "宿鹽田驛用黄大聲韻",
+      "臘雪",
+      "次韻寺丞叔都城喜雪"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 135,
+      "solitary": 127,
+      "abstract": 124,
+      "nature_concrete": 315,
+      "emotion": 82,
+      "rational": 59,
+      "action_driven": 70,
+      "wandering": 95,
+      "dark": 107,
+      "bright": 127
+    },
+    "imagery_ratios": {
+      "social": 0.1088,
+      "solitary": 0.1023,
+      "abstract": 0.0999,
+      "nature_concrete": 0.2538,
+      "emotion": 0.0661,
+      "rational": 0.0475,
+      "action_driven": 0.0564,
+      "wandering": 0.0766,
+      "dark": 0.0862,
+      "bright": 0.1023
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 62
+      },
+      {
+        "word": "客",
+        "count": 44
+      },
+      {
+        "word": "空",
+        "count": 36
+      },
+      {
+        "word": "心",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 29
+      },
+      {
+        "word": "雨",
+        "count": 27
+      },
+      {
+        "word": "雪",
+        "count": 25
+      },
+      {
+        "word": "春",
+        "count": 25
+      },
+      {
+        "word": "寒",
+        "count": 23
+      },
+      {
+        "word": "梅",
+        "count": 22
+      },
+      {
+        "word": "花",
+        "count": 22
+      },
+      {
+        "word": "行",
+        "count": 22
+      },
+      {
+        "word": "清",
+        "count": 21
+      },
+      {
+        "word": "水",
+        "count": 21
+      },
+      {
+        "word": "成",
+        "count": 21
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5153,
+      "N_score": 0.2825,
+      "F_score": 0.5816,
+      "P_score": 0.5758
+    },
+    "dark_bright_ratio": 0.5427
+  },
+  "style": {
+    "total_chars": 10579,
+    "heroic_score": 0.313,
+    "style_label": "婉约",
+    "allusion_density": 0.2741,
+    "realistic_score": 0.517,
+    "romantic_score": 0.483,
+    "raw_counts": {
+      "heroic": 41,
+      "gentle": 90,
+      "allusions": 29,
+      "realistic": 76,
+      "romantic": 71
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4142,
+    "N_vs_S": 0.3827,
+    "F_vs_T": 0.6791,
+    "P_vs_J": 0.5758,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

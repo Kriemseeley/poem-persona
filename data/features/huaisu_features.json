@@ -1,0 +1,148 @@
+{
+  "poet_id": "huaisu",
+  "poem_count": 3,
+  "sentiment": {
+    "poem_count_analyzed": 3,
+    "avg_sentiment": 0.7234,
+    "sentiment_distribution": {
+      "positive": 0.6667,
+      "neutral": 0.0,
+      "negative": 0.3333
+    },
+    "emotional_volatility": 0.2603,
+    "darkest_poems": [
+      "句",
+      "寄衡岳僧",
+      "题张僧繇醉僧图"
+    ],
+    "brightest_poems": [
+      "句",
+      "寄衡岳僧",
+      "题张僧繇醉僧图"
+    ]
+  },
+  "imagery": {
+    "total_poems": 3,
+    "total_imagery_counts": {
+      "social": 2,
+      "solitary": 4,
+      "abstract": 1,
+      "nature_concrete": 8,
+      "emotion": 0,
+      "rational": 0,
+      "action_driven": 1,
+      "wandering": 2,
+      "dark": 2,
+      "bright": 0
+    },
+    "imagery_ratios": {
+      "social": 0.1,
+      "solitary": 0.2,
+      "abstract": 0.05,
+      "nature_concrete": 0.4,
+      "emotion": 0.0,
+      "rational": 0.0,
+      "action_driven": 0.05,
+      "wandering": 0.1,
+      "dark": 0.1,
+      "bright": 0.0
+    },
+    "top_imagery_words": [
+      {
+        "word": "冷",
+        "count": 2
+      },
+      {
+        "word": "松",
+        "count": 2
+      },
+      {
+        "word": "云",
+        "count": 2
+      },
+      {
+        "word": "来",
+        "count": 2
+      },
+      {
+        "word": "酒",
+        "count": 1
+      },
+      {
+        "word": "狂",
+        "count": 1
+      },
+      {
+        "word": "素",
+        "count": 1
+      },
+      {
+        "word": "真",
+        "count": 1
+      },
+      {
+        "word": "水",
+        "count": 1
+      },
+      {
+        "word": "日",
+        "count": 1
+      },
+      {
+        "word": "月",
+        "count": 1
+      },
+      {
+        "word": "草",
+        "count": 1
+      },
+      {
+        "word": "鹤",
+        "count": 1
+      },
+      {
+        "word": "峰",
+        "count": 1
+      },
+      {
+        "word": "成",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3333,
+      "N_score": 0.1111,
+      "F_score": 0.5,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.0
+  },
+  "style": {
+    "total_chars": 84,
+    "heroic_score": 0.5,
+    "style_label": "兼融",
+    "allusion_density": 0.0,
+    "realistic_score": 1.0,
+    "romantic_score": 0.0,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 0,
+      "allusions": 0,
+      "realistic": 1,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4166,
+    "N_vs_S": 0.0556,
+    "F_vs_T": 0.5103,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

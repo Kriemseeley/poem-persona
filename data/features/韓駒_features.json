@@ -1,0 +1,148 @@
+{
+  "poet_id": "韓駒",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6088,
+    "sentiment_distribution": {
+      "positive": 0.6,
+      "neutral": 0.04,
+      "negative": 0.36
+    },
+    "emotional_volatility": 0.4172,
+    "darkest_poems": [
+      "答蔡伯世食筍",
+      "分寧大竹取爲酒罇短頸寛大腹可容二升而漆其外戲爲短歌",
+      "蜀張氏賜書詩"
+    ],
+    "brightest_poems": [
+      "送鄂州劉使君",
+      "送韓將仕自撫之衢",
+      "李氏娛書齋"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 161,
+      "solitary": 106,
+      "abstract": 164,
+      "nature_concrete": 277,
+      "emotion": 91,
+      "rational": 68,
+      "action_driven": 45,
+      "wandering": 124,
+      "dark": 149,
+      "bright": 195
+    },
+    "imagery_ratios": {
+      "social": 0.1167,
+      "solitary": 0.0768,
+      "abstract": 0.1188,
+      "nature_concrete": 0.2007,
+      "emotion": 0.0659,
+      "rational": 0.0493,
+      "action_driven": 0.0326,
+      "wandering": 0.0899,
+      "dark": 0.108,
+      "bright": 0.1413
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 51
+      },
+      {
+        "word": "生",
+        "count": 48
+      },
+      {
+        "word": "空",
+        "count": 44
+      },
+      {
+        "word": "客",
+        "count": 42
+      },
+      {
+        "word": "笑",
+        "count": 36
+      },
+      {
+        "word": "心",
+        "count": 36
+      },
+      {
+        "word": "行",
+        "count": 32
+      },
+      {
+        "word": "夜",
+        "count": 27
+      },
+      {
+        "word": "游",
+        "count": 26
+      },
+      {
+        "word": "水",
+        "count": 26
+      },
+      {
+        "word": "日",
+        "count": 26
+      },
+      {
+        "word": "法",
+        "count": 24
+      },
+      {
+        "word": "明",
+        "count": 23
+      },
+      {
+        "word": "春",
+        "count": 22
+      },
+      {
+        "word": "石",
+        "count": 21
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.603,
+      "N_score": 0.3719,
+      "F_score": 0.5723,
+      "P_score": 0.7337
+    },
+    "dark_bright_ratio": 0.5669
+  },
+  "style": {
+    "total_chars": 12153,
+    "heroic_score": 0.2613,
+    "style_label": "婉约",
+    "allusion_density": 0.395,
+    "realistic_score": 0.5047,
+    "romantic_score": 0.4953,
+    "raw_counts": {
+      "heroic": 29,
+      "gentle": 82,
+      "allusions": 48,
+      "realistic": 54,
+      "romantic": 53
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4321,
+    "N_vs_S": 0.4336,
+    "F_vs_T": 0.7034,
+    "P_vs_J": 0.7337,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

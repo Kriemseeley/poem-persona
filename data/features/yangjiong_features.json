@@ -1,0 +1,148 @@
+{
+  "poet_id": "yangjiong",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8957,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.2,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1765,
+    "darkest_poems": [
+      "送临津房少府",
+      "从军行",
+      "夜送赵纵"
+    ],
+    "brightest_poems": [
+      "紫骝马",
+      "出塞",
+      "战城南"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 5,
+      "abstract": 6,
+      "nature_concrete": 33,
+      "emotion": 13,
+      "rational": 5,
+      "action_driven": 10,
+      "wandering": 11,
+      "dark": 13,
+      "bright": 12
+    },
+    "imagery_ratios": {
+      "social": 0.0847,
+      "solitary": 0.0424,
+      "abstract": 0.0508,
+      "nature_concrete": 0.2797,
+      "emotion": 0.1102,
+      "rational": 0.0424,
+      "action_driven": 0.0847,
+      "wandering": 0.0932,
+      "dark": 0.1102,
+      "bright": 0.1017
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 6
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "日",
+        "count": 4
+      },
+      {
+        "word": "明",
+        "count": 4
+      },
+      {
+        "word": "城",
+        "count": 3
+      },
+      {
+        "word": "月",
+        "count": 3
+      },
+      {
+        "word": "马",
+        "count": 3
+      },
+      {
+        "word": "愁",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "夜",
+        "count": 3
+      },
+      {
+        "word": "游",
+        "count": 2
+      },
+      {
+        "word": "幽",
+        "count": 2
+      },
+      {
+        "word": "岩",
+        "count": 2
+      },
+      {
+        "word": "志",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6667,
+      "N_score": 0.1538,
+      "F_score": 0.7222,
+      "P_score": 0.5238
+    },
+    "dark_bright_ratio": 0.48
+  },
+  "style": {
+    "total_chars": 557,
+    "heroic_score": 0.619,
+    "style_label": "豪放",
+    "allusion_density": 0.3591,
+    "realistic_score": 0.2857,
+    "romantic_score": 0.7143,
+    "raw_counts": {
+      "heroic": 13,
+      "gentle": 8,
+      "allusions": 2,
+      "realistic": 2,
+      "romantic": 5
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6428,
+    "N_vs_S": 0.4341,
+    "F_vs_T": 0.5376,
+    "P_vs_J": 0.5238,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "蘇頌",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6478,
+    "sentiment_distribution": {
+      "positive": 0.65,
+      "neutral": 0.02,
+      "negative": 0.33
+    },
+    "emotional_volatility": 0.4116,
+    "darkest_poems": [
+      "與蒙城知縣陳著作同賦吐綬鳥",
+      "秀才石君予同年子也携書見投重之以歌詩意甚勤厚其歸也邀予言爲贈因作五言以勉之",
+      "陳和叔內翰得莊生觀魚圖於濠梁出以相示且邀作詩以紀其事"
+    ],
+    "brightest_poems": [
+      "次韵蔣穎叔同遊超化院",
+      "暇日遊逍遥臺睹南華塑像獨置一榻旁無侍衛前無香火對之歆然起懷古之思因抒長句一千四百字題於臺上",
+      "六月六日訪晁美叔吏部越宿蒙惠長篇因次其韵"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 254,
+      "solitary": 153,
+      "abstract": 307,
+      "nature_concrete": 314,
+      "emotion": 163,
+      "rational": 186,
+      "action_driven": 128,
+      "wandering": 187,
+      "dark": 115,
+      "bright": 284
+    },
+    "imagery_ratios": {
+      "social": 0.1215,
+      "solitary": 0.0732,
+      "abstract": 0.1468,
+      "nature_concrete": 0.1502,
+      "emotion": 0.078,
+      "rational": 0.089,
+      "action_driven": 0.0612,
+      "wandering": 0.0894,
+      "dark": 0.055,
+      "bright": 0.1358
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 102
+      },
+      {
+        "word": "山",
+        "count": 61
+      },
+      {
+        "word": "空",
+        "count": 52
+      },
+      {
+        "word": "行",
+        "count": 50
+      },
+      {
+        "word": "生",
+        "count": 50
+      },
+      {
+        "word": "清",
+        "count": 49
+      },
+      {
+        "word": "事",
+        "count": 48
+      },
+      {
+        "word": "客",
+        "count": 44
+      },
+      {
+        "word": "日",
+        "count": 40
+      },
+      {
+        "word": "成",
+        "count": 40
+      },
+      {
+        "word": "同",
+        "count": 39
+      },
+      {
+        "word": "明",
+        "count": 39
+      },
+      {
+        "word": "思",
+        "count": 38
+      },
+      {
+        "word": "道",
+        "count": 37
+      },
+      {
+        "word": "名",
+        "count": 37
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6241,
+      "N_score": 0.4944,
+      "F_score": 0.467,
+      "P_score": 0.5937
+    },
+    "dark_bright_ratio": 0.7118
+  },
+  "style": {
+    "total_chars": 21083,
+    "heroic_score": 0.3465,
+    "style_label": "婉约",
+    "allusion_density": 0.4032,
+    "realistic_score": 0.4176,
+    "romantic_score": 0.5824,
+    "raw_counts": {
+      "heroic": 70,
+      "gentle": 132,
+      "allusions": 85,
+      "realistic": 76,
+      "romantic": 106
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4853,
+    "N_vs_S": 0.5384,
+    "F_vs_T": 0.6451,
+    "P_vs_J": 0.5937,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "陳普",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6208,
+    "sentiment_distribution": {
+      "positive": 0.62,
+      "neutral": 0.02,
+      "negative": 0.36
+    },
+    "emotional_volatility": 0.4254,
+    "darkest_poems": [
+      "程朱之學  其二",
+      "冬華一夜霜",
+      "筍  其二"
+    ],
+    "brightest_poems": [
+      "代壽德興尹",
+      "夜臺",
+      "和友人惠詩"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 147,
+      "solitary": 81,
+      "abstract": 335,
+      "nature_concrete": 352,
+      "emotion": 118,
+      "rational": 130,
+      "action_driven": 118,
+      "wandering": 129,
+      "dark": 169,
+      "bright": 238
+    },
+    "imagery_ratios": {
+      "social": 0.0809,
+      "solitary": 0.0446,
+      "abstract": 0.1844,
+      "nature_concrete": 0.1937,
+      "emotion": 0.0649,
+      "rational": 0.0715,
+      "action_driven": 0.0649,
+      "wandering": 0.071,
+      "dark": 0.093,
+      "bright": 0.131
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 124
+      },
+      {
+        "word": "生",
+        "count": 71
+      },
+      {
+        "word": "事",
+        "count": 54
+      },
+      {
+        "word": "日",
+        "count": 49
+      },
+      {
+        "word": "山",
+        "count": 46
+      },
+      {
+        "word": "道",
+        "count": 42
+      },
+      {
+        "word": "空",
+        "count": 42
+      },
+      {
+        "word": "成",
+        "count": 37
+      },
+      {
+        "word": "流",
+        "count": 34
+      },
+      {
+        "word": "去",
+        "count": 34
+      },
+      {
+        "word": "春",
+        "count": 34
+      },
+      {
+        "word": "明",
+        "count": 34
+      },
+      {
+        "word": "行",
+        "count": 32
+      },
+      {
+        "word": "水",
+        "count": 31
+      },
+      {
+        "word": "同",
+        "count": 27
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6447,
+      "N_score": 0.4876,
+      "F_score": 0.4758,
+      "P_score": 0.5223
+    },
+    "dark_bright_ratio": 0.5848
+  },
+  "style": {
+    "total_chars": 17379,
+    "heroic_score": 0.4522,
+    "style_label": "兼融",
+    "allusion_density": 0.2762,
+    "realistic_score": 0.3952,
+    "romantic_score": 0.6048,
+    "raw_counts": {
+      "heroic": 52,
+      "gentle": 63,
+      "allusions": 48,
+      "realistic": 83,
+      "romantic": 127
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5484,
+    "N_vs_S": 0.5462,
+    "F_vs_T": 0.6633,
+    "P_vs_J": 0.5223,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ENFP"
+    }
+  }
+}

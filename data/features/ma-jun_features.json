@@ -1,0 +1,148 @@
+{
+  "poet_id": "ma-jun",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9096,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1352,
+    "darkest_poems": [
+      "崆峒",
+      "秋雨年华之馆丛脞书·临终语",
+      "潼关"
+    ],
+    "brightest_poems": [
+      "有感",
+      "望海潮·自题小影",
+      "过战鸟山"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 8,
+      "abstract": 17,
+      "nature_concrete": 33,
+      "emotion": 11,
+      "rational": 3,
+      "action_driven": 3,
+      "wandering": 8,
+      "dark": 9,
+      "bright": 7
+    },
+    "imagery_ratios": {
+      "social": 0.0833,
+      "solitary": 0.0741,
+      "abstract": 0.1574,
+      "nature_concrete": 0.3056,
+      "emotion": 0.1019,
+      "rational": 0.0278,
+      "action_driven": 0.0278,
+      "wandering": 0.0741,
+      "dark": 0.0833,
+      "bright": 0.0648
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 6
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      },
+      {
+        "word": "独",
+        "count": 3
+      },
+      {
+        "word": "关",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "河",
+        "count": 3
+      },
+      {
+        "word": "云",
+        "count": 3
+      },
+      {
+        "word": "花",
+        "count": 3
+      },
+      {
+        "word": "春",
+        "count": 3
+      },
+      {
+        "word": "论",
+        "count": 2
+      },
+      {
+        "word": "空",
+        "count": 2
+      },
+      {
+        "word": "本",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5294,
+      "N_score": 0.34,
+      "F_score": 0.7857,
+      "P_score": 0.7273
+    },
+    "dark_bright_ratio": 0.4375
+  },
+  "style": {
+    "total_chars": 573,
+    "heroic_score": 0.4,
+    "style_label": "兼融",
+    "allusion_density": 0.349,
+    "realistic_score": 0.2727,
+    "romantic_score": 0.7273,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 9,
+      "allusions": 2,
+      "realistic": 3,
+      "romantic": 8
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4647,
+    "N_vs_S": 0.5336,
+    "F_vs_T": 0.528,
+    "P_vs_J": 0.7273,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

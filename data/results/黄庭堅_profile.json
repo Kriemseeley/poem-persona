@@ -1,0 +1,36 @@
+{
+  "poet_id": "黄庭堅",
+  "name": "黄庭堅",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 30,
+      "N_S": 25,
+      "F_T": 75,
+      "P_J": 52
+    },
+    "confidence": "medium",
+    "explanation": "黄庭坚是典型的INFP。NLP数据显示其I（内向，0.485）、S（实感，0.354）、F（情感，0.663）倾向明显，P/J（0.516）略偏P。他开创“江西诗派”，强调“点铁成金”、“夺胎换骨”，体现了INFP在既定框架（J的秩序感）内进行深度内省（I）和情感重构（F）的特质。其诗用典精深、锤炼字句（高S实感），但内核充满对人生际遇的深沉感怀与孤独内省（高F情感），形成了“规矩下的emo”这一矛盾而深刻的创作人格。"
+  },
+  "persona": {
+    "title": "江西诗派卷王、精神内耗大师",
+    "description": "人生信条：在规矩里emo，在emo里创新",
+    "signature_poem": "桃李春风一杯酒，江湖夜雨十年灯",
+    "modern_translation": "青春散场各奔东西，深夜emo全靠回忆"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4851,
+    "N_vs_S": 0.3543,
+    "F_vs_T": 0.6633,
+    "P_vs_J": 0.5161,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

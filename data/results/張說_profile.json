@@ -1,0 +1,36 @@
+{
+  "poet_id": "張說",
+  "name": "張說",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "ENFP",
+    "scores": {
+      "E_I": 73,
+      "N_S": 83,
+      "F_T": 61,
+      "P_J": 31
+    },
+    "confidence": "medium",
+    "explanation": "根据NLP数据，張說作品E倾向(0.634)与N倾向(0.665)明显，显示他偏好社交场景与抽象浪漫意象，符合ENFP的外向直觉特征。F倾向(0.572)表明情感表达充沛，而极低的P/J值(0.309)显示其作品中漂泊随性主题较少，可能生平记载有限，但结合其存世《游老君洞》诗题及数据分析，整体呈现ENFP的探索者与倡导者特质，即在自然与社会中寻求情感连接与意义。"
+  },
+  "persona": {
+    "title": "南宋逍遥散人、山水氛围组",
+    "description": "主打一个随性游走，在自然里找情绪搭子",
+    "signature_poem": "游老君洞",
+    "modern_translation": "别管KPI了，先跟我进山吸口仙气"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.6342,
+    "N_vs_S": 0.6646,
+    "F_vs_T": 0.5716,
+    "P_vs_J": 0.3088,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ENFJ"
+    }
+  }
+}

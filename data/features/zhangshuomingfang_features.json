@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhangshuomingfang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8175,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.3019,
+    "darkest_poems": [
+      "钱本草",
+      "山夜闻钟",
+      "蜀道后期"
+    ],
+    "brightest_poems": [
+      "恩制赐食于丽正殿书院宴赋得林字",
+      "杂曲歌辞·踏歌词",
+      "邺都引"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 19,
+      "solitary": 10,
+      "abstract": 24,
+      "nature_concrete": 37,
+      "emotion": 10,
+      "rational": 9,
+      "action_driven": 10,
+      "wandering": 15,
+      "dark": 19,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.1131,
+      "solitary": 0.0595,
+      "abstract": 0.1429,
+      "nature_concrete": 0.2202,
+      "emotion": 0.0595,
+      "rational": 0.0536,
+      "action_driven": 0.0595,
+      "wandering": 0.0893,
+      "dark": 0.1131,
+      "bright": 0.0893
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 10
+      },
+      {
+        "word": "夜",
+        "count": 6
+      },
+      {
+        "word": "城",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "神",
+        "count": 4
+      },
+      {
+        "word": "虚",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      },
+      {
+        "word": "寒",
+        "count": 4
+      },
+      {
+        "word": "歌",
+        "count": 3
+      },
+      {
+        "word": "共",
+        "count": 3
+      },
+      {
+        "word": "道",
+        "count": 3
+      },
+      {
+        "word": "无",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6552,
+      "N_score": 0.3934,
+      "F_score": 0.5263,
+      "P_score": 0.6
+    },
+    "dark_bright_ratio": 0.4412
+  },
+  "style": {
+    "total_chars": 764,
+    "heroic_score": 0.5,
+    "style_label": "兼融",
+    "allusion_density": 0.5236,
+    "realistic_score": 0.5385,
+    "romantic_score": 0.4615,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 6,
+      "allusions": 4,
+      "realistic": 7,
+      "romantic": 6
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5776,
+    "N_vs_S": 0.4274,
+    "F_vs_T": 0.5651,
+    "P_vs_J": 0.6,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

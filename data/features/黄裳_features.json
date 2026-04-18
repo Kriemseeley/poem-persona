@@ -1,0 +1,148 @@
+{
+  "poet_id": "黄裳",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5998,
+    "sentiment_distribution": {
+      "positive": 0.58,
+      "neutral": 0.04,
+      "negative": 0.38
+    },
+    "emotional_volatility": 0.4219,
+    "darkest_poems": [
+      "酬程忠彥見贈",
+      "贈靈谷山人",
+      "遊東山大乘寺"
+    ],
+    "brightest_poems": [
+      "送駱君歸隠廬阜",
+      "覽和靖章安西湖之什",
+      "送人赴官秘閣"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 175,
+      "solitary": 130,
+      "abstract": 249,
+      "nature_concrete": 334,
+      "emotion": 114,
+      "rational": 81,
+      "action_driven": 48,
+      "wandering": 151,
+      "dark": 156,
+      "bright": 250
+    },
+    "imagery_ratios": {
+      "social": 0.1037,
+      "solitary": 0.077,
+      "abstract": 0.1475,
+      "nature_concrete": 0.1979,
+      "emotion": 0.0675,
+      "rational": 0.048,
+      "action_driven": 0.0284,
+      "wandering": 0.0895,
+      "dark": 0.0924,
+      "bright": 0.1481
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 78
+      },
+      {
+        "word": "心",
+        "count": 72
+      },
+      {
+        "word": "山",
+        "count": 63
+      },
+      {
+        "word": "生",
+        "count": 62
+      },
+      {
+        "word": "清",
+        "count": 47
+      },
+      {
+        "word": "笑",
+        "count": 44
+      },
+      {
+        "word": "行",
+        "count": 37
+      },
+      {
+        "word": "落",
+        "count": 37
+      },
+      {
+        "word": "月",
+        "count": 35
+      },
+      {
+        "word": "水",
+        "count": 34
+      },
+      {
+        "word": "去",
+        "count": 33
+      },
+      {
+        "word": "春",
+        "count": 33
+      },
+      {
+        "word": "花",
+        "count": 32
+      },
+      {
+        "word": "道",
+        "count": 31
+      },
+      {
+        "word": "幽",
+        "count": 29
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5738,
+      "N_score": 0.4271,
+      "F_score": 0.5846,
+      "P_score": 0.7588
+    },
+    "dark_bright_ratio": 0.6158
+  },
+  "style": {
+    "total_chars": 12796,
+    "heroic_score": 0.2887,
+    "style_label": "婉约",
+    "allusion_density": 0.3829,
+    "realistic_score": 0.3529,
+    "romantic_score": 0.6471,
+    "raw_counts": {
+      "heroic": 41,
+      "gentle": 101,
+      "allusions": 49,
+      "realistic": 54,
+      "romantic": 99
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4313,
+    "N_vs_S": 0.5371,
+    "F_vs_T": 0.7142,
+    "P_vs_J": 0.7588,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

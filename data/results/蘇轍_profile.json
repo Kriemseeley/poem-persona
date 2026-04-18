@@ -1,0 +1,36 @@
+{
+  "poet_id": "蘇轍",
+  "name": "蘇轍",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 46,
+      "N_S": 28,
+      "F_T": 73,
+      "P_J": 66
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为INFP。NLP数据显示其I（0.542略偏E但生平显示内敛）、S（0.275强S）、F（0.734强F）、P（0.655偏P）倾向。生平上，苏辙虽为官员，但性格沉稳内敛，与兄苏轼的豪放形成对比，政治立场保守务实（高S），多次因党争贬谪却始终坚守内心道义与情感（高F），其诗文多写实、说理、咏物，意象具体（印证S），情感深沉内蕴（F），生涯随政治风波起伏，有较强的适应与漂泊感（P）。"
+  },
+  "persona": {
+    "title": "北宋内敛理想家、苏家低调守护者",
+    "description": "人生信条：内心戏拉满，但表面稳如老狗。",
+    "signature_poem": "闭门不出十年久，湖上重游一梦回。",
+    "modern_translation": "宅家十年再出门，感觉像在做梦。"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.5421,
+    "N_vs_S": 0.2751,
+    "F_vs_T": 0.7343,
+    "P_vs_J": 0.6552,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

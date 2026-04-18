@@ -1,0 +1,134 @@
+{
+  "poet_id": "hua-rui",
+  "poem_count": 2,
+  "sentiment": {
+    "poem_count_analyzed": 2,
+    "avg_sentiment": 0.988,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.012,
+    "darkest_poems": [
+      "述国亡诗",
+      "采桑子"
+    ],
+    "brightest_poems": [
+      "述国亡诗",
+      "采桑子"
+    ]
+  },
+  "imagery": {
+    "total_poems": 2,
+    "total_imagery_counts": {
+      "social": 2,
+      "solitary": 0,
+      "abstract": 3,
+      "nature_concrete": 4,
+      "emotion": 4,
+      "rational": 0,
+      "action_driven": 0,
+      "wandering": 0,
+      "dark": 1,
+      "bright": 1
+    },
+    "imagery_ratios": {
+      "social": 0.1333,
+      "solitary": 0.0,
+      "abstract": 0.2,
+      "nature_concrete": 0.2667,
+      "emotion": 0.2667,
+      "rational": 0.0,
+      "action_driven": 0.0,
+      "wandering": 0.0,
+      "dark": 0.0667,
+      "bright": 0.0667
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 2
+      },
+      {
+        "word": "日",
+        "count": 2
+      },
+      {
+        "word": "离",
+        "count": 2
+      },
+      {
+        "word": "共",
+        "count": 1
+      },
+      {
+        "word": "城",
+        "count": 1
+      },
+      {
+        "word": "道",
+        "count": 1
+      },
+      {
+        "word": "无",
+        "count": 1
+      },
+      {
+        "word": "花",
+        "count": 1
+      },
+      {
+        "word": "马",
+        "count": 1
+      },
+      {
+        "word": "恨",
+        "count": 1
+      },
+      {
+        "word": "碎",
+        "count": 1
+      },
+      {
+        "word": "春",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 1.0,
+      "N_score": 0.4286,
+      "F_score": 1.0,
+      "P_score": 0.5
+    },
+    "dark_bright_ratio": 0.5
+  },
+  "style": {
+    "total_chars": 97,
+    "heroic_score": 0.5,
+    "style_label": "兼融",
+    "allusion_density": 0.0,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 0,
+      "allusions": 0,
+      "realistic": 0,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.75,
+    "N_vs_S": 0.4643,
+    "F_vs_T": 0.512,
+    "P_vs_J": 0.5,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ESFJ"
+    }
+  }
+}

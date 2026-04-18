@@ -1,0 +1,148 @@
+{
+  "poet_id": "xinjiqji",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8969,
+    "sentiment_distribution": {
+      "positive": 0.88,
+      "neutral": 0.05,
+      "negative": 0.07
+    },
+    "emotional_volatility": 0.2503,
+    "darkest_poems": [
+      "满江红·汉水东流",
+      "一剪梅·中秋无月",
+      "行香子·三山作"
+    ],
+    "brightest_poems": [
+      "念奴娇·赋雨岩",
+      "声声慢·滁州旅次登楼作和李清宇韵",
+      "山鬼谣·问何年此山来此"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 227,
+      "solitary": 122,
+      "abstract": 161,
+      "nature_concrete": 629,
+      "emotion": 212,
+      "rational": 104,
+      "action_driven": 81,
+      "wandering": 266,
+      "dark": 210,
+      "bright": 214
+    },
+    "imagery_ratios": {
+      "social": 0.102,
+      "solitary": 0.0548,
+      "abstract": 0.0723,
+      "nature_concrete": 0.2826,
+      "emotion": 0.0952,
+      "rational": 0.0467,
+      "action_driven": 0.0364,
+      "wandering": 0.1195,
+      "dark": 0.0943,
+      "bright": 0.0961
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 85
+      },
+      {
+        "word": "山",
+        "count": 71
+      },
+      {
+        "word": "来",
+        "count": 63
+      },
+      {
+        "word": "无",
+        "count": 55
+      },
+      {
+        "word": "笑",
+        "count": 54
+      },
+      {
+        "word": "云",
+        "count": 49
+      },
+      {
+        "word": "月",
+        "count": 47
+      },
+      {
+        "word": "归",
+        "count": 44
+      },
+      {
+        "word": "花",
+        "count": 43
+      },
+      {
+        "word": "去",
+        "count": 43
+      },
+      {
+        "word": "事",
+        "count": 42
+      },
+      {
+        "word": "空",
+        "count": 40
+      },
+      {
+        "word": "水",
+        "count": 39
+      },
+      {
+        "word": "愁",
+        "count": 38
+      },
+      {
+        "word": "春",
+        "count": 35
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6504,
+      "N_score": 0.2038,
+      "F_score": 0.6709,
+      "P_score": 0.7666
+    },
+    "dark_bright_ratio": 0.5047
+  },
+  "style": {
+    "total_chars": 10053,
+    "heroic_score": 0.2825,
+    "style_label": "婉约",
+    "allusion_density": 0.756,
+    "realistic_score": 0.3649,
+    "romantic_score": 0.6351,
+    "raw_counts": {
+      "heroic": 76,
+      "gentle": 193,
+      "allusions": 76,
+      "realistic": 54,
+      "romantic": 94
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4664,
+    "N_vs_S": 0.4194,
+    "F_vs_T": 0.5857,
+    "P_vs_J": 0.7666,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

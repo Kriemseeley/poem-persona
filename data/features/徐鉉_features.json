@@ -1,0 +1,148 @@
+{
+  "poet_id": "徐鉉",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.49,
+    "sentiment_distribution": {
+      "positive": 0.44,
+      "neutral": 0.12,
+      "negative": 0.44
+    },
+    "emotional_volatility": 0.3783,
+    "darkest_poems": [
+      "秋日雨中與蕭贊善訪殷舍人於翰林座中作",
+      "除夜",
+      "晚歸"
+    ],
+    "brightest_poems": [
+      "寄舒州杜員外",
+      "送史館高員外使嶺南",
+      "寄江都路員外"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 146,
+      "solitary": 50,
+      "abstract": 81,
+      "nature_concrete": 206,
+      "emotion": 87,
+      "rational": 51,
+      "action_driven": 31,
+      "wandering": 79,
+      "dark": 68,
+      "bright": 105
+    },
+    "imagery_ratios": {
+      "social": 0.1615,
+      "solitary": 0.0553,
+      "abstract": 0.0896,
+      "nature_concrete": 0.2279,
+      "emotion": 0.0962,
+      "rational": 0.0564,
+      "action_driven": 0.0343,
+      "wandering": 0.0874,
+      "dark": 0.0752,
+      "bright": 0.1162
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 34
+      },
+      {
+        "word": "客",
+        "count": 32
+      },
+      {
+        "word": "日",
+        "count": 31
+      },
+      {
+        "word": "春",
+        "count": 31
+      },
+      {
+        "word": "游",
+        "count": 28
+      },
+      {
+        "word": "空",
+        "count": 28
+      },
+      {
+        "word": "事",
+        "count": 23
+      },
+      {
+        "word": "花",
+        "count": 22
+      },
+      {
+        "word": "城",
+        "count": 21
+      },
+      {
+        "word": "情",
+        "count": 21
+      },
+      {
+        "word": "心",
+        "count": 20
+      },
+      {
+        "word": "月",
+        "count": 20
+      },
+      {
+        "word": "水",
+        "count": 18
+      },
+      {
+        "word": "去",
+        "count": 18
+      },
+      {
+        "word": "道",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7449,
+      "N_score": 0.2822,
+      "F_score": 0.6304,
+      "P_score": 0.7182
+    },
+    "dark_bright_ratio": 0.6069
+  },
+  "style": {
+    "total_chars": 5887,
+    "heroic_score": 0.1087,
+    "style_label": "婉约",
+    "allusion_density": 0.1869,
+    "realistic_score": 0.5111,
+    "romantic_score": 0.4889,
+    "raw_counts": {
+      "heroic": 10,
+      "gentle": 82,
+      "allusions": 11,
+      "realistic": 23,
+      "romantic": 22
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4268,
+    "N_vs_S": 0.3856,
+    "F_vs_T": 0.6935,
+    "P_vs_J": 0.7182,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

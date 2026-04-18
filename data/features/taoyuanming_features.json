@@ -1,0 +1,148 @@
+{
+  "poet_id": "taoyuanming",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.9203,
+    "sentiment_distribution": {
+      "positive": 0.92,
+      "neutral": 0.02,
+      "negative": 0.06
+    },
+    "emotional_volatility": 0.2152,
+    "darkest_poems": [
+      "和郭主簿二首·其一",
+      "饮酒·其十",
+      "读山海经十三首·其八"
+    ],
+    "brightest_poems": [
+      "读山海经十三首·其五",
+      "晋故征西大将军长史孟府君传",
+      "和胡西曹示顾贼曹"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 283,
+      "solitary": 163,
+      "abstract": 376,
+      "nature_concrete": 438,
+      "emotion": 288,
+      "rational": 161,
+      "action_driven": 216,
+      "wandering": 333,
+      "dark": 186,
+      "bright": 274
+    },
+    "imagery_ratios": {
+      "social": 0.1041,
+      "solitary": 0.06,
+      "abstract": 0.1383,
+      "nature_concrete": 0.1611,
+      "emotion": 0.106,
+      "rational": 0.0592,
+      "action_driven": 0.0795,
+      "wandering": 0.1225,
+      "dark": 0.0684,
+      "bright": 0.1008
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 112
+      },
+      {
+        "word": "心",
+        "count": 90
+      },
+      {
+        "word": "复",
+        "count": 75
+      },
+      {
+        "word": "日",
+        "count": 74
+      },
+      {
+        "word": "游",
+        "count": 66
+      },
+      {
+        "word": "生",
+        "count": 57
+      },
+      {
+        "word": "风",
+        "count": 55
+      },
+      {
+        "word": "归",
+        "count": 51
+      },
+      {
+        "word": "去",
+        "count": 49
+      },
+      {
+        "word": "来",
+        "count": 49
+      },
+      {
+        "word": "行",
+        "count": 49
+      },
+      {
+        "word": "欢",
+        "count": 48
+      },
+      {
+        "word": "云",
+        "count": 47
+      },
+      {
+        "word": "志",
+        "count": 44
+      },
+      {
+        "word": "山",
+        "count": 43
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6345,
+      "N_score": 0.4619,
+      "F_score": 0.6414,
+      "P_score": 0.6066
+    },
+    "dark_bright_ratio": 0.5957
+  },
+  "style": {
+    "total_chars": 16337,
+    "heroic_score": 0.2162,
+    "style_label": "婉约",
+    "allusion_density": 0.5999,
+    "realistic_score": 0.7006,
+    "romantic_score": 0.2994,
+    "raw_counts": {
+      "heroic": 40,
+      "gentle": 145,
+      "allusions": 98,
+      "realistic": 124,
+      "romantic": 53
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4254,
+    "N_vs_S": 0.3806,
+    "F_vs_T": 0.5359,
+    "P_vs_J": 0.6066,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

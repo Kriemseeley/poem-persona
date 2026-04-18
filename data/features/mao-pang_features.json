@@ -1,0 +1,148 @@
+{
+  "poet_id": "mao-pang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7773,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3715,
+    "darkest_poems": [
+      "烛影摇红·松窗午梦初觉",
+      "生查子·富阳道中",
+      "踏莎行·元夕"
+    ],
+    "brightest_poems": [
+      "临江仙·都城元夕",
+      "玉楼春·己卯岁元日",
+      "相见欢·秋思"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 11,
+      "solitary": 14,
+      "abstract": 18,
+      "nature_concrete": 45,
+      "emotion": 18,
+      "rational": 1,
+      "action_driven": 2,
+      "wandering": 13,
+      "dark": 31,
+      "bright": 18
+    },
+    "imagery_ratios": {
+      "social": 0.0643,
+      "solitary": 0.0819,
+      "abstract": 0.1053,
+      "nature_concrete": 0.2632,
+      "emotion": 0.1053,
+      "rational": 0.0058,
+      "action_driven": 0.0117,
+      "wandering": 0.076,
+      "dark": 0.1813,
+      "bright": 0.1053
+    },
+    "top_imagery_words": [
+      {
+        "word": "魂",
+        "count": 9
+      },
+      {
+        "word": "春",
+        "count": 8
+      },
+      {
+        "word": "冷",
+        "count": 6
+      },
+      {
+        "word": "云",
+        "count": 6
+      },
+      {
+        "word": "花",
+        "count": 6
+      },
+      {
+        "word": "夜",
+        "count": 6
+      },
+      {
+        "word": "梦",
+        "count": 5
+      },
+      {
+        "word": "雨",
+        "count": 5
+      },
+      {
+        "word": "去",
+        "count": 5
+      },
+      {
+        "word": "香",
+        "count": 5
+      },
+      {
+        "word": "酒",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.44,
+      "N_score": 0.2857,
+      "F_score": 0.9474,
+      "P_score": 0.8667
+    },
+    "dark_bright_ratio": 0.3673
+  },
+  "style": {
+    "total_chars": 606,
+    "heroic_score": 0.087,
+    "style_label": "婉约",
+    "allusion_density": 0.33,
+    "realistic_score": 0.3571,
+    "romantic_score": 0.6429,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 21,
+      "allusions": 2,
+      "realistic": 5,
+      "romantic": 9
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2635,
+    "N_vs_S": 0.4643,
+    "F_vs_T": 0.8452,
+    "P_vs_J": 0.8667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

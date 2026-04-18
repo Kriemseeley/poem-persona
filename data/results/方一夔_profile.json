@@ -1,0 +1,36 @@
+{
+  "poet_id": "方一夔",
+  "name": "方一夔",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 21,
+      "N_S": 32,
+      "F_T": 72,
+      "P_J": 59
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为INFP。生平显示其累举不第后选择归隐授徒（高I倾向，与NLP指标0.479偏向I一致），筑室富山体现对内心理想世界的追求（N倾向）。NLP指标显示其F值高达0.716，情感浓度极高，符合INFP理想化、重情感的特质。P/J指标0.59偏向P，结合其“懒稿”之名与隐居讲学而非仕途的人生选择，体现了随性、适应而非严格规划的生活方式。其人格是外在现实受挫（科举不第、宋亡）后，转向内在精神世界构建的典型INFP路径。"
+  },
+  "persona": {
+    "title": "宋末隐居文青、理想主义摆烂人",
+    "description": "人生信条：世界太卷，不如归山。",
+    "signature_poem": "築室富山麓，授徒稱先生",
+    "modern_translation": "在山脚盖个房，当个自由老师，主打一个精神退休"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4793,
+    "N_vs_S": 0.4681,
+    "F_vs_T": 0.7164,
+    "P_vs_J": 0.5895,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

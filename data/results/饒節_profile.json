@@ -1,0 +1,36 @@
+{
+  "poet_id": "饒節",
+  "name": "饒節",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 47,
+      "N_S": 43,
+      "F_T": 65,
+      "P_J": 66
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为INFP。生平上，他早年游谒社交（E倾向0.531），但最终选择出家为僧，寻求精神归宿，体现了强烈的内向（I）与理想主义（N）转向。NLP数据显示其N/S指标为0.433，偏向实感（S），结合其禅诗多描绘具体物象（如松、寺），符合S特征。F/T指标0.651显示情感丰沛，P/J指标0.662显示随性漂泊，这与其从儒入释、云游寺院的生平高度一致，共同指向了追求内心和谐与理想价值的INFP人格。"
+  },
+  "persona": {
+    "title": "佛系文青、精神内守者",
+    "description": "人生信条：卷不动就出家，主打一个向内求索",
+    "signature_poem": "闲携藜杖倚松立，笑看人间万事非",
+    "modern_translation": "靠树发呆，笑看你们卷生卷死"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.5309,
+    "N_vs_S": 0.4327,
+    "F_vs_T": 0.6511,
+    "P_vs_J": 0.6617,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

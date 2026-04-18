@@ -1,0 +1,148 @@
+{
+  "poet_id": "nacilan",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8723,
+    "sentiment_distribution": {
+      "positive": 0.87,
+      "neutral": 0.03,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2569,
+    "darkest_poems": [
+      "浣溪沙·雨歇梧桐泪乍收",
+      "菩萨蛮·朔风吹散三更雪",
+      "梦江南·昏鸦尽"
+    ],
+    "brightest_poems": [
+      "浣溪沙·肯把离情容易看",
+      "金缕曲·姜西溟言别赋此赠之",
+      "浪淘沙·红影湿幽窗"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 79,
+      "solitary": 109,
+      "abstract": 170,
+      "nature_concrete": 340,
+      "emotion": 271,
+      "rational": 34,
+      "action_driven": 55,
+      "wandering": 113,
+      "dark": 258,
+      "bright": 148
+    },
+    "imagery_ratios": {
+      "social": 0.0501,
+      "solitary": 0.0691,
+      "abstract": 0.1078,
+      "nature_concrete": 0.2156,
+      "emotion": 0.1718,
+      "rational": 0.0216,
+      "action_driven": 0.0349,
+      "wandering": 0.0717,
+      "dark": 0.1636,
+      "bright": 0.0938
+    },
+    "top_imagery_words": [
+      {
+        "word": "风",
+        "count": 58
+      },
+      {
+        "word": "心",
+        "count": 54
+      },
+      {
+        "word": "花",
+        "count": 53
+      },
+      {
+        "word": "雨",
+        "count": 44
+      },
+      {
+        "word": "情",
+        "count": 44
+      },
+      {
+        "word": "泪",
+        "count": 44
+      },
+      {
+        "word": "无",
+        "count": 43
+      },
+      {
+        "word": "月",
+        "count": 40
+      },
+      {
+        "word": "梦",
+        "count": 39
+      },
+      {
+        "word": "冷",
+        "count": 38
+      },
+      {
+        "word": "魂",
+        "count": 30
+      },
+      {
+        "word": "落",
+        "count": 29
+      },
+      {
+        "word": "夜",
+        "count": 29
+      },
+      {
+        "word": "愁",
+        "count": 27
+      },
+      {
+        "word": "生",
+        "count": 27
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4202,
+      "N_score": 0.3333,
+      "F_score": 0.8885,
+      "P_score": 0.6726
+    },
+    "dark_bright_ratio": 0.3645
+  },
+  "style": {
+    "total_chars": 6537,
+    "heroic_score": 0.1074,
+    "style_label": "婉约",
+    "allusion_density": 0.4895,
+    "realistic_score": 0.3303,
+    "romantic_score": 0.6697,
+    "raw_counts": {
+      "heroic": 29,
+      "gentle": 241,
+      "allusions": 32,
+      "realistic": 36,
+      "romantic": 73
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2638,
+    "N_vs_S": 0.5015,
+    "F_vs_T": 0.7011,
+    "P_vs_J": 0.6726,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

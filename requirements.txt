@@ -1,0 +1,25 @@
+# ===========================
+# poem_select_mbti 依赖清单
+# ===========================
+
+# 爬虫
+scrapy==2.11.2
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.2.1
+fake-useragent==1.5.1
+
+# 中文 NLP
+jieba==0.42.1
+snownlp==0.12.3
+
+# LLM API
+anthropic==0.25.1        # Claude API
+openai==1.30.1           # GPT-4 API（备用）
+
+# 数据处理
+pandas==2.2.2
+
+# 工具
+tqdm==4.66.4             # 进度条
+python-dotenv==1.0.1     # 从 .env 读取 API Key

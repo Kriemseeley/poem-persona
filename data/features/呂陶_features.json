@@ -1,0 +1,148 @@
+{
+  "poet_id": "呂陶",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6672,
+    "sentiment_distribution": {
+      "positive": 0.64,
+      "neutral": 0.06,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.3892,
+    "darkest_poems": [
+      "奉和胡右丞視學所賦",
+      "雪意",
+      "歲除前五日獨往黎氏園見梅花盛發"
+    ],
+    "brightest_poems": [
+      "奉寄單州太守王聖欽",
+      "喻延平挽詞",
+      "上韓端明"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 173,
+      "solitary": 168,
+      "abstract": 294,
+      "nature_concrete": 336,
+      "emotion": 160,
+      "rational": 181,
+      "action_driven": 110,
+      "wandering": 159,
+      "dark": 154,
+      "bright": 298
+    },
+    "imagery_ratios": {
+      "social": 0.0851,
+      "solitary": 0.0826,
+      "abstract": 0.1446,
+      "nature_concrete": 0.1653,
+      "emotion": 0.0787,
+      "rational": 0.089,
+      "action_driven": 0.0541,
+      "wandering": 0.0782,
+      "dark": 0.0758,
+      "bright": 0.1466
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 84
+      },
+      {
+        "word": "日",
+        "count": 67
+      },
+      {
+        "word": "生",
+        "count": 64
+      },
+      {
+        "word": "事",
+        "count": 59
+      },
+      {
+        "word": "山",
+        "count": 48
+      },
+      {
+        "word": "道",
+        "count": 46
+      },
+      {
+        "word": "清",
+        "count": 45
+      },
+      {
+        "word": "行",
+        "count": 36
+      },
+      {
+        "word": "盛",
+        "count": 36
+      },
+      {
+        "word": "春",
+        "count": 31
+      },
+      {
+        "word": "月",
+        "count": 29
+      },
+      {
+        "word": "光",
+        "count": 28
+      },
+      {
+        "word": "明",
+        "count": 28
+      },
+      {
+        "word": "客",
+        "count": 26
+      },
+      {
+        "word": "笑",
+        "count": 26
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5073,
+      "N_score": 0.4667,
+      "F_score": 0.4692,
+      "P_score": 0.5911
+    },
+    "dark_bright_ratio": 0.6593
+  },
+  "style": {
+    "total_chars": 19124,
+    "heroic_score": 0.3876,
+    "style_label": "婉约",
+    "allusion_density": 0.3556,
+    "realistic_score": 0.4663,
+    "romantic_score": 0.5337,
+    "raw_counts": {
+      "heroic": 69,
+      "gentle": 109,
+      "allusions": 68,
+      "realistic": 83,
+      "romantic": 95
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4475,
+    "N_vs_S": 0.5002,
+    "F_vs_T": 0.6238,
+    "P_vs_J": 0.5911,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

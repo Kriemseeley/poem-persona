@@ -1,0 +1,148 @@
+{
+  "poet_id": "zhuxi",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8199,
+    "sentiment_distribution": {
+      "positive": 0.82,
+      "neutral": 0.04,
+      "negative": 0.14
+    },
+    "emotional_volatility": 0.3014,
+    "darkest_poems": [
+      "水调歌头（联句问讯罗汉同张敬夫）",
+      "水调歌头（次袁仲机韵）",
+      "水调歌头·富贵有馀乐"
+    ],
+    "brightest_poems": [
+      "登岳麓赫曦台联句",
+      "训学斋规",
+      "奉同尤延之提举庐山杂咏十四篇 其六 卧龙庵武侯祠"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 104,
+      "solitary": 131,
+      "abstract": 311,
+      "nature_concrete": 370,
+      "emotion": 164,
+      "rational": 114,
+      "action_driven": 95,
+      "wandering": 173,
+      "dark": 146,
+      "bright": 154
+    },
+    "imagery_ratios": {
+      "social": 0.059,
+      "solitary": 0.0743,
+      "abstract": 0.1765,
+      "nature_concrete": 0.21,
+      "emotion": 0.0931,
+      "rational": 0.0647,
+      "action_driven": 0.0539,
+      "wandering": 0.0982,
+      "dark": 0.0829,
+      "bright": 0.0874
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 130
+      },
+      {
+        "word": "无",
+        "count": 72
+      },
+      {
+        "word": "山",
+        "count": 57
+      },
+      {
+        "word": "空",
+        "count": 50
+      },
+      {
+        "word": "水",
+        "count": 38
+      },
+      {
+        "word": "风",
+        "count": 37
+      },
+      {
+        "word": "义",
+        "count": 36
+      },
+      {
+        "word": "来",
+        "count": 36
+      },
+      {
+        "word": "客",
+        "count": 30
+      },
+      {
+        "word": "日",
+        "count": 30
+      },
+      {
+        "word": "云",
+        "count": 29
+      },
+      {
+        "word": "行",
+        "count": 26
+      },
+      {
+        "word": "寒",
+        "count": 26
+      },
+      {
+        "word": "岩",
+        "count": 24
+      },
+      {
+        "word": "春",
+        "count": 23
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4426,
+      "N_score": 0.4567,
+      "F_score": 0.5899,
+      "P_score": 0.6455
+    },
+    "dark_bright_ratio": 0.5133
+  },
+  "style": {
+    "total_chars": 9793,
+    "heroic_score": 0.2794,
+    "style_label": "婉约",
+    "allusion_density": 0.582,
+    "realistic_score": 0.4505,
+    "romantic_score": 0.5495,
+    "raw_counts": {
+      "heroic": 38,
+      "gentle": 98,
+      "allusions": 57,
+      "realistic": 50,
+      "romantic": 61
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.361,
+    "N_vs_S": 0.5031,
+    "F_vs_T": 0.5963,
+    "P_vs_J": 0.6455,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "釋懷深",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5122,
+    "sentiment_distribution": {
+      "positive": 0.51,
+      "neutral": 0.07,
+      "negative": 0.42
+    },
+    "emotional_volatility": 0.4073,
+    "darkest_poems": [
+      "擬寒山寺  其三七",
+      "擬寒山寺  其七五",
+      "擬寒山寺  其八八"
+    ],
+    "brightest_poems": [
+      "擬寒山寺  其三二",
+      "擬寒山寺  其七一",
+      "擬寒山寺  其八四"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 40,
+      "solitary": 15,
+      "abstract": 115,
+      "nature_concrete": 57,
+      "emotion": 100,
+      "rational": 32,
+      "action_driven": 25,
+      "wandering": 25,
+      "dark": 97,
+      "bright": 134
+    },
+    "imagery_ratios": {
+      "social": 0.0625,
+      "solitary": 0.0234,
+      "abstract": 0.1797,
+      "nature_concrete": 0.0891,
+      "emotion": 0.1562,
+      "rational": 0.05,
+      "action_driven": 0.0391,
+      "wandering": 0.0391,
+      "dark": 0.1516,
+      "bright": 0.2094
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 76
+      },
+      {
+        "word": "生",
+        "count": 51
+      },
+      {
+        "word": "苦",
+        "count": 32
+      },
+      {
+        "word": "死",
+        "count": 30
+      },
+      {
+        "word": "笑",
+        "count": 18
+      },
+      {
+        "word": "明",
+        "count": 18
+      },
+      {
+        "word": "日",
+        "count": 17
+      },
+      {
+        "word": "福",
+        "count": 15
+      },
+      {
+        "word": "道",
+        "count": 14
+      },
+      {
+        "word": "法",
+        "count": 10
+      },
+      {
+        "word": "命",
+        "count": 10
+      },
+      {
+        "word": "佛",
+        "count": 10
+      },
+      {
+        "word": "念",
+        "count": 10
+      },
+      {
+        "word": "理",
+        "count": 9
+      },
+      {
+        "word": "神",
+        "count": 9
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7273,
+      "N_score": 0.6686,
+      "F_score": 0.7576,
+      "P_score": 0.5
+    },
+    "dark_bright_ratio": 0.5801
+  },
+  "style": {
+    "total_chars": 5304,
+    "heroic_score": 0.1591,
+    "style_label": "婉约",
+    "allusion_density": 0.0754,
+    "realistic_score": 0.6765,
+    "romantic_score": 0.3235,
+    "raw_counts": {
+      "heroic": 7,
+      "gentle": 37,
+      "allusions": 4,
+      "realistic": 46,
+      "romantic": 22
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4432,
+    "N_vs_S": 0.496,
+    "F_vs_T": 0.7861,
+    "P_vs_J": 0.5,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ISFJ"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "liukezhuang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7906,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.0,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3791,
+    "darkest_poems": [
+      "长相思·惜梅",
+      "落梅",
+      "一剪梅·余赴广东实之夜饯于风亭"
+    ],
+    "brightest_poems": [
+      "沁园春·梦孚若",
+      "满江红·夜雨凉甚忽动从戎之兴",
+      "贺新郎·送陈真州子华"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 30,
+      "solitary": 5,
+      "abstract": 20,
+      "nature_concrete": 35,
+      "emotion": 14,
+      "rational": 13,
+      "action_driven": 11,
+      "wandering": 22,
+      "dark": 19,
+      "bright": 25
+    },
+    "imagery_ratios": {
+      "social": 0.1546,
+      "solitary": 0.0258,
+      "abstract": 0.1031,
+      "nature_concrete": 0.1804,
+      "emotion": 0.0722,
+      "rational": 0.067,
+      "action_driven": 0.0567,
+      "wandering": 0.1134,
+      "dark": 0.0979,
+      "bright": 0.1289
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 12
+      },
+      {
+        "word": "笑",
+        "count": 10
+      },
+      {
+        "word": "生",
+        "count": 8
+      },
+      {
+        "word": "花",
+        "count": 7
+      },
+      {
+        "word": "去",
+        "count": 7
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "泪",
+        "count": 6
+      },
+      {
+        "word": "事",
+        "count": 6
+      },
+      {
+        "word": "无",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "酒",
+        "count": 4
+      },
+      {
+        "word": "道",
+        "count": 4
+      },
+      {
+        "word": "心",
+        "count": 4
+      },
+      {
+        "word": "功",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8571,
+      "N_score": 0.3636,
+      "F_score": 0.5185,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.5682
+  },
+  "style": {
+    "total_chars": 1016,
+    "heroic_score": 0.3478,
+    "style_label": "婉约",
+    "allusion_density": 0.3937,
+    "realistic_score": 0.4,
+    "romantic_score": 0.6,
+    "raw_counts": {
+      "heroic": 8,
+      "gentle": 15,
+      "allusions": 4,
+      "realistic": 6,
+      "romantic": 9
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6024,
+    "N_vs_S": 0.4818,
+    "F_vs_T": 0.6383,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "poet_id": "weizhuang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8872,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.2,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1843,
+    "darkest_poems": [
+      "菩萨蛮·人人尽说江南好",
+      "思帝乡·春日游",
+      "台城"
+    ],
+    "brightest_poems": [
+      "女冠子·昨夜夜半",
+      "秦妇吟",
+      "金陵图"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 29,
+      "solitary": 14,
+      "abstract": 53,
+      "nature_concrete": 90,
+      "emotion": 36,
+      "rational": 14,
+      "action_driven": 17,
+      "wandering": 45,
+      "dark": 55,
+      "bright": 43
+    },
+    "imagery_ratios": {
+      "social": 0.0732,
+      "solitary": 0.0354,
+      "abstract": 0.1338,
+      "nature_concrete": 0.2273,
+      "emotion": 0.0909,
+      "rational": 0.0354,
+      "action_driven": 0.0429,
+      "wandering": 0.1136,
+      "dark": 0.1389,
+      "bright": 0.1086
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 15
+      },
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "日",
+        "count": 12
+      },
+      {
+        "word": "来",
+        "count": 11
+      },
+      {
+        "word": "城",
+        "count": 10
+      },
+      {
+        "word": "空",
+        "count": 10
+      },
+      {
+        "word": "花",
+        "count": 10
+      },
+      {
+        "word": "马",
+        "count": 10
+      },
+      {
+        "word": "泪",
+        "count": 10
+      },
+      {
+        "word": "夜",
+        "count": 9
+      },
+      {
+        "word": "生",
+        "count": 8
+      },
+      {
+        "word": "月",
+        "count": 7
+      },
+      {
+        "word": "行",
+        "count": 7
+      },
+      {
+        "word": "游",
+        "count": 6
+      },
+      {
+        "word": "道",
+        "count": 6
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6744,
+      "N_score": 0.3706,
+      "F_score": 0.72,
+      "P_score": 0.7258
+    },
+    "dark_bright_ratio": 0.4388
+  },
+  "style": {
+    "total_chars": 2454,
+    "heroic_score": 0.3333,
+    "style_label": "婉约",
+    "allusion_density": 0.326,
+    "realistic_score": 0.4,
+    "romantic_score": 0.6,
+    "raw_counts": {
+      "heroic": 16,
+      "gentle": 32,
+      "allusions": 8,
+      "realistic": 12,
+      "romantic": 18
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5039,
+    "N_vs_S": 0.4853,
+    "F_vs_T": 0.5443,
+    "P_vs_J": 0.7258,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ESFP"
+    }
+  }
+}

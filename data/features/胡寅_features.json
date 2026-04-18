@@ -1,0 +1,148 @@
+{
+  "poet_id": "胡寅",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.6347,
+    "sentiment_distribution": {
+      "positive": 0.61,
+      "neutral": 0.03,
+      "negative": 0.36
+    },
+    "emotional_volatility": 0.4148,
+    "darkest_poems": [
+      "示高臺足菴紹印",
+      "記夢",
+      "曉乘大霧訪仲固"
+    ],
+    "brightest_poems": [
+      "題棲雲閣",
+      "送智京長老智京普融上足也",
+      "古今豪逸自放之士鮮不嗜酒以其類也雖以此致失者不少而清坐不飲醒眼看醉人亦未必盡得蓋可考矣予好飲而嘗患不給二頃種秫之念往來於懷世網嬰之未有其會因作五言酒詩一百韻以寄吾意雖寄古人陳迹并及酒德之大概以爲開闢醉鄉之羽檄參差反復不能論次也同年兄唐仲章聞而悅之因錄以寄庶幾茲鄉他日不乏寶鄰爾"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 195,
+      "solitary": 191,
+      "abstract": 260,
+      "nature_concrete": 448,
+      "emotion": 127,
+      "rational": 109,
+      "action_driven": 95,
+      "wandering": 154,
+      "dark": 176,
+      "bright": 256
+    },
+    "imagery_ratios": {
+      "social": 0.097,
+      "solitary": 0.095,
+      "abstract": 0.1293,
+      "nature_concrete": 0.2228,
+      "emotion": 0.0632,
+      "rational": 0.0542,
+      "action_driven": 0.0472,
+      "wandering": 0.0766,
+      "dark": 0.0875,
+      "bright": 0.1273
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 90
+      },
+      {
+        "word": "山",
+        "count": 78
+      },
+      {
+        "word": "空",
+        "count": 56
+      },
+      {
+        "word": "生",
+        "count": 50
+      },
+      {
+        "word": "清",
+        "count": 45
+      },
+      {
+        "word": "水",
+        "count": 44
+      },
+      {
+        "word": "春",
+        "count": 42
+      },
+      {
+        "word": "客",
+        "count": 40
+      },
+      {
+        "word": "花",
+        "count": 39
+      },
+      {
+        "word": "行",
+        "count": 35
+      },
+      {
+        "word": "日",
+        "count": 33
+      },
+      {
+        "word": "流",
+        "count": 33
+      },
+      {
+        "word": "笑",
+        "count": 30
+      },
+      {
+        "word": "道",
+        "count": 30
+      },
+      {
+        "word": "明",
+        "count": 30
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5052,
+      "N_score": 0.3672,
+      "F_score": 0.5381,
+      "P_score": 0.6185
+    },
+    "dark_bright_ratio": 0.5926
+  },
+  "style": {
+    "total_chars": 18356,
+    "heroic_score": 0.3676,
+    "style_label": "婉约",
+    "allusion_density": 0.2615,
+    "realistic_score": 0.4216,
+    "romantic_score": 0.5784,
+    "raw_counts": {
+      "heroic": 68,
+      "gentle": 117,
+      "allusions": 48,
+      "realistic": 86,
+      "romantic": 118
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4364,
+    "N_vs_S": 0.4728,
+    "F_vs_T": 0.6839,
+    "P_vs_J": 0.6185,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

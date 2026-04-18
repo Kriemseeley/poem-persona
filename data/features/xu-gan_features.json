@@ -1,0 +1,148 @@
+{
+  "poet_id": "xu-gan",
+  "poem_count": 5,
+  "sentiment": {
+    "poem_count_analyzed": 5,
+    "avg_sentiment": 0.9995,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0006,
+    "darkest_poems": [
+      "答刘桢诗",
+      "情诗",
+      "室思诗六章 其四"
+    ],
+    "brightest_poems": [
+      "室思诗六章 其四",
+      "室思",
+      "中论·治学"
+    ]
+  },
+  "imagery": {
+    "total_poems": 5,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 11,
+      "abstract": 54,
+      "nature_concrete": 27,
+      "emotion": 39,
+      "rational": 21,
+      "action_driven": 36,
+      "wandering": 17,
+      "dark": 13,
+      "bright": 20
+    },
+    "imagery_ratios": {
+      "social": 0.0364,
+      "solitary": 0.0445,
+      "abstract": 0.2186,
+      "nature_concrete": 0.1093,
+      "emotion": 0.1579,
+      "rational": 0.085,
+      "action_driven": 0.1457,
+      "wandering": 0.0688,
+      "dark": 0.0526,
+      "bright": 0.081
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 20
+      },
+      {
+        "word": "志",
+        "count": 14
+      },
+      {
+        "word": "无",
+        "count": 11
+      },
+      {
+        "word": "思",
+        "count": 11
+      },
+      {
+        "word": "道",
+        "count": 9
+      },
+      {
+        "word": "义",
+        "count": 8
+      },
+      {
+        "word": "成",
+        "count": 8
+      },
+      {
+        "word": "行",
+        "count": 8
+      },
+      {
+        "word": "日",
+        "count": 7
+      },
+      {
+        "word": "立",
+        "count": 7
+      },
+      {
+        "word": "明",
+        "count": 7
+      },
+      {
+        "word": "情",
+        "count": 5
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "愁",
+        "count": 4
+      },
+      {
+        "word": "功",
+        "count": 4
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.45,
+      "N_score": 0.6667,
+      "F_score": 0.65,
+      "P_score": 0.3208
+    },
+    "dark_bright_ratio": 0.6061
+  },
+  "style": {
+    "total_chars": 1842,
+    "heroic_score": 0.0345,
+    "style_label": "婉约",
+    "allusion_density": 0.5429,
+    "realistic_score": 0.2,
+    "romantic_score": 0.8,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 28,
+      "allusions": 10,
+      "realistic": 2,
+      "romantic": 8
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2423,
+    "N_vs_S": 0.7333,
+    "F_vs_T": 0.3256,
+    "P_vs_J": 0.3208,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "J",
+      "preliminary_mbti": "INTJ"
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "poet_id": "zhang-ruoxu",
+  "poem_count": 2,
+  "sentiment": {
+    "poem_count_analyzed": 2,
+    "avg_sentiment": 0.9025,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0975,
+    "darkest_poems": [
+      "代答闺梦还",
+      "春江花月夜"
+    ],
+    "brightest_poems": [
+      "代答闺梦还",
+      "春江花月夜"
+    ]
+  },
+  "imagery": {
+    "total_poems": 2,
+    "total_imagery_counts": {
+      "social": 1,
+      "solitary": 4,
+      "abstract": 10,
+      "nature_concrete": 35,
+      "emotion": 12,
+      "rational": 0,
+      "action_driven": 4,
+      "wandering": 14,
+      "dark": 11,
+      "bright": 14
+    },
+    "imagery_ratios": {
+      "social": 0.0095,
+      "solitary": 0.0381,
+      "abstract": 0.0952,
+      "nature_concrete": 0.3333,
+      "emotion": 0.1143,
+      "rational": 0.0,
+      "action_driven": 0.0381,
+      "wandering": 0.1333,
+      "dark": 0.1048,
+      "bright": 0.1333
+    },
+    "top_imagery_words": [
+      {
+        "word": "月",
+        "count": 16
+      },
+      {
+        "word": "流",
+        "count": 5
+      },
+      {
+        "word": "落",
+        "count": 5
+      },
+      {
+        "word": "春",
+        "count": 5
+      },
+      {
+        "word": "无",
+        "count": 4
+      },
+      {
+        "word": "空",
+        "count": 4
+      },
+      {
+        "word": "水",
+        "count": 4
+      },
+      {
+        "word": "花",
+        "count": 4
+      },
+      {
+        "word": "魂",
+        "count": 3
+      },
+      {
+        "word": "海",
+        "count": 3
+      },
+      {
+        "word": "去",
+        "count": 3
+      },
+      {
+        "word": "明",
+        "count": 3
+      },
+      {
+        "word": "寂",
+        "count": 2
+      },
+      {
+        "word": "心",
+        "count": 2
+      },
+      {
+        "word": "梦",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.2,
+      "N_score": 0.2222,
+      "F_score": 1.0,
+      "P_score": 0.7778
+    },
+    "dark_bright_ratio": 0.56
+  },
+  "style": {
+    "total_chars": 415,
+    "heroic_score": 0.0,
+    "style_label": "婉约",
+    "allusion_density": 0.241,
+    "realistic_score": 0.0,
+    "romantic_score": 1.0,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 14,
+      "allusions": 1,
+      "realistic": 0,
+      "romantic": 5
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.1,
+    "N_vs_S": 0.6111,
+    "F_vs_T": 0.5975,
+    "P_vs_J": 0.7778,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

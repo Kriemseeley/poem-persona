@@ -1,0 +1,104 @@
+{
+  "poet_id": "zuo-fen",
+  "poem_count": 1,
+  "sentiment": {
+    "poem_count_analyzed": 1,
+    "avg_sentiment": 0.9997,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0,
+    "darkest_poems": [
+      "感离诗"
+    ],
+    "brightest_poems": [
+      "感离诗"
+    ]
+  },
+  "imagery": {
+    "total_poems": 1,
+    "total_imagery_counts": {
+      "social": 0,
+      "solitary": 0,
+      "abstract": 1,
+      "nature_concrete": 0,
+      "emotion": 3,
+      "rational": 0,
+      "action_driven": 0,
+      "wandering": 1,
+      "dark": 1,
+      "bright": 0
+    },
+    "imagery_ratios": {
+      "social": 0.0,
+      "solitary": 0.0,
+      "abstract": 0.1667,
+      "nature_concrete": 0.0,
+      "emotion": 0.5,
+      "rational": 0.0,
+      "action_driven": 0.0,
+      "wandering": 0.1667,
+      "dark": 0.1667,
+      "bright": 0.0
+    },
+    "top_imagery_words": [
+      {
+        "word": "苦",
+        "count": 2
+      },
+      {
+        "word": "佛",
+        "count": 1
+      },
+      {
+        "word": "情",
+        "count": 1
+      },
+      {
+        "word": "离",
+        "count": 1
+      },
+      {
+        "word": "去",
+        "count": 1
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5,
+      "N_score": 1.0,
+      "F_score": 1.0,
+      "P_score": 1.0
+    },
+    "dark_bright_ratio": 0.0
+  },
+  "style": {
+    "total_chars": 74,
+    "heroic_score": 0.0,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 0,
+      "gentle": 1,
+      "allusions": 0,
+      "realistic": 0,
+      "romantic": 0
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.25,
+    "N_vs_S": 0.75,
+    "F_vs_T": 0.5,
+    "P_vs_J": 1.0,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}

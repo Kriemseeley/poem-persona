@@ -1,0 +1,148 @@
+{
+  "poet_id": "虞儔",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5353,
+    "sentiment_distribution": {
+      "positive": 0.54,
+      "neutral": 0.01,
+      "negative": 0.45
+    },
+    "emotional_volatility": 0.4188,
+    "darkest_poems": [
+      "秋日同官遊聖感寺晚飲范公亭分韻得須對二字  其一",
+      "監學同舍餞南康新使君黄雍文分韻",
+      "次韻漢老弟假山"
+    ],
+    "brightest_poems": [
+      "昨日於竹堂後開一逕通南坡甚近從此便於往還遂成日涉之趣矣",
+      "雨中偶成呈天任",
+      "十月到南坡"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 120,
+      "solitary": 60,
+      "abstract": 123,
+      "nature_concrete": 226,
+      "emotion": 88,
+      "rational": 79,
+      "action_driven": 43,
+      "wandering": 74,
+      "dark": 84,
+      "bright": 153
+    },
+    "imagery_ratios": {
+      "social": 0.1143,
+      "solitary": 0.0571,
+      "abstract": 0.1171,
+      "nature_concrete": 0.2152,
+      "emotion": 0.0838,
+      "rational": 0.0752,
+      "action_driven": 0.041,
+      "wandering": 0.0705,
+      "dark": 0.08,
+      "bright": 0.1457
+    },
+    "top_imagery_words": [
+      {
+        "word": "生",
+        "count": 42
+      },
+      {
+        "word": "笑",
+        "count": 40
+      },
+      {
+        "word": "心",
+        "count": 38
+      },
+      {
+        "word": "山",
+        "count": 35
+      },
+      {
+        "word": "空",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 31
+      },
+      {
+        "word": "事",
+        "count": 30
+      },
+      {
+        "word": "花",
+        "count": 25
+      },
+      {
+        "word": "酒",
+        "count": 24
+      },
+      {
+        "word": "苦",
+        "count": 22
+      },
+      {
+        "word": "行",
+        "count": 22
+      },
+      {
+        "word": "月",
+        "count": 19
+      },
+      {
+        "word": "新",
+        "count": 18
+      },
+      {
+        "word": "雨",
+        "count": 17
+      },
+      {
+        "word": "石",
+        "count": 17
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6667,
+      "N_score": 0.3524,
+      "F_score": 0.5269,
+      "P_score": 0.6325
+    },
+    "dark_bright_ratio": 0.6456
+  },
+  "style": {
+    "total_chars": 9499,
+    "heroic_score": 0.2529,
+    "style_label": "婉约",
+    "allusion_density": 0.2211,
+    "realistic_score": 0.4898,
+    "romantic_score": 0.5102,
+    "raw_counts": {
+      "heroic": 22,
+      "gentle": 65,
+      "allusions": 21,
+      "realistic": 48,
+      "romantic": 50
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4598,
+    "N_vs_S": 0.4313,
+    "F_vs_T": 0.6823,
+    "P_vs_J": 0.6325,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

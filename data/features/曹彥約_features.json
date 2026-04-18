@@ -1,0 +1,148 @@
+{
+  "poet_id": "曹彥約",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5301,
+    "sentiment_distribution": {
+      "positive": 0.52,
+      "neutral": 0.08,
+      "negative": 0.4
+    },
+    "emotional_volatility": 0.3937,
+    "darkest_poems": [
+      "春日奉陪韓簽虞丞解監修禊事即席中所有蝦菜梨棗分韻得蝦字",
+      "季直經幹喜得三白次師繹韻見餉走筆奉和",
+      "親友馮儀之運幹挽章三首  其一"
+    ],
+    "brightest_poems": [
+      "次韻趙使君師夏謁白鹿遊棲賢長句",
+      "二郎之官房陵作五言唐律兩章送之  其一",
+      "故邕管安撫李思永挽章三首  其三"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 96,
+      "solitary": 54,
+      "abstract": 113,
+      "nature_concrete": 207,
+      "emotion": 58,
+      "rational": 60,
+      "action_driven": 43,
+      "wandering": 60,
+      "dark": 91,
+      "bright": 136
+    },
+    "imagery_ratios": {
+      "social": 0.1046,
+      "solitary": 0.0588,
+      "abstract": 0.1231,
+      "nature_concrete": 0.2255,
+      "emotion": 0.0632,
+      "rational": 0.0654,
+      "action_driven": 0.0468,
+      "wandering": 0.0654,
+      "dark": 0.0991,
+      "bright": 0.1481
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 50
+      },
+      {
+        "word": "空",
+        "count": 34
+      },
+      {
+        "word": "日",
+        "count": 34
+      },
+      {
+        "word": "客",
+        "count": 26
+      },
+      {
+        "word": "山",
+        "count": 25
+      },
+      {
+        "word": "生",
+        "count": 25
+      },
+      {
+        "word": "春",
+        "count": 24
+      },
+      {
+        "word": "水",
+        "count": 23
+      },
+      {
+        "word": "行",
+        "count": 18
+      },
+      {
+        "word": "新",
+        "count": 18
+      },
+      {
+        "word": "事",
+        "count": 17
+      },
+      {
+        "word": "明",
+        "count": 17
+      },
+      {
+        "word": "月",
+        "count": 16
+      },
+      {
+        "word": "寒",
+        "count": 16
+      },
+      {
+        "word": "酒",
+        "count": 15
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.64,
+      "N_score": 0.3531,
+      "F_score": 0.4915,
+      "P_score": 0.5825
+    },
+    "dark_bright_ratio": 0.5991
+  },
+  "style": {
+    "total_chars": 7263,
+    "heroic_score": 0.2941,
+    "style_label": "婉约",
+    "allusion_density": 0.2065,
+    "realistic_score": 0.4557,
+    "romantic_score": 0.5443,
+    "raw_counts": {
+      "heroic": 20,
+      "gentle": 48,
+      "allusions": 15,
+      "realistic": 36,
+      "romantic": 43
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.467,
+    "N_vs_S": 0.4487,
+    "F_vs_T": 0.6394,
+    "P_vs_J": 0.5825,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

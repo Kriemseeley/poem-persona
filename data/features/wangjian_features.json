@@ -1,0 +1,148 @@
+{
+  "poet_id": "wangjian",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8755,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2025,
+    "darkest_poems": [
+      "新嫁娘词",
+      "江馆",
+      "短歌行"
+    ],
+    "brightest_poems": [
+      "十五夜望月",
+      "雨过山村",
+      "寄蜀中薛涛校书"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 9,
+      "solitary": 3,
+      "abstract": 5,
+      "nature_concrete": 30,
+      "emotion": 2,
+      "rational": 0,
+      "action_driven": 2,
+      "wandering": 10,
+      "dark": 7,
+      "bright": 11
+    },
+    "imagery_ratios": {
+      "social": 0.1139,
+      "solitary": 0.038,
+      "abstract": 0.0633,
+      "nature_concrete": 0.3797,
+      "emotion": 0.0253,
+      "rational": 0.0,
+      "action_driven": 0.0253,
+      "wandering": 0.1266,
+      "dark": 0.0886,
+      "bright": 0.1392
+    },
+    "top_imagery_words": [
+      {
+        "word": "日",
+        "count": 9
+      },
+      {
+        "word": "歌",
+        "count": 4
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "山",
+        "count": 4
+      },
+      {
+        "word": "夜",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 3
+      },
+      {
+        "word": "花",
+        "count": 3
+      },
+      {
+        "word": "来",
+        "count": 3
+      },
+      {
+        "word": "行",
+        "count": 3
+      },
+      {
+        "word": "生",
+        "count": 3
+      },
+      {
+        "word": "市",
+        "count": 2
+      },
+      {
+        "word": "冷",
+        "count": 2
+      },
+      {
+        "word": "性",
+        "count": 2
+      },
+      {
+        "word": "无",
+        "count": 2
+      },
+      {
+        "word": "雨",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.75,
+      "N_score": 0.1429,
+      "F_score": 1.0,
+      "P_score": 0.8333
+    },
+    "dark_bright_ratio": 0.6111
+  },
+  "style": {
+    "total_chars": 454,
+    "heroic_score": 0.1111,
+    "style_label": "婉约",
+    "allusion_density": 0.0,
+    "realistic_score": 0.7143,
+    "romantic_score": 0.2857,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 8,
+      "allusions": 0,
+      "realistic": 5,
+      "romantic": 2
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4305,
+    "N_vs_S": 0.2143,
+    "F_vs_T": 0.7025,
+    "P_vs_J": 0.8333,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

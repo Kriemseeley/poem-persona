@@ -1,0 +1,148 @@
+{
+  "poet_id": "釋印肅",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5249,
+    "sentiment_distribution": {
+      "positive": 0.5,
+      "neutral": 0.06,
+      "negative": 0.44
+    },
+    "emotional_volatility": 0.4137,
+    "darkest_poems": [
+      "偈頌三十首  其一一",
+      "偈頌三十首  其一七",
+      "偈頌三十首  其二七"
+    ],
+    "brightest_poems": [
+      "偈頌三十首  其一五",
+      "偈頌三十首  其二五",
+      "偈頌十四首  其四"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 74,
+      "solitary": 44,
+      "abstract": 441,
+      "nature_concrete": 143,
+      "emotion": 134,
+      "rational": 81,
+      "action_driven": 68,
+      "wandering": 57,
+      "dark": 101,
+      "bright": 138
+    },
+    "imagery_ratios": {
+      "social": 0.0578,
+      "solitary": 0.0343,
+      "abstract": 0.3443,
+      "nature_concrete": 0.1116,
+      "emotion": 0.1046,
+      "rational": 0.0632,
+      "action_driven": 0.0531,
+      "wandering": 0.0445,
+      "dark": 0.0788,
+      "bright": 0.1077
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 182
+      },
+      {
+        "word": "空",
+        "count": 104
+      },
+      {
+        "word": "法",
+        "count": 68
+      },
+      {
+        "word": "佛",
+        "count": 45
+      },
+      {
+        "word": "道",
+        "count": 41
+      },
+      {
+        "word": "本",
+        "count": 40
+      },
+      {
+        "word": "生",
+        "count": 37
+      },
+      {
+        "word": "真",
+        "count": 29
+      },
+      {
+        "word": "成",
+        "count": 28
+      },
+      {
+        "word": "光",
+        "count": 26
+      },
+      {
+        "word": "明",
+        "count": 25
+      },
+      {
+        "word": "同",
+        "count": 24
+      },
+      {
+        "word": "苦",
+        "count": 24
+      },
+      {
+        "word": "山",
+        "count": 21
+      },
+      {
+        "word": "事",
+        "count": 18
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6271,
+      "N_score": 0.7551,
+      "F_score": 0.6233,
+      "P_score": 0.456
+    },
+    "dark_bright_ratio": 0.5774
+  },
+  "style": {
+    "total_chars": 8809,
+    "heroic_score": 0.3774,
+    "style_label": "婉约",
+    "allusion_density": 0.3292,
+    "realistic_score": 0.2796,
+    "romantic_score": 0.7204,
+    "raw_counts": {
+      "heroic": 20,
+      "gentle": 33,
+      "allusions": 29,
+      "realistic": 26,
+      "romantic": 67
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5022,
+    "N_vs_S": 0.7378,
+    "F_vs_T": 0.7253,
+    "P_vs_J": 0.456,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ENFJ"
+    }
+  }
+}

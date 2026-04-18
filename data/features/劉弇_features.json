@@ -1,0 +1,148 @@
+{
+  "poet_id": "劉弇",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5954,
+    "sentiment_distribution": {
+      "positive": 0.59,
+      "neutral": 0.04,
+      "negative": 0.37
+    },
+    "emotional_volatility": 0.4123,
+    "darkest_poems": [
+      "元豐辛酉七月九夜大風四十韵",
+      "黄洴",
+      "感寓二十首  其六"
+    ],
+    "brightest_poems": [
+      "送席延昌奉議",
+      "感寓二十首  其一○",
+      "感寓二十首  其一八"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 152,
+      "solitary": 114,
+      "abstract": 199,
+      "nature_concrete": 290,
+      "emotion": 113,
+      "rational": 77,
+      "action_driven": 62,
+      "wandering": 160,
+      "dark": 154,
+      "bright": 198
+    },
+    "imagery_ratios": {
+      "social": 0.1001,
+      "solitary": 0.075,
+      "abstract": 0.131,
+      "nature_concrete": 0.1909,
+      "emotion": 0.0744,
+      "rational": 0.0507,
+      "action_driven": 0.0408,
+      "wandering": 0.1053,
+      "dark": 0.1014,
+      "bright": 0.1303
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 82
+      },
+      {
+        "word": "空",
+        "count": 64
+      },
+      {
+        "word": "笑",
+        "count": 56
+      },
+      {
+        "word": "生",
+        "count": 52
+      },
+      {
+        "word": "心",
+        "count": 48
+      },
+      {
+        "word": "日",
+        "count": 42
+      },
+      {
+        "word": "清",
+        "count": 38
+      },
+      {
+        "word": "真",
+        "count": 34
+      },
+      {
+        "word": "水",
+        "count": 31
+      },
+      {
+        "word": "月",
+        "count": 29
+      },
+      {
+        "word": "去",
+        "count": 28
+      },
+      {
+        "word": "行",
+        "count": 27
+      },
+      {
+        "word": "神",
+        "count": 26
+      },
+      {
+        "word": "山",
+        "count": 24
+      },
+      {
+        "word": "愁",
+        "count": 24
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5714,
+      "N_score": 0.407,
+      "F_score": 0.5947,
+      "P_score": 0.7207
+    },
+    "dark_bright_ratio": 0.5625
+  },
+  "style": {
+    "total_chars": 14507,
+    "heroic_score": 0.4632,
+    "style_label": "兼融",
+    "allusion_density": 0.3033,
+    "realistic_score": 0.3595,
+    "romantic_score": 0.6405,
+    "raw_counts": {
+      "heroic": 63,
+      "gentle": 73,
+      "allusions": 44,
+      "realistic": 55,
+      "romantic": 98
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5173,
+    "N_vs_S": 0.5237,
+    "F_vs_T": 0.7097,
+    "P_vs_J": 0.7207,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ENFP"
+    }
+  }
+}

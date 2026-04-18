@@ -1,0 +1,148 @@
+{
+  "poet_id": "sushi",
+  "poem_count": 30,
+  "sentiment": {
+    "poem_count_analyzed": 30,
+    "avg_sentiment": 0.9155,
+    "sentiment_distribution": {
+      "positive": 0.9333,
+      "neutral": 0.0,
+      "negative": 0.0667
+    },
+    "emotional_volatility": 0.2007,
+    "darkest_poems": [
+      "记承天寺夜游",
+      "蝶恋花·春景",
+      "题西林壁"
+    ],
+    "brightest_poems": [
+      "临江仙·夜归临皋",
+      "浣溪沙·游蕲水清泉寺",
+      "定风波·南海归赠王定国侍人寓娘"
+    ]
+  },
+  "imagery": {
+    "total_poems": 30,
+    "total_imagery_counts": {
+      "social": 79,
+      "solitary": 51,
+      "abstract": 71,
+      "nature_concrete": 154,
+      "emotion": 37,
+      "rational": 12,
+      "action_driven": 22,
+      "wandering": 70,
+      "dark": 60,
+      "bright": 88
+    },
+    "imagery_ratios": {
+      "social": 0.1227,
+      "solitary": 0.0792,
+      "abstract": 0.1102,
+      "nature_concrete": 0.2391,
+      "emotion": 0.0575,
+      "rational": 0.0186,
+      "action_driven": 0.0342,
+      "wandering": 0.1087,
+      "dark": 0.0932,
+      "bright": 0.1366
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 24
+      },
+      {
+        "word": "月",
+        "count": 24
+      },
+      {
+        "word": "空",
+        "count": 20
+      },
+      {
+        "word": "笑",
+        "count": 18
+      },
+      {
+        "word": "风",
+        "count": 17
+      },
+      {
+        "word": "客",
+        "count": 16
+      },
+      {
+        "word": "山",
+        "count": 16
+      },
+      {
+        "word": "水",
+        "count": 16
+      },
+      {
+        "word": "生",
+        "count": 16
+      },
+      {
+        "word": "清",
+        "count": 12
+      },
+      {
+        "word": "雨",
+        "count": 12
+      },
+      {
+        "word": "花",
+        "count": 12
+      },
+      {
+        "word": "明",
+        "count": 12
+      },
+      {
+        "word": "酒",
+        "count": 11
+      },
+      {
+        "word": "夜",
+        "count": 11
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6077,
+      "N_score": 0.3156,
+      "F_score": 0.7551,
+      "P_score": 0.7609
+    },
+    "dark_bright_ratio": 0.5946
+  },
+  "style": {
+    "total_chars": 3065,
+    "heroic_score": 0.2419,
+    "style_label": "婉约",
+    "allusion_density": 0.522,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 15,
+      "gentle": 47,
+      "allusions": 16,
+      "realistic": 18,
+      "romantic": 18
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4248,
+    "N_vs_S": 0.4078,
+    "F_vs_T": 0.5782,
+    "P_vs_J": 0.7609,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

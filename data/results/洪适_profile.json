@@ -1,0 +1,36 @@
+{
+  "poet_id": "洪适",
+  "name": "洪适",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 25,
+      "N_S": 42,
+      "F_T": 78,
+      "P_J": 67
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为INFP。生平显示他官至宰相（高J），但最终主动“乞休归居”，以吟咏自娱，体现了强烈的内在价值导向（Fi）和追求精神自由的倾向（P）。NLP数据支持：I倾向（0.376）、F倾向（0.678）、P倾向（0.670）均显著。其作品“词境清逸，风度潇洒”，结合S倾向（0.422）略低，表明他虽关注现实（S），但更倾向于构建一个清逸自适的精神世界（N），是典型的在体制框架（J）内寻求内心桃花源（P）的调停者人格。"
+  },
+  "persona": {
+    "title": "体制内隐士、精神退休人",
+    "description": "人生信条：上班是副业，下班才是生活。",
+    "signature_poem": "乞休归居，以著述吟咏自娱",
+    "modern_translation": "提前退休，写写诗，主打一个精神自洽"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.3755,
+    "N_vs_S": 0.4219,
+    "F_vs_T": 0.6781,
+    "P_vs_J": 0.6697,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

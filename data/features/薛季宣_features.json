@@ -1,0 +1,148 @@
+{
+  "poet_id": "薛季宣",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.4751,
+    "sentiment_distribution": {
+      "positive": 0.4,
+      "neutral": 0.1,
+      "negative": 0.5
+    },
+    "emotional_volatility": 0.4142,
+    "darkest_poems": [
+      "雪",
+      "俞氏園林",
+      "送士昭兄赴南外敦宗院二首  其二"
+    ],
+    "brightest_poems": [
+      "寒溪寺拈香時國喪罷宴錫已三歲二首  其一",
+      "讀李斯傳",
+      "縣有父子訟者走以魯人之法聽之喜其改悔而作"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 69,
+      "solitary": 60,
+      "abstract": 88,
+      "nature_concrete": 206,
+      "emotion": 58,
+      "rational": 40,
+      "action_driven": 34,
+      "wandering": 72,
+      "dark": 80,
+      "bright": 115
+    },
+    "imagery_ratios": {
+      "social": 0.0839,
+      "solitary": 0.073,
+      "abstract": 0.1071,
+      "nature_concrete": 0.2506,
+      "emotion": 0.0706,
+      "rational": 0.0487,
+      "action_driven": 0.0414,
+      "wandering": 0.0876,
+      "dark": 0.0973,
+      "bright": 0.1399
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 48
+      },
+      {
+        "word": "山",
+        "count": 33
+      },
+      {
+        "word": "生",
+        "count": 31
+      },
+      {
+        "word": "客",
+        "count": 28
+      },
+      {
+        "word": "花",
+        "count": 25
+      },
+      {
+        "word": "明",
+        "count": 20
+      },
+      {
+        "word": "日",
+        "count": 19
+      },
+      {
+        "word": "春",
+        "count": 18
+      },
+      {
+        "word": "雨",
+        "count": 17
+      },
+      {
+        "word": "空",
+        "count": 16
+      },
+      {
+        "word": "水",
+        "count": 16
+      },
+      {
+        "word": "道",
+        "count": 14
+      },
+      {
+        "word": "月",
+        "count": 14
+      },
+      {
+        "word": "事",
+        "count": 14
+      },
+      {
+        "word": "成",
+        "count": 14
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5349,
+      "N_score": 0.2993,
+      "F_score": 0.5918,
+      "P_score": 0.6792
+    },
+    "dark_bright_ratio": 0.5897
+  },
+  "style": {
+    "total_chars": 5887,
+    "heroic_score": 0.2381,
+    "style_label": "婉约",
+    "allusion_density": 0.4247,
+    "realistic_score": 0.4219,
+    "romantic_score": 0.5781,
+    "raw_counts": {
+      "heroic": 15,
+      "gentle": 48,
+      "allusions": 25,
+      "realistic": 27,
+      "romantic": 37
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3865,
+    "N_vs_S": 0.4387,
+    "F_vs_T": 0.7101,
+    "P_vs_J": 0.6792,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

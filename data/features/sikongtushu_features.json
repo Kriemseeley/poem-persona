@@ -1,0 +1,148 @@
+{
+  "poet_id": "sikongtushu",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.6792,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.0,
+      "negative": 0.3
+    },
+    "emotional_volatility": 0.3958,
+    "darkest_poems": [
+      "诗品二十四则·含蓄",
+      "河湟有感",
+      "诗品二十四则·沉着"
+    ],
+    "brightest_poems": [
+      "诗品二十四则·典雅",
+      "二十四诗品·洗炼",
+      "酒泉子·买得杏花"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 7,
+      "solitary": 10,
+      "abstract": 16,
+      "nature_concrete": 41,
+      "emotion": 7,
+      "rational": 3,
+      "action_driven": 4,
+      "wandering": 13,
+      "dark": 13,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0543,
+      "solitary": 0.0775,
+      "abstract": 0.124,
+      "nature_concrete": 0.3178,
+      "emotion": 0.0543,
+      "rational": 0.0233,
+      "action_driven": 0.031,
+      "wandering": 0.1008,
+      "dark": 0.1008,
+      "bright": 0.1163
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "风",
+        "count": 5
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "春",
+        "count": 5
+      },
+      {
+        "word": "真",
+        "count": 4
+      },
+      {
+        "word": "月",
+        "count": 4
+      },
+      {
+        "word": "流",
+        "count": 4
+      },
+      {
+        "word": "落",
+        "count": 4
+      },
+      {
+        "word": "满",
+        "count": 4
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "海",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "酒",
+        "count": 2
+      },
+      {
+        "word": "幽",
+        "count": 2
+      },
+      {
+        "word": "心",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4118,
+      "N_score": 0.2807,
+      "F_score": 0.7,
+      "P_score": 0.7647
+    },
+    "dark_bright_ratio": 0.5357
+  },
+  "style": {
+    "total_chars": 552,
+    "heroic_score": 0.25,
+    "style_label": "婉约",
+    "allusion_density": 0.5435,
+    "realistic_score": 0.3333,
+    "romantic_score": 0.6667,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 3,
+      "allusions": 3,
+      "realistic": 2,
+      "romantic": 4
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3309,
+    "N_vs_S": 0.4737,
+    "F_vs_T": 0.7458,
+    "P_vs_J": 0.7647,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

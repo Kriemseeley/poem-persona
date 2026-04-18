@@ -1,0 +1,148 @@
+{
+  "poet_id": "gaohong",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8352,
+    "sentiment_distribution": {
+      "positive": 0.83,
+      "neutral": 0.04,
+      "negative": 0.13
+    },
+    "emotional_volatility": 0.3004,
+    "darkest_poems": [
+      "读史十首 孔明",
+      "焚香",
+      "夜中有感（二首）"
+    ],
+    "brightest_poems": [
+      "采茶词",
+      "君马黄",
+      "野田行"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 297,
+      "solitary": 187,
+      "abstract": 226,
+      "nature_concrete": 584,
+      "emotion": 162,
+      "rational": 93,
+      "action_driven": 140,
+      "wandering": 296,
+      "dark": 258,
+      "bright": 247
+    },
+    "imagery_ratios": {
+      "social": 0.1193,
+      "solitary": 0.0751,
+      "abstract": 0.0908,
+      "nature_concrete": 0.2345,
+      "emotion": 0.0651,
+      "rational": 0.0373,
+      "action_driven": 0.0562,
+      "wandering": 0.1189,
+      "dark": 0.1036,
+      "bright": 0.0992
+    },
+    "top_imagery_words": [
+      {
+        "word": "客",
+        "count": 92
+      },
+      {
+        "word": "空",
+        "count": 76
+      },
+      {
+        "word": "山",
+        "count": 68
+      },
+      {
+        "word": "游",
+        "count": 66
+      },
+      {
+        "word": "无",
+        "count": 64
+      },
+      {
+        "word": "花",
+        "count": 60
+      },
+      {
+        "word": "来",
+        "count": 58
+      },
+      {
+        "word": "风",
+        "count": 55
+      },
+      {
+        "word": "日",
+        "count": 48
+      },
+      {
+        "word": "春",
+        "count": 44
+      },
+      {
+        "word": "心",
+        "count": 38
+      },
+      {
+        "word": "月",
+        "count": 37
+      },
+      {
+        "word": "云",
+        "count": 35
+      },
+      {
+        "word": "去",
+        "count": 35
+      },
+      {
+        "word": "落",
+        "count": 35
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6136,
+      "N_score": 0.279,
+      "F_score": 0.6353,
+      "P_score": 0.6789
+    },
+    "dark_bright_ratio": 0.4891
+  },
+  "style": {
+    "total_chars": 12637,
+    "heroic_score": 0.3615,
+    "style_label": "婉约",
+    "allusion_density": 0.6172,
+    "realistic_score": 0.6226,
+    "romantic_score": 0.3774,
+    "raw_counts": {
+      "heroic": 94,
+      "gentle": 166,
+      "allusions": 78,
+      "realistic": 99,
+      "romantic": 60
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4876,
+    "N_vs_S": 0.3282,
+    "F_vs_T": 0.618,
+    "P_vs_J": 0.6789,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

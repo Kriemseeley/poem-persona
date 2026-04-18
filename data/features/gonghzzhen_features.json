@@ -1,0 +1,148 @@
+{
+  "poet_id": "gonghzzhen",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8851,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2464,
+    "darkest_poems": [
+      "金缕曲·癸酉秋出都述怀有赋",
+      "丑奴儿令·沉思十五年中事",
+      "己亥杂诗"
+    ],
+    "brightest_poems": [
+      "夜坐二首",
+      "浪淘沙·写梦",
+      "病梅馆记"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 10,
+      "solitary": 19,
+      "abstract": 25,
+      "nature_concrete": 24,
+      "emotion": 28,
+      "rational": 15,
+      "action_driven": 7,
+      "wandering": 24,
+      "dark": 12,
+      "bright": 24
+    },
+    "imagery_ratios": {
+      "social": 0.0532,
+      "solitary": 0.1011,
+      "abstract": 0.133,
+      "nature_concrete": 0.1277,
+      "emotion": 0.1489,
+      "rational": 0.0798,
+      "action_driven": 0.0372,
+      "wandering": 0.1277,
+      "dark": 0.0638,
+      "bright": 0.1277
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 14
+      },
+      {
+        "word": "梅",
+        "count": 11
+      },
+      {
+        "word": "无",
+        "count": 7
+      },
+      {
+        "word": "来",
+        "count": 6
+      },
+      {
+        "word": "生",
+        "count": 6
+      },
+      {
+        "word": "春",
+        "count": 5
+      },
+      {
+        "word": "美",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "事",
+        "count": 4
+      },
+      {
+        "word": "纵",
+        "count": 4
+      },
+      {
+        "word": "关",
+        "count": 3
+      },
+      {
+        "word": "仙",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "情",
+        "count": 3
+      },
+      {
+        "word": "思",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3448,
+      "N_score": 0.5102,
+      "F_score": 0.6512,
+      "P_score": 0.7742
+    },
+    "dark_bright_ratio": 0.6667
+  },
+  "style": {
+    "total_chars": 956,
+    "heroic_score": 0.2917,
+    "style_label": "婉约",
+    "allusion_density": 0.1046,
+    "realistic_score": 0.4583,
+    "romantic_score": 0.5417,
+    "raw_counts": {
+      "heroic": 7,
+      "gentle": 17,
+      "allusions": 1,
+      "realistic": 11,
+      "romantic": 13
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.3183,
+    "N_vs_S": 0.5259,
+    "F_vs_T": 0.572,
+    "P_vs_J": 0.7742,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

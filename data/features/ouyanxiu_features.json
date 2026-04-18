@@ -1,0 +1,148 @@
+{
+  "poet_id": "ouyanxiu",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8925,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.03,
+      "negative": 0.07
+    },
+    "emotional_volatility": 0.2378,
+    "darkest_poems": [
+      "少年游·玉壶冰莹兽炉灰",
+      "纵囚论",
+      "临江仙·柳外轻雷池上雨"
+    ],
+    "brightest_poems": [
+      "定风波·把酒花前欲问君",
+      "送杨寘序",
+      "欧阳修苦读"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 270,
+      "solitary": 131,
+      "abstract": 257,
+      "nature_concrete": 559,
+      "emotion": 199,
+      "rational": 187,
+      "action_driven": 142,
+      "wandering": 284,
+      "dark": 192,
+      "bright": 343
+    },
+    "imagery_ratios": {
+      "social": 0.1053,
+      "solitary": 0.0511,
+      "abstract": 0.1002,
+      "nature_concrete": 0.218,
+      "emotion": 0.0776,
+      "rational": 0.0729,
+      "action_driven": 0.0554,
+      "wandering": 0.1108,
+      "dark": 0.0749,
+      "bright": 0.1338
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 88
+      },
+      {
+        "word": "无",
+        "count": 84
+      },
+      {
+        "word": "花",
+        "count": 69
+      },
+      {
+        "word": "风",
+        "count": 61
+      },
+      {
+        "word": "山",
+        "count": 58
+      },
+      {
+        "word": "日",
+        "count": 56
+      },
+      {
+        "word": "春",
+        "count": 56
+      },
+      {
+        "word": "来",
+        "count": 52
+      },
+      {
+        "word": "事",
+        "count": 46
+      },
+      {
+        "word": "生",
+        "count": 45
+      },
+      {
+        "word": "客",
+        "count": 44
+      },
+      {
+        "word": "游",
+        "count": 40
+      },
+      {
+        "word": "归",
+        "count": 40
+      },
+      {
+        "word": "水",
+        "count": 38
+      },
+      {
+        "word": "月",
+        "count": 38
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.6733,
+      "N_score": 0.315,
+      "F_score": 0.5155,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.6411
+  },
+  "style": {
+    "total_chars": 16857,
+    "heroic_score": 0.2167,
+    "style_label": "婉约",
+    "allusion_density": 0.5339,
+    "realistic_score": 0.4375,
+    "romantic_score": 0.5625,
+    "raw_counts": {
+      "heroic": 57,
+      "gentle": 206,
+      "allusions": 90,
+      "realistic": 56,
+      "romantic": 72
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.445,
+    "N_vs_S": 0.4387,
+    "F_vs_T": 0.4955,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

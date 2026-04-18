@@ -1,0 +1,148 @@
+{
+  "poet_id": "heszhijang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7342,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.1,
+      "negative": 0.2
+    },
+    "emotional_volatility": 0.3608,
+    "darkest_poems": [
+      "回乡偶书",
+      "回乡偶书二首",
+      "题袁氏别业"
+    ],
+    "brightest_poems": [
+      "晓发",
+      "送人之军",
+      "相和歌辞·采莲曲"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 7,
+      "solitary": 1,
+      "abstract": 9,
+      "nature_concrete": 24,
+      "emotion": 13,
+      "rational": 3,
+      "action_driven": 4,
+      "wandering": 8,
+      "dark": 7,
+      "bright": 9
+    },
+    "imagery_ratios": {
+      "social": 0.0824,
+      "solitary": 0.0118,
+      "abstract": 0.1059,
+      "nature_concrete": 0.2824,
+      "emotion": 0.1529,
+      "rational": 0.0353,
+      "action_driven": 0.0471,
+      "wandering": 0.0941,
+      "dark": 0.0824,
+      "bright": 0.1059
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "笑",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "离",
+        "count": 4
+      },
+      {
+        "word": "别",
+        "count": 4
+      },
+      {
+        "word": "来",
+        "count": 4
+      },
+      {
+        "word": "春",
+        "count": 4
+      },
+      {
+        "word": "水",
+        "count": 3
+      },
+      {
+        "word": "月",
+        "count": 3
+      },
+      {
+        "word": "事",
+        "count": 3
+      },
+      {
+        "word": "心",
+        "count": 2
+      },
+      {
+        "word": "山",
+        "count": 2
+      },
+      {
+        "word": "湖",
+        "count": 2
+      },
+      {
+        "word": "云",
+        "count": 2
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.875,
+      "N_score": 0.2727,
+      "F_score": 0.8125,
+      "P_score": 0.6667
+    },
+    "dark_bright_ratio": 0.5625
+  },
+  "style": {
+    "total_chars": 392,
+    "heroic_score": 0.0833,
+    "style_label": "婉约",
+    "allusion_density": 1.0204,
+    "realistic_score": 0.0,
+    "romantic_score": 1.0,
+    "raw_counts": {
+      "heroic": 1,
+      "gentle": 11,
+      "allusions": 4,
+      "realistic": 0,
+      "romantic": 1
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4792,
+    "N_vs_S": 0.6363,
+    "F_vs_T": 0.7671,
+    "P_vs_J": 0.6667,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

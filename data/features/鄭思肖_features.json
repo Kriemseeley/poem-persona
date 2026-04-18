@@ -1,0 +1,148 @@
+{
+  "poet_id": "鄭思肖",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.56,
+    "sentiment_distribution": {
+      "positive": 0.57,
+      "neutral": 0.03,
+      "negative": 0.4
+    },
+    "emotional_volatility": 0.3858,
+    "darkest_poems": [
+      "巢父洗耳圖",
+      "王子猷訪戴圖",
+      "孫楚枕流潄石圖"
+    ],
+    "brightest_poems": [
+      "屈原九歌圖",
+      "毛女圖",
+      "狄仁傑白雲親舍圖"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 41,
+      "solitary": 30,
+      "abstract": 82,
+      "nature_concrete": 102,
+      "emotion": 55,
+      "rational": 26,
+      "action_driven": 12,
+      "wandering": 28,
+      "dark": 65,
+      "bright": 63
+    },
+    "imagery_ratios": {
+      "social": 0.0813,
+      "solitary": 0.0595,
+      "abstract": 0.1627,
+      "nature_concrete": 0.2024,
+      "emotion": 0.1091,
+      "rational": 0.0516,
+      "action_driven": 0.0238,
+      "wandering": 0.0556,
+      "dark": 0.129,
+      "bright": 0.125
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 42
+      },
+      {
+        "word": "空",
+        "count": 34
+      },
+      {
+        "word": "山",
+        "count": 18
+      },
+      {
+        "word": "苦",
+        "count": 18
+      },
+      {
+        "word": "笑",
+        "count": 16
+      },
+      {
+        "word": "清",
+        "count": 16
+      },
+      {
+        "word": "生",
+        "count": 16
+      },
+      {
+        "word": "花",
+        "count": 13
+      },
+      {
+        "word": "去",
+        "count": 13
+      },
+      {
+        "word": "水",
+        "count": 12
+      },
+      {
+        "word": "仙",
+        "count": 11
+      },
+      {
+        "word": "春",
+        "count": 10
+      },
+      {
+        "word": "日",
+        "count": 9
+      },
+      {
+        "word": "月",
+        "count": 9
+      },
+      {
+        "word": "明",
+        "count": 9
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5775,
+      "N_score": 0.4457,
+      "F_score": 0.679,
+      "P_score": 0.7
+    },
+    "dark_bright_ratio": 0.4922
+  },
+  "style": {
+    "total_chars": 3399,
+    "heroic_score": 0.425,
+    "style_label": "兼融",
+    "allusion_density": 0.2942,
+    "realistic_score": 0.2174,
+    "romantic_score": 0.7826,
+    "raw_counts": {
+      "heroic": 17,
+      "gentle": 23,
+      "allusions": 10,
+      "realistic": 10,
+      "romantic": 36
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5012,
+    "N_vs_S": 0.6141,
+    "F_vs_T": 0.7253,
+    "P_vs_J": 0.7,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ENFP"
+    }
+  }
+}

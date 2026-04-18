@@ -1,0 +1,148 @@
+{
+  "poet_id": "wanganshi",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.8604,
+    "sentiment_distribution": {
+      "positive": 0.87,
+      "neutral": 0.02,
+      "negative": 0.11
+    },
+    "emotional_volatility": 0.278,
+    "darkest_poems": [
+      "渔家傲·灯火已收正月半",
+      "拟寒山拾得二十首·其一",
+      "次韵平甫金山会宿寄亲友"
+    ],
+    "brightest_poems": [
+      "石门亭记",
+      "答曾子固书",
+      "纯甫出释惠崇画要予作诗"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 140,
+      "solitary": 104,
+      "abstract": 452,
+      "nature_concrete": 439,
+      "emotion": 164,
+      "rational": 434,
+      "action_driven": 291,
+      "wandering": 330,
+      "dark": 182,
+      "bright": 212
+    },
+    "imagery_ratios": {
+      "social": 0.0509,
+      "solitary": 0.0378,
+      "abstract": 0.1645,
+      "nature_concrete": 0.1598,
+      "emotion": 0.0597,
+      "rational": 0.1579,
+      "action_driven": 0.1059,
+      "wandering": 0.1201,
+      "dark": 0.0662,
+      "bright": 0.0771
+    },
+    "top_imagery_words": [
+      {
+        "word": "无",
+        "count": 141
+      },
+      {
+        "word": "法",
+        "count": 124
+      },
+      {
+        "word": "事",
+        "count": 104
+      },
+      {
+        "word": "山",
+        "count": 73
+      },
+      {
+        "word": "道",
+        "count": 58
+      },
+      {
+        "word": "行",
+        "count": 57
+      },
+      {
+        "word": "心",
+        "count": 54
+      },
+      {
+        "word": "任",
+        "count": 53
+      },
+      {
+        "word": "日",
+        "count": 46
+      },
+      {
+        "word": "成",
+        "count": 46
+      },
+      {
+        "word": "取",
+        "count": 44
+      },
+      {
+        "word": "游",
+        "count": 42
+      },
+      {
+        "word": "风",
+        "count": 42
+      },
+      {
+        "word": "生",
+        "count": 39
+      },
+      {
+        "word": "水",
+        "count": 37
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5738,
+      "N_score": 0.5073,
+      "F_score": 0.2742,
+      "P_score": 0.5314
+    },
+    "dark_bright_ratio": 0.5381
+  },
+  "style": {
+    "total_chars": 22209,
+    "heroic_score": 0.3377,
+    "style_label": "婉约",
+    "allusion_density": 0.5403,
+    "realistic_score": 0.6508,
+    "romantic_score": 0.3492,
+    "raw_counts": {
+      "heroic": 78,
+      "gentle": 153,
+      "allusions": 120,
+      "realistic": 82,
+      "romantic": 44
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4557,
+    "N_vs_S": 0.4283,
+    "F_vs_T": 0.4151,
+    "P_vs_J": 0.5314,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ISTP"
+    }
+  }
+}

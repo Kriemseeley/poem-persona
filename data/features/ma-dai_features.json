@@ -1,0 +1,148 @@
+{
+  "poet_id": "ma-dai",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8994,
+    "sentiment_distribution": {
+      "positive": 0.9,
+      "neutral": 0.0,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.287,
+    "darkest_poems": [
+      "出塞词",
+      "送僧归金山寺",
+      "宿翠微寺"
+    ],
+    "brightest_poems": [
+      "楚江怀古三首·其一",
+      "落日怅望",
+      "楚江怀古三首"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 5,
+      "solitary": 15,
+      "abstract": 9,
+      "nature_concrete": 61,
+      "emotion": 11,
+      "rational": 3,
+      "action_driven": 1,
+      "wandering": 13,
+      "dark": 18,
+      "bright": 15
+    },
+    "imagery_ratios": {
+      "social": 0.0331,
+      "solitary": 0.0993,
+      "abstract": 0.0596,
+      "nature_concrete": 0.404,
+      "emotion": 0.0728,
+      "rational": 0.0199,
+      "action_driven": 0.0066,
+      "wandering": 0.0861,
+      "dark": 0.1192,
+      "bright": 0.0993
+    },
+    "top_imagery_words": [
+      {
+        "word": "山",
+        "count": 11
+      },
+      {
+        "word": "云",
+        "count": 7
+      },
+      {
+        "word": "树",
+        "count": 7
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "月",
+        "count": 6
+      },
+      {
+        "word": "生",
+        "count": 6
+      },
+      {
+        "word": "野",
+        "count": 5
+      },
+      {
+        "word": "寒",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "明",
+        "count": 4
+      },
+      {
+        "word": "魂",
+        "count": 3
+      },
+      {
+        "word": "雨",
+        "count": 3
+      },
+      {
+        "word": "鸟",
+        "count": 3
+      },
+      {
+        "word": "流",
+        "count": 3
+      },
+      {
+        "word": "归",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.25,
+      "N_score": 0.1286,
+      "F_score": 0.7857,
+      "P_score": 0.9286
+    },
+    "dark_bright_ratio": 0.4545
+  },
+  "style": {
+    "total_chars": 611,
+    "heroic_score": 0.1818,
+    "style_label": "婉约",
+    "allusion_density": 0.3273,
+    "realistic_score": 0.5,
+    "romantic_score": 0.5,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 9,
+      "allusions": 2,
+      "realistic": 7,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2159,
+    "N_vs_S": 0.3143,
+    "F_vs_T": 0.6798,
+    "P_vs_J": 0.9286,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

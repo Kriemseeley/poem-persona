@@ -1,0 +1,148 @@
+{
+  "poet_id": "li-gang",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.9618,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.1062,
+    "darkest_poems": [
+      "病牛",
+      "胡笳十八拍 第二拍",
+      "苏武令·塞上风高"
+    ],
+    "brightest_poems": [
+      "喜迁莺·真宗幸澶渊",
+      "渡海至琼管天宁寺咏阇提花三首",
+      "六幺令·次韵和贺方回金陵怀古鄱阳席上作"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 15,
+      "solitary": 17,
+      "abstract": 14,
+      "nature_concrete": 36,
+      "emotion": 12,
+      "rational": 11,
+      "action_driven": 17,
+      "wandering": 18,
+      "dark": 23,
+      "bright": 21
+    },
+    "imagery_ratios": {
+      "social": 0.0815,
+      "solitary": 0.0924,
+      "abstract": 0.0761,
+      "nature_concrete": 0.1957,
+      "emotion": 0.0652,
+      "rational": 0.0598,
+      "action_driven": 0.0924,
+      "wandering": 0.0978,
+      "dark": 0.125,
+      "bright": 0.1141
+    },
+    "top_imagery_words": [
+      {
+        "word": "云",
+        "count": 7
+      },
+      {
+        "word": "空",
+        "count": 6
+      },
+      {
+        "word": "城",
+        "count": 5
+      },
+      {
+        "word": "雪",
+        "count": 5
+      },
+      {
+        "word": "伤",
+        "count": 5
+      },
+      {
+        "word": "归",
+        "count": 5
+      },
+      {
+        "word": "难",
+        "count": 5
+      },
+      {
+        "word": "客",
+        "count": 4
+      },
+      {
+        "word": "志",
+        "count": 4
+      },
+      {
+        "word": "无",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "明",
+        "count": 4
+      },
+      {
+        "word": "生",
+        "count": 4
+      },
+      {
+        "word": "清",
+        "count": 3
+      },
+      {
+        "word": "水",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.4688,
+      "N_score": 0.28,
+      "F_score": 0.5217,
+      "P_score": 0.5143
+    },
+    "dark_bright_ratio": 0.4773
+  },
+  "style": {
+    "total_chars": 995,
+    "heroic_score": 0.5926,
+    "style_label": "兼融",
+    "allusion_density": 0.402,
+    "realistic_score": 0.3043,
+    "romantic_score": 0.6957,
+    "raw_counts": {
+      "heroic": 16,
+      "gentle": 11,
+      "allusions": 4,
+      "realistic": 7,
+      "romantic": 16
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5307,
+    "N_vs_S": 0.4879,
+    "F_vs_T": 0.3671,
+    "P_vs_J": 0.5143,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "ESTP"
+    }
+  }
+}

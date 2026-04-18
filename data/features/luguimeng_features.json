@@ -1,0 +1,148 @@
+{
+  "poet_id": "luguimeng",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.7628,
+    "sentiment_distribution": {
+      "positive": 0.7,
+      "neutral": 0.2,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.3036,
+    "darkest_poems": [
+      "离骚",
+      "怀宛陵旧游",
+      "秘色越器"
+    ],
+    "brightest_poems": [
+      "冬柳",
+      "野庙碑",
+      "别离"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 13,
+      "solitary": 3,
+      "abstract": 18,
+      "nature_concrete": 31,
+      "emotion": 16,
+      "rational": 24,
+      "action_driven": 12,
+      "wandering": 10,
+      "dark": 15,
+      "bright": 19
+    },
+    "imagery_ratios": {
+      "social": 0.0807,
+      "solitary": 0.0186,
+      "abstract": 0.1118,
+      "nature_concrete": 0.1925,
+      "emotion": 0.0994,
+      "rational": 0.1491,
+      "action_driven": 0.0745,
+      "wandering": 0.0621,
+      "dark": 0.0932,
+      "bright": 0.118
+    },
+    "top_imagery_words": [
+      {
+        "word": "事",
+        "count": 10
+      },
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "功",
+        "count": 8
+      },
+      {
+        "word": "酒",
+        "count": 6
+      },
+      {
+        "word": "神",
+        "count": 6
+      },
+      {
+        "word": "名",
+        "count": 5
+      },
+      {
+        "word": "游",
+        "count": 4
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "别",
+        "count": 4
+      },
+      {
+        "word": "生",
+        "count": 4
+      },
+      {
+        "word": "魂",
+        "count": 3
+      },
+      {
+        "word": "山",
+        "count": 3
+      },
+      {
+        "word": "日",
+        "count": 3
+      },
+      {
+        "word": "花",
+        "count": 3
+      },
+      {
+        "word": "野",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.8125,
+      "N_score": 0.3673,
+      "F_score": 0.4,
+      "P_score": 0.4545
+    },
+    "dark_bright_ratio": 0.5588
+  },
+  "style": {
+    "total_chars": 1017,
+    "heroic_score": 0.5,
+    "style_label": "兼融",
+    "allusion_density": 0.4916,
+    "realistic_score": 0.7083,
+    "romantic_score": 0.2917,
+    "raw_counts": {
+      "heroic": 6,
+      "gentle": 6,
+      "allusions": 5,
+      "realistic": 17,
+      "romantic": 7
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.6562,
+    "N_vs_S": 0.3295,
+    "F_vs_T": 0.5036,
+    "P_vs_J": 0.4545,
+    "interpretation": {
+      "EI": "E",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "J",
+      "preliminary_mbti": "ESFJ"
+    }
+  }
+}

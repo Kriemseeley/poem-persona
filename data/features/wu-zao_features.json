@@ -1,0 +1,148 @@
+{
+  "poet_id": "wu-zao",
+  "poem_count": 10,
+  "sentiment": {
+    "poem_count_analyzed": 10,
+    "avg_sentiment": 0.8266,
+    "sentiment_distribution": {
+      "positive": 0.8,
+      "neutral": 0.1,
+      "negative": 0.1
+    },
+    "emotional_volatility": 0.2553,
+    "darkest_poems": [
+      "如梦令·燕子未随春去",
+      "十六字令",
+      "行香子·长夜迢迢"
+    ],
+    "brightest_poems": [
+      "苏幕遮·曲栏干",
+      "洞仙歌·珊珊琐骨",
+      "水调歌头"
+    ]
+  },
+  "imagery": {
+    "total_poems": 10,
+    "total_imagery_counts": {
+      "social": 26,
+      "solitary": 9,
+      "abstract": 32,
+      "nature_concrete": 30,
+      "emotion": 25,
+      "rational": 4,
+      "action_driven": 8,
+      "wandering": 17,
+      "dark": 29,
+      "bright": 21
+    },
+    "imagery_ratios": {
+      "social": 0.1294,
+      "solitary": 0.0448,
+      "abstract": 0.1592,
+      "nature_concrete": 0.1493,
+      "emotion": 0.1244,
+      "rational": 0.0199,
+      "action_driven": 0.0398,
+      "wandering": 0.0846,
+      "dark": 0.1443,
+      "bright": 0.1045
+    },
+    "top_imagery_words": [
+      {
+        "word": "笑",
+        "count": 10
+      },
+      {
+        "word": "空",
+        "count": 10
+      },
+      {
+        "word": "心",
+        "count": 8
+      },
+      {
+        "word": "无",
+        "count": 8
+      },
+      {
+        "word": "愁",
+        "count": 7
+      },
+      {
+        "word": "酒",
+        "count": 5
+      },
+      {
+        "word": "花",
+        "count": 5
+      },
+      {
+        "word": "去",
+        "count": 5
+      },
+      {
+        "word": "来",
+        "count": 5
+      },
+      {
+        "word": "难",
+        "count": 5
+      },
+      {
+        "word": "春",
+        "count": 5
+      },
+      {
+        "word": "生",
+        "count": 5
+      },
+      {
+        "word": "风",
+        "count": 4
+      },
+      {
+        "word": "歌",
+        "count": 3
+      },
+      {
+        "word": "狂",
+        "count": 3
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.7429,
+      "N_score": 0.5161,
+      "F_score": 0.8621,
+      "P_score": 0.68
+    },
+    "dark_bright_ratio": 0.42
+  },
+  "style": {
+    "total_chars": 927,
+    "heroic_score": 0.3243,
+    "style_label": "婉约",
+    "allusion_density": 0.5394,
+    "realistic_score": 0.2222,
+    "romantic_score": 0.7778,
+    "raw_counts": {
+      "heroic": 12,
+      "gentle": 25,
+      "allusions": 5,
+      "realistic": 4,
+      "romantic": 14
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.5336,
+    "N_vs_S": 0.647,
+    "F_vs_T": 0.6864,
+    "P_vs_J": 0.68,
+    "interpretation": {
+      "EI": "E",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ENFP"
+    }
+  }
+}

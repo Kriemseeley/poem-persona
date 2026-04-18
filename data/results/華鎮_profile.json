@@ -1,0 +1,36 @@
+{
+  "poet_id": "華鎮",
+  "name": "華鎮",
+  "dynasty": "宋",
+  "tier": 3,
+  "mbti": {
+    "type": "INFP",
+    "scores": {
+      "E_I": 13,
+      "N_S": 53,
+      "F_T": 69,
+      "P_J": 56
+    },
+    "confidence": "medium",
+    "explanation": "综合判定为INFP。生平显示他长期担任地方官职（J倾向），但NLP数据显示其I（0.437）、F（0.692）、P（0.558）倾向明显。其号“云溪居士”及诗作中流露的理想主义与情感深度，符合INFP的内倾、直觉、情感特质。P/J维度数据与生平有反差，可能体现其“隐性人格”：外在遵循体制规则（J），内在却向往随性自由（P），是典型的“体制内理想家”矛盾体。"
+  },
+  "persona": {
+    "title": "体制内理想家、云溪摆渡人",
+    "description": "人生信条：身在官场，心在云溪。",
+    "signature_poem": "暂凭杯酒长精神",
+    "modern_translation": "先喝一杯，给精神充个电"
+  },
+  "nlp_summary": {
+    "E_vs_I": 0.4369,
+    "N_vs_S": 0.5303,
+    "F_vs_T": 0.6921,
+    "P_vs_J": 0.5583,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "INFP"
+    }
+  }
+}

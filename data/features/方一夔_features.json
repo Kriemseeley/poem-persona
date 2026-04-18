@@ -1,0 +1,148 @@
+{
+  "poet_id": "方一夔",
+  "poem_count": 100,
+  "sentiment": {
+    "poem_count_analyzed": 100,
+    "avg_sentiment": 0.5375,
+    "sentiment_distribution": {
+      "positive": 0.52,
+      "neutral": 0.02,
+      "negative": 0.46
+    },
+    "emotional_volatility": 0.4267,
+    "darkest_poems": [
+      "古意四首  其二",
+      "郡人有朱買臣嚴子陵按史傳買臣吳人嘗出爲會稽太守名曰鄉郡會稽蓋今兩浙之地吾郡特以去州二十里曰朱池爲買臣昔居之地難以考見其實子陵晚耕於富春山中則今釣臺是也二公出處不同心事亦異姑以其同爲郡人各賦一首使九原有作不悵來者之不我知也  其一",
+      "黄楊"
+    ],
+    "brightest_poems": [
+      "感興二十七首  其二○",
+      "感興二十七首  其二七",
+      "續感興二十五首  其四"
+    ]
+  },
+  "imagery": {
+    "total_poems": 100,
+    "total_imagery_counts": {
+      "social": 96,
+      "solitary": 89,
+      "abstract": 198,
+      "nature_concrete": 280,
+      "emotion": 84,
+      "rational": 61,
+      "action_driven": 78,
+      "wandering": 112,
+      "dark": 178,
+      "bright": 162
+    },
+    "imagery_ratios": {
+      "social": 0.0717,
+      "solitary": 0.0665,
+      "abstract": 0.148,
+      "nature_concrete": 0.2093,
+      "emotion": 0.0628,
+      "rational": 0.0456,
+      "action_driven": 0.0583,
+      "wandering": 0.0837,
+      "dark": 0.133,
+      "bright": 0.1211
+    },
+    "top_imagery_words": [
+      {
+        "word": "空",
+        "count": 72
+      },
+      {
+        "word": "生",
+        "count": 63
+      },
+      {
+        "word": "山",
+        "count": 48
+      },
+      {
+        "word": "心",
+        "count": 44
+      },
+      {
+        "word": "去",
+        "count": 41
+      },
+      {
+        "word": "日",
+        "count": 31
+      },
+      {
+        "word": "水",
+        "count": 27
+      },
+      {
+        "word": "苦",
+        "count": 26
+      },
+      {
+        "word": "客",
+        "count": 24
+      },
+      {
+        "word": "月",
+        "count": 24
+      },
+      {
+        "word": "寒",
+        "count": 23
+      },
+      {
+        "word": "石",
+        "count": 21
+      },
+      {
+        "word": "死",
+        "count": 21
+      },
+      {
+        "word": "笑",
+        "count": 20
+      },
+      {
+        "word": "行",
+        "count": 20
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.5189,
+      "N_score": 0.4142,
+      "F_score": 0.5793,
+      "P_score": 0.5895
+    },
+    "dark_bright_ratio": 0.4765
+  },
+  "style": {
+    "total_chars": 12063,
+    "heroic_score": 0.4396,
+    "style_label": "兼融",
+    "allusion_density": 0.4311,
+    "realistic_score": 0.478,
+    "romantic_score": 0.522,
+    "raw_counts": {
+      "heroic": 40,
+      "gentle": 51,
+      "allusions": 52,
+      "realistic": 76,
+      "romantic": 83
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.4793,
+    "N_vs_S": 0.4681,
+    "F_vs_T": 0.7164,
+    "P_vs_J": 0.5895,
+    "interpretation": {
+      "EI": "I",
+      "NS": "S",
+      "FT": "F",
+      "PJ": "P",
+      "preliminary_mbti": "ISFP"
+    }
+  }
+}

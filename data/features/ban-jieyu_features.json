@@ -1,0 +1,148 @@
+{
+  "poet_id": "ban-jieyu",
+  "poem_count": 4,
+  "sentiment": {
+    "poem_count_analyzed": 4,
+    "avg_sentiment": 0.9997,
+    "sentiment_distribution": {
+      "positive": 1.0,
+      "neutral": 0.0,
+      "negative": 0.0
+    },
+    "emotional_volatility": 0.0006,
+    "darkest_poems": [
+      "怨歌行",
+      "自伤赋",
+      "捣素赋"
+    ],
+    "brightest_poems": [
+      "自伤赋",
+      "捣素赋",
+      "自悼赋"
+    ]
+  },
+  "imagery": {
+    "total_poems": 4,
+    "total_imagery_counts": {
+      "social": 14,
+      "solitary": 22,
+      "abstract": 36,
+      "nature_concrete": 38,
+      "emotion": 26,
+      "rational": 11,
+      "action_driven": 4,
+      "wandering": 16,
+      "dark": 20,
+      "bright": 42
+    },
+    "imagery_ratios": {
+      "social": 0.0611,
+      "solitary": 0.0961,
+      "abstract": 0.1572,
+      "nature_concrete": 0.1659,
+      "emotion": 0.1135,
+      "rational": 0.048,
+      "action_driven": 0.0175,
+      "wandering": 0.0699,
+      "dark": 0.0873,
+      "bright": 0.1834
+    },
+    "top_imagery_words": [
+      {
+        "word": "心",
+        "count": 12
+      },
+      {
+        "word": "生",
+        "count": 9
+      },
+      {
+        "word": "风",
+        "count": 8
+      },
+      {
+        "word": "日",
+        "count": 8
+      },
+      {
+        "word": "明",
+        "count": 8
+      },
+      {
+        "word": "命",
+        "count": 6
+      },
+      {
+        "word": "虚",
+        "count": 6
+      },
+      {
+        "word": "无",
+        "count": 6
+      },
+      {
+        "word": "月",
+        "count": 6
+      },
+      {
+        "word": "离",
+        "count": 6
+      },
+      {
+        "word": "流",
+        "count": 6
+      },
+      {
+        "word": "幽",
+        "count": 5
+      },
+      {
+        "word": "清",
+        "count": 5
+      },
+      {
+        "word": "荣",
+        "count": 5
+      },
+      {
+        "word": "光",
+        "count": 5
+      }
+    ],
+    "mbti_indicators": {
+      "E_score": 0.3889,
+      "N_score": 0.4865,
+      "F_score": 0.7027,
+      "P_score": 0.8
+    },
+    "dark_bright_ratio": 0.6774
+  },
+  "style": {
+    "total_chars": 1623,
+    "heroic_score": 0.0714,
+    "style_label": "婉约",
+    "allusion_density": 0.2465,
+    "realistic_score": 0.2222,
+    "romantic_score": 0.7778,
+    "raw_counts": {
+      "heroic": 2,
+      "gentle": 26,
+      "allusions": 4,
+      "realistic": 4,
+      "romantic": 14
+    }
+  },
+  "mbti_raw_indicators": {
+    "E_vs_I": 0.2302,
+    "N_vs_S": 0.6321,
+    "F_vs_T": 0.3519,
+    "P_vs_J": 0.8,
+    "interpretation": {
+      "EI": "I",
+      "NS": "N",
+      "FT": "T",
+      "PJ": "P",
+      "preliminary_mbti": "INTP"
+    }
+  }
+}
